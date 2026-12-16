@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Leanative Brand Design Tokens
+   Tagline: Zero Waste. Starting from Ground Zero.
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+
+:root {
+  /* Core Brand Palette */
+  --leanative-navy: #1B2A4A;       /* Lean / Zero Waste */
+  --leanative-cyan: #00A8E8;       /* native / Starting from Ground Zero */
+  --leanative-cyan-hover: #0092CA;
+  --leanative-white: #FFFFFF;
+
+  /* Signature Bridge Gradients */
+  --leanative-gradient-light: linear-gradient(135deg, #1B2A4A 0%, #00A8E8 100%);
+  --leanative-gradient-dark: linear-gradient(135deg, #FFFFFF 0%, #00A8E8 100%);
+
+  /* Light Mode Semantic Surfaces */
+  --bg-primary: #FFFFFF;
+  --bg-subtle: #F4F7FA;
+  --text-primary: #1B2A4A;
+  --text-secondary: #4A5B78;
+  --accent-primary: #00A8E8;
+  --border-subtle: #DCE3EC;
+
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Architectural Geometry */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --container-max: 1200px;
+}
+
+[data-theme="dark"],
+.dark-surface {
+  --bg-primary: #1B2A4A;
+  --bg-subtle: #24365C;
+  --text-primary: #FFFFFF;
+  --text-secondary: #C4D1E6;
+  --accent-primary: #00A8E8;
+  --border-subtle: #314775;
+}

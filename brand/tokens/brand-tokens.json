@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "Leanative",
+    "tagline": "Zero Waste. Starting from Ground Zero.",
+    "positioning": "Natively lean solutions built from first principles."
+  },
+  "colors": {
+    "primary": {
+      "name": "Deep Slate Navy",
+      "hex": "#1B2A4A",
+      "rgb": "27, 42, 74",
+      "meaning": "Lean \u2014 Zero Waste, architectural rigor, elimination of overhead"
+    },
+    "secondary": {
+      "name": "Electric Cyan",
+      "hex": "#00A8E8",
+      "rgb": "0, 168, 232",
+      "meaning": "native \u2014 Starting from Ground Zero, clean-slate modern execution"
+    },
+    "surfaces": {
+      "lightBackground": "#FFFFFF",
+      "lightSurfaceSubtle": "#F4F7FA",
+      "lightBorder": "#DCE3EC",
+      "darkBackground": "#1B2A4A",
+      "darkSurfaceElevated": "#24365C",
+      "darkBorder": "#314775"
+    },
+    "text": {
+      "lightPrimary": "#1B2A4A",
+      "lightSecondary": "#4A5B78",
+      "darkPrimary": "#FFFFFF",
+      "darkSecondary": "#C4D1E6"
+    },
+    "gradients": {
+      "brandBridge": "linear-gradient(135deg, #1B2A4A 0%, #00A8E8 100%)",
+      "brandBridgeDark": "linear-gradient(135deg, #FFFFFF 0%, #00A8E8 100%)"
+    }
+  },
+  "typography": {
+    "headingFont": {
+      "family": "Plus Jakarta Sans",
+      "weights": [
+        600,
+        700,
+        800
+      ],
+      "fallback": "system-ui, -apple-system, sans-serif"
+    },
+    "bodyFont": {
+      "family": "Inter",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "fallback": "system-ui, -apple-system, sans-serif"
+    }
+  }
+}
