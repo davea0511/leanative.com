@@ -4,7 +4,7 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T05:14:36Z'
+updated_at: '2026-12-31T05:14:37Z'
 status: discovery
 current_track: A
 current_stage: 04. Unit Economics & Pricing Stress-Test
@@ -205,8 +205,19 @@ decisions:
     calls burn about 2,000 USD+ of engineering time per opportunity.
   decided_by: David Saul Austin
   quantifiable_impact: 5,000 USD paid Workflow Waste Audit as entry offer
+- decision_id: dec-0004
+  date: '2026-12-31T05:14:37Z'
+  stage: 04. Unit Economics & Pricing Stress-Test
+  is_gate: false
+  topic: Recommended offer ladder
+  choice: 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD
+    typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer
+  rationale: Stage 04 unit economics model.
+  decided_by: David Saul Austin
+  quantifiable_impact: Estimated gross margin about 40% audit, 45% bespoke to 60%
+    factory-reused build, 58% retainer
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: 2ff09013d7a8c7362eac426faf3425608122b118
+  last_commit_sha: 8bdf0f24b723a693fedb5f610d46ce9e00871159
   pending_push: true

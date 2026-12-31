@@ -8,7 +8,7 @@
 - Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T05:14:36Z
+- Updated: 2026-12-31T05:14:37Z
 
 ## Links
 
@@ -52,6 +52,7 @@
 - dec-0001: Stage 03 ICP and positioning recommendations -> Accepted: target U.S. SMBs, lead verticals commercial GCs/specialty trades and property managers, positioning "Zero-waste AI automation for multi-party operations, with humans in the know", who-we-help/who-we-are-not-for section, human approval diagram (stage, 03. ICP & Pain-Point Validation)
 - dec-0002: Primary website call to action -> Replace Contact Us with Book a Workflow Waste Audit (stage, 03. ICP & Pain-Point Validation)
 - dec-0003: Public pricing and lead funnel -> Publish starting prices openly and replace free discovery calls with a short qualifying form leading into the paid audit (stage, 04. Unit Economics & Pricing Stress-Test)
+- dec-0004: Recommended offer ladder -> 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer (stage, 04. Unit Economics & Pricing Stress-Test)
 
 ## Open questions
 
@@ -59,6 +60,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: 2ff09013d7a8c7362eac426faf3425608122b118
+- Last commit: 8bdf0f24b723a693fedb5f610d46ce9e00871159
 - Last GitHub sync: none
 - Pending push: True
