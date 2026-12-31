@@ -1,11 +1,11 @@
-schema_version: 1.0.0
+schema_version: 1.2.0
 product_id: leanative-com
 slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T21:33:02Z'
-status: discovery
+updated_at: '2026-12-31T21:45:04Z'
+status: in_play
 current_track: A
 current_stage: 04. Unit Economics & Pricing Stress-Test
 next_gate: 08. Human Go/No-Go Review Gate
@@ -27,6 +27,9 @@ stages:
     summary: Leanative.com will be a conversion-focused marketing website, the first
       output of the Leanative software factory, positioning Leanative as a zero-waste
       AI engineering partner for multi-party workflows with a human-in-the-know model.
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   02. Market & Competitor Wide Scan:
     status: succeeded
     run_count: 1
@@ -36,6 +39,9 @@ stages:
     summary: SMB/mid-market AI automation services category with low operational integration
       and agent-washing skepticism; whitespace for a transparent, human-in-the-know,
       multi-party process partner.
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   03. ICP & Pain-Point Validation:
     status: succeeded
     run_count: 1
@@ -45,6 +51,9 @@ stages:
     summary: Target U.S. operations-heavy SMBs bleeding margin across external contractors
       and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery
       and funnel tests.
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   04. Unit Economics & Pricing Stress-Test:
     status: succeeded
     run_count: 1
@@ -54,6 +63,9 @@ stages:
     summary: Offer ladder of 5,000 USD paid Workflow Audit, core build starting at
       18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy
       margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate.
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   05. Technical Feasibility & Moat Audit:
     status: not_started
     run_count: 0
@@ -61,6 +73,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   06. Go-to-Market & Distribution Fit:
     status: not_started
     run_count: 0
@@ -68,6 +83,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   07. Risk, Legal & Compliance Gate:
     status: not_started
     run_count: 0
@@ -75,6 +93,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   08. Human Go/No-Go Review Gate:
     status: not_started
     run_count: 0
@@ -82,6 +103,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   09. Graduated to PRD / Archived:
     status: not_started
     run_count: 0
@@ -89,6 +113,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   01. Backlog & Idea Intake:
     status: not_started
     run_count: 0
@@ -96,6 +123,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   02. Modular PRD Drafting:
     status: not_started
     run_count: 0
@@ -103,6 +133,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   03. Contract & Schema Lock:
     status: not_started
     run_count: 0
@@ -110,6 +143,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   '04. Human Gate: Contract Sign-Off':
     status: not_started
     run_count: 0
@@ -117,6 +153,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   05. Sub-MVP Build Queue:
     status: not_started
     run_count: 0
@@ -124,6 +163,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   06. Automated Verification & QA:
     status: not_started
     run_count: 0
@@ -131,6 +173,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   '07. Human Gate: Diff & Demo Review':
     status: not_started
     run_count: 0
@@ -138,6 +183,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   08. Merged & Deployed:
     status: not_started
     run_count: 0
@@ -145,6 +193,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
   09. Mandatory Staging Gate Approval & Release:
     status: not_started
     run_count: 0
@@ -152,6 +203,9 @@ stages:
     artifact_path: null
     source_count: 0
     summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
 metrics:
   target_icp_revenue_min_usd: 10000000
   target_icp_revenue_max_usd: 50000000
@@ -303,18 +357,28 @@ decisions:
     and property managers, positioning "Zero-waste AI automation for multi-party operations,
     with humans in the know", who-we-help/who-we-are-not-for section, human approval
     diagram'
-  rationale: David agreed with the Stage 03 recommendations (Dec 30, 2026).
   decided_by: David Saul Austin
   quantifiable_impact: ''
+  reason:
+    reason_category: null
+    reason_text: David agreed with the Stage 03 recommendations (Dec 30, 2026).
+    evidence_refs: []
+    pattern_ids: []
+  authored_by: owner
 - decision_id: dec-0002
   date: '2026-12-31T05:14:36Z'
   stage: 03. ICP & Pain-Point Validation
   is_gate: false
   topic: Primary website call to action
   choice: Replace Contact Us with Book a Workflow Waste Audit
-  rationale: Stage 03 recommendation accepted by David.
   decided_by: David Saul Austin
   quantifiable_impact: ''
+  reason:
+    reason_category: null
+    reason_text: Stage 03 recommendation accepted by David.
+    evidence_refs: []
+    pattern_ids: []
+  authored_by: owner
 - decision_id: dec-0003
   date: '2026-12-31T05:14:36Z'
   stage: 04. Unit Economics & Pricing Stress-Test
@@ -322,10 +386,15 @@ decisions:
   topic: Public pricing and lead funnel
   choice: Publish starting prices openly and replace free discovery calls with a short
     qualifying form leading into the paid audit
-  rationale: Stage 04 pricing stress-test recommendation; unqualified free discovery
-    calls burn about 2,000 USD+ of engineering time per opportunity.
   decided_by: David Saul Austin
   quantifiable_impact: 5,000 USD paid Workflow Waste Audit as entry offer
+  reason:
+    reason_category: null
+    reason_text: Stage 04 pricing stress-test recommendation; unqualified free discovery
+      calls burn about 2,000 USD+ of engineering time per opportunity.
+    evidence_refs: []
+    pattern_ids: []
+  authored_by: owner
 - decision_id: dec-0004
   date: '2026-12-31T05:14:37Z'
   stage: 04. Unit Economics & Pricing Stress-Test
@@ -333,10 +402,15 @@ decisions:
   topic: Recommended offer ladder
   choice: 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD
     typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer
-  rationale: Stage 04 unit economics model.
   decided_by: David Saul Austin
   quantifiable_impact: Estimated gross margin about 40% audit, 45% bespoke to 60%
     factory-reused build, 58% retainer
+  reason:
+    reason_category: null
+    reason_text: Stage 04 unit economics model.
+    evidence_refs: []
+    pattern_ids: []
+  authored_by: owner
 - decision_id: dec-0005
   date: '2026-12-31T05:14:37Z'
   stage: 04. Unit Economics & Pricing Stress-Test
@@ -344,9 +418,14 @@ decisions:
   topic: Documentation source of truth
   choice: 'Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md);
     Google Drive holds Google-native files and binary assets'
-  rationale: Avoid drift between duplicate .md and Google Doc copies.
   decided_by: David Saul Austin
   quantifiable_impact: ''
+  reason:
+    reason_category: null
+    reason_text: Avoid drift between duplicate .md and Google Doc copies.
+    evidence_refs: []
+    pattern_ids: []
+  authored_by: owner
 open_questions:
 - id: q-0001
   stage: 04. Unit Economics & Pricing Stress-Test
@@ -354,25 +433,107 @@ open_questions:
     $3,500/mo retainer? Stage 04 did not price a standalone no-retainer handoff.
   status: open
   resolved_decision_id: null
+  raised_at: null
+  owner: ''
 - id: q-0002
   stage: 04. Unit Economics & Pricing Stress-Test
   question: 'Public pricing copy: publish the Care Retainer as ''$3,500/month'' or
     ''Starting at $2,500/month'', and publicly advertise the 50% ($2,500) audit credit?'
   status: open
   resolved_decision_id: null
+  raised_at: null
+  owner: ''
 - id: q-0003
   stage: 04. Unit Economics & Pricing Stress-Test
   question: 'Public qualifier copy: state ''$10M-$50M'' (Stage 04 sweet spot) or ''$5M-$50M''
     revenue?'
   status: open
   resolved_decision_id: null
+  raised_at: null
+  owner: ''
 - id: q-0004
   stage: 04. Unit Economics & Pricing Stress-Test
   question: Which day-one FTC-compliant proof assets ship on v1 (anonymized workflow
     teardown, approval-queue walkthrough, software-factory build log for Leanative.com)?
   status: open
   resolved_decision_id: null
+  raised_at: null
+  owner: ''
 sync:
-  last_synced_at: '2026-12-31T21:33:02Z'
-  last_commit_sha: 75876b2bba394976b89f5f3fde02959d66094575
+  last_synced_at: '2026-12-31T21:45:04Z'
+  last_commit_sha: 85d62b999eff83127bef4fab1fa0f84f9ab5afac
   pending_push: false
+prd_updated_at: null
+prd_commit_sha: null
+source_of_truth: github
+drive_assets: []
+pricing_strategy:
+  selected_scenario_type: null
+  selected_label: ''
+  positioning: null
+  rationale: ''
+  decided_by: ''
+  decided_at: null
+  decision_id: null
+pricing_comparison:
+  price_basis: ''
+  our_normalized_amount_usd: null
+  market_median_usd: null
+  market_low_usd: null
+  market_high_usd: null
+  percentile_vs_market: null
+  analysis_run_id: null
+  compared_at: null
+icp:
+  name: ''
+  description: ''
+  segment_label: ''
+  decided_at: null
+feature_summary:
+  feature_count: 0
+  requisite_features: []
+  white_space_features: []
+  table_stakes_features: []
+  our_gaps: []
+  our_missing_requisites: []
+  our_advantages: []
+  scan_id: null
+  large_competitor_count: 0
+  smaller_competitor_count: 0
+  unclassified_competitor_count: 0
+value_chain:
+  mapped_at: null
+  run_number: 0
+  step_count: 0
+  player_count: 0
+  approved_exclusion_count: 0
+gate_reviews: []
+pivots: []
+status_history:
+- from: discovery
+  to: in_play
+  changed_at: '2026-12-31T21:45:04Z'
+  decision_id: null
+model_runs: []
+prd_consistency_checks: []
+repo_provisioning:
+  created_by: manual
+  created_at: null
+  visibility: private
+  default_branch: main
+  auth_method: fine_grained_token
+  last_push_status: not_configured
+  last_push_error: ''
+sources: []
+assumptions: []
+risks: []
+validation_experiments: []
+market:
+  target_regions: []
+  base_currency: USD
+data_freshness:
+  pricing_last_scraped_at: null
+  stale_after_days: 90
+approvals: []
+manual_steps_remaining: []
+authored_by: factory_model
