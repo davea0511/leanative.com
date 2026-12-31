@@ -57,6 +57,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: 92583ca97f35decab5c25bb7d0c9290ce2e41c10
+- Last commit: 228d5560e66a090adc0465170077e6a9f6f26d18
 - Last GitHub sync: none
 - Pending push: True
