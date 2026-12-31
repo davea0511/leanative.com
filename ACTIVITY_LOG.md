@@ -25,3 +25,4 @@
 - 2026-12-31T22:19:29Z | migrate | schema 1.3.0 | key=migrate:1.4.0
 - 2026-12-31T22:38:00Z | migrate | schema 1.5.0 | key=migrate:1.5.0
 - 2026-12-31T22:40:03Z | stage | 02. Market Landscape & Trends succeeded
+- 2026-12-31T22:40:05Z | backfill | landscape stage recorded without moving the card
