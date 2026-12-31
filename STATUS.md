@@ -5,7 +5,7 @@
 - Owner: David Saul Austin
 - Status: discovery
 - Track: A
-- Current stage: 03. ICP & Pain-Point Validation
+- Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
 - Updated: 2026-12-31T05:14:03Z
@@ -24,7 +24,7 @@
 | 01. Raw Concept & Thesis | succeeded | 0 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
 | 02. Market & Competitor Wide Scan | succeeded | 0 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
 | 03. ICP & Pain-Point Validation | succeeded | 0 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
-| 04. Unit Economics & Pricing Stress-Test | not_started | 0 |  |  |
+| 04. Unit Economics & Pricing Stress-Test | succeeded | 0 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
 | 05. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
 | 06. Go-to-Market & Distribution Fit | not_started | 0 |  |  |
 | 07. Risk, Legal & Compliance Gate | not_started | 0 |  |  |
@@ -57,6 +57,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: 1f714c6153acb7a634a5c2e896affd0ee2a819a7
+- Last commit: d8ba855b506d6fdf06b4498bac6cf154f98b00f4
 - Last GitHub sync: none
 - Pending push: True
