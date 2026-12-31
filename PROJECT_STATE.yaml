@@ -194,8 +194,19 @@ decisions:
   rationale: Stage 03 recommendation accepted by David.
   decided_by: David Saul Austin
   quantifiable_impact: ''
+- decision_id: dec-0003
+  date: '2026-12-31T05:14:36Z'
+  stage: 04. Unit Economics & Pricing Stress-Test
+  is_gate: false
+  topic: Public pricing and lead funnel
+  choice: Publish starting prices openly and replace free discovery calls with a short
+    qualifying form leading into the paid audit
+  rationale: Stage 04 pricing stress-test recommendation; unqualified free discovery
+    calls burn about 2,000 USD+ of engineering time per opportunity.
+  decided_by: David Saul Austin
+  quantifiable_impact: 5,000 USD paid Workflow Waste Audit as entry offer
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: b4aaba9fd01ac156e92daf6b40a3dfe0b72df7a8
+  last_commit_sha: 8850c84bff1864e76a80de7bd8d27b943f94cab9
   pending_push: true
