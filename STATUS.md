@@ -8,7 +8,7 @@
 - Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T21:45:04Z
+- Updated: 2026-12-31T22:02:08Z
 
 ## Links
 
@@ -64,7 +64,7 @@
 
 ## Sync
 
-- Previous content commit: 85d62b999eff83127bef4fab1fa0f84f9ab5afac
-- Last GitHub sync: 2026-12-31T21:45:04Z
+- Previous content commit: 0f9b4ffaa8fe9bb68de6289abad81bb14ca1069e
+- Last GitHub sync: 2026-12-31T22:02:08Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.

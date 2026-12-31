@@ -21,3 +21,4 @@
 - 2026-12-31T21:32:56Z | sync | retry pending push
 - 2026-12-31T21:33:02Z | sync | retry pending push
 - 2026-12-31T21:45:04Z | migrate | schema 1.2.0 | key=migrate:1.2.0
+- 2026-12-31T22:02:08Z | migrate | schema 1.3.0; renamed data/pricing.db to data/competitor.db | key=migrate:1.3.0
