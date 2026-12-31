@@ -8,7 +8,7 @@
 - Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T05:15:02Z
+- Updated: 2026-12-31T05:16:15Z
 
 ## Links
 
@@ -64,6 +64,6 @@
 
 ## Sync
 
-- Last commit: d182549bec97e8a59d969b3a01a9394cc301a645
+- Last commit: ecb5d156005cc3ebfa0aa700db1f6c19c51e54f2
 - Last GitHub sync: none
 - Pending push: True

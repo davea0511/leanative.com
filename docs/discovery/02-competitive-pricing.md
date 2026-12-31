@@ -8,17 +8,17 @@ Price distribution across all competitors:
 | Metric | Value |
 | :--- | :--- |
 | N | 9 |
-| Low | $0.00 |
+| Low | $99.00 |
 | High | $13,000.00 |
-| Mean | $1,837.39 |
-| Median | $174.50 |
+| Mean | $4,112.38 |
+| Median | $1,750.00 |
 
 Featured competitors:
 
 #### 2V Automation
 
 - Why featured: largest company
-- Comparable price: $50.00
+- Comparable price: $1,000.00
 - Company: Not recorded.
 - Product: n8n Expert Partner
 - Value proposition: Offshore/nearshore n8n workflow delivery
@@ -27,7 +27,7 @@ Featured competitors:
 
 #### 3rd Brain
 
-- Why featured: largest company
+- Why featured: largest company, lowest price
 - Comparable price: $99.00
 - Company: Not recorded.
 - Product: Zapier/Make/n8n migration, custom APIs, AI agents
@@ -38,7 +38,7 @@ Featured competitors:
 #### DestiLabs
 
 - Why featured: largest company
-- Comparable price: $0.12
+- Comparable price: $10,000.00
 - Company: Not recorded.
 - Product: Custom AI & voice agents
 - Value proposition: 5-day demo hook, senior engineers, full code ownership
@@ -54,13 +54,3 @@ Featured competitors:
 - Value proposition: Fixed-scope end-to-end single-workflow builds
 - Estimated market cap: Not stated in Stage 02 write-up
 - Target customer: Startups & SMBs
-
-#### Goodspeed Studio
-
-- Why featured: lowest price
-- Comparable price: $0.00
-- Company: Not recorded.
-- Product: n8n Partner Agency
-- Value proposition: One of the few agencies publishing a complete pricing ladder
-- Estimated market cap: Not stated in Stage 02 write-up
-- Target customer: Not recorded.
