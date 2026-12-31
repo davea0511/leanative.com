@@ -8,7 +8,7 @@
 - Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T05:14:03Z
+- Updated: 2026-12-31T05:14:35Z
 
 ## Links
 
@@ -49,7 +49,7 @@
 
 ## Decisions
 
-No decisions recorded yet.
+- dec-0001: Stage 03 ICP and positioning recommendations -> Accepted: target U.S. SMBs, lead verticals commercial GCs/specialty trades and property managers, positioning "Zero-waste AI automation for multi-party operations, with humans in the know", who-we-help/who-we-are-not-for section, human approval diagram (stage, 03. ICP & Pain-Point Validation)
 
 ## Open questions
 
@@ -57,6 +57,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: ec6039021de2558a7874f8958f0cfb27f5d1b456
+- Last commit: cd2e1798e30a34033d80f1f9eab718bef96b2adb
 - Last GitHub sync: none
 - Pending push: True
