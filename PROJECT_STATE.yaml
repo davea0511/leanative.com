@@ -4,7 +4,7 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T06:12:27Z'
+updated_at: '2026-12-31T21:32:56Z'
 status: discovery
 current_track: A
 current_stage: 04. Unit Economics & Pricing Stress-Test
@@ -374,5 +374,5 @@ open_questions:
   resolved_decision_id: null
 sync:
   last_synced_at: '2026-12-31T06:12:27Z'
-  last_commit_sha: 9be2ada8073edf1a9d7e051cd918d0747b89b2c2
-  pending_push: false
+  last_commit_sha: f69d4430eb17ef9d59cf52f0b9b970c71534d8cb
+  pending_push: true
