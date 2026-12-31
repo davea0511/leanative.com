@@ -16,3 +16,4 @@
 - 2026-12-31T05:15:02Z | pricing | loaded 9 competitors and 24 scenarios from the Stage 02 write-up table into data/pricing.db
 - 2026-12-31T05:16:15Z | pricing | Excluded hourly, per-minute and free offers from the comparable-price stats (rows kept); stats use each competitor's lowest project or monthly price
 - 2026-12-31T05:16:16Z | pricing | Excluded hourly, per-minute and free offers from the comparable-price stats (rows kept); stats use each competitor's lowest project or monthly price
+- 2026-12-31T06:12:16Z | sync | pending_push
