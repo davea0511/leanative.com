@@ -1,14 +1,14 @@
-schema_version: 1.4.0
+schema_version: 1.5.0
 product_id: leanative-com
 slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T22:19:29Z'
+updated_at: '2026-12-31T22:38:00Z'
 status: in_play
 current_track: A
-current_stage: 04. Unit Economics & Pricing Stress-Test
-next_gate: 08. Human Go/No-Go Review Gate
+current_stage: 05. Unit Economics & Pricing Stress-Test
+next_gate: 09. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
 vikunja_project_id: 3
@@ -30,7 +30,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  02. Market & Competitor Wide Scan:
+  03. Market & Competitor Wide Scan:
     status: succeeded
     run_count: 1
     last_run_at: '2026-12-31T05:14:02Z'
@@ -42,7 +42,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  03. ICP & Pain-Point Validation:
+  04. ICP & Pain-Point Validation:
     status: succeeded
     run_count: 1
     last_run_at: '2026-12-31T05:14:03Z'
@@ -54,7 +54,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  04. Unit Economics & Pricing Stress-Test:
+  05. Unit Economics & Pricing Stress-Test:
     status: succeeded
     run_count: 1
     last_run_at: '2026-12-31T05:14:03Z'
@@ -66,7 +66,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  05. Technical Feasibility & Moat Audit:
+  06. Technical Feasibility & Moat Audit:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -76,7 +76,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  06. Go-to-Market & Distribution Fit:
+  07. Go-to-Market & Distribution Fit:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -86,7 +86,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  07. Risk, Legal & Compliance Gate:
+  08. Risk, Legal & Compliance Gate:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -96,7 +96,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  08. Human Go/No-Go Review Gate:
+  09. Human Go/No-Go Review Gate:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -106,7 +106,7 @@ stages:
     artifact_history: []
     model_run_id: null
     deeper_focus: []
-  09. Graduated to PRD / Archived:
+  10. Graduated to PRD / Archived:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -197,6 +197,16 @@ stages:
     model_run_id: null
     deeper_focus: []
   09. Mandatory Staging Gate Approval & Release:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+    artifact_history: []
+    model_run_id: null
+    deeper_focus: []
+  02. Market Landscape & Trends:
     status: not_started
     run_count: 0
     last_run_at: null
@@ -350,7 +360,7 @@ pricing_scenarios:
 decisions:
 - decision_id: dec-0001
   date: '2026-12-31T05:14:35Z'
-  stage: 03. ICP & Pain-Point Validation
+  stage: 04. ICP & Pain-Point Validation
   is_gate: false
   topic: Stage 03 ICP and positioning recommendations
   choice: 'Accepted: target U.S. SMBs, lead verticals commercial GCs/specialty trades
@@ -367,7 +377,7 @@ decisions:
   authored_by: owner
 - decision_id: dec-0002
   date: '2026-12-31T05:14:36Z'
-  stage: 03. ICP & Pain-Point Validation
+  stage: 04. ICP & Pain-Point Validation
   is_gate: false
   topic: Primary website call to action
   choice: Replace Contact Us with Book a Workflow Waste Audit
@@ -381,7 +391,7 @@ decisions:
   authored_by: owner
 - decision_id: dec-0003
   date: '2026-12-31T05:14:36Z'
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   is_gate: false
   topic: Public pricing and lead funnel
   choice: Publish starting prices openly and replace free discovery calls with a short
@@ -397,7 +407,7 @@ decisions:
   authored_by: owner
 - decision_id: dec-0004
   date: '2026-12-31T05:14:37Z'
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   is_gate: false
   topic: Recommended offer ladder
   choice: 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD
@@ -413,7 +423,7 @@ decisions:
   authored_by: owner
 - decision_id: dec-0005
   date: '2026-12-31T05:14:37Z'
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   is_gate: false
   topic: Documentation source of truth
   choice: 'Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md);
@@ -428,7 +438,7 @@ decisions:
   authored_by: owner
 open_questions:
 - id: q-0001
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   question: Offer a priced 'Build & Handoff (No Retainer)' option alongside the optional
     $3,500/mo retainer? Stage 04 did not price a standalone no-retainer handoff.
   status: open
@@ -436,7 +446,7 @@ open_questions:
   raised_at: null
   owner: ''
 - id: q-0002
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   question: 'Public pricing copy: publish the Care Retainer as ''$3,500/month'' or
     ''Starting at $2,500/month'', and publicly advertise the 50% ($2,500) audit credit?'
   status: open
@@ -444,7 +454,7 @@ open_questions:
   raised_at: null
   owner: ''
 - id: q-0003
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   question: 'Public qualifier copy: state ''$10M-$50M'' (Stage 04 sweet spot) or ''$5M-$50M''
     revenue?'
   status: open
@@ -452,7 +462,7 @@ open_questions:
   raised_at: null
   owner: ''
 - id: q-0004
-  stage: 04. Unit Economics & Pricing Stress-Test
+  stage: 05. Unit Economics & Pricing Stress-Test
   question: Which day-one FTC-compliant proof assets ship on v1 (anonymized workflow
     teardown, approval-queue walkthrough, software-factory build log for Leanative.com)?
   status: open
@@ -460,8 +470,8 @@ open_questions:
   raised_at: null
   owner: ''
 sync:
-  last_synced_at: '2026-12-31T22:19:29Z'
-  last_commit_sha: b2e38a56bd06bc851820342f6fab8d3839336b29
+  last_synced_at: '2026-12-31T22:38:00Z'
+  last_commit_sha: b55c931a3d9dc77f5dd101346b1968703c735046
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null
@@ -536,3 +546,20 @@ data_freshness:
 approvals: []
 manual_steps_remaining: []
 authored_by: factory_model
+stage_title_history:
+- from: 02. Market & Competitor Wide Scan
+  to: 03. Market & Competitor Wide Scan
+- from: 03. ICP & Pain-Point Validation
+  to: 04. ICP & Pain-Point Validation
+- from: 04. Unit Economics & Pricing Stress-Test
+  to: 05. Unit Economics & Pricing Stress-Test
+- from: 05. Technical Feasibility & Moat Audit
+  to: 06. Technical Feasibility & Moat Audit
+- from: 06. Go-to-Market & Distribution Fit
+  to: 07. Go-to-Market & Distribution Fit
+- from: 07. Risk, Legal & Compliance Gate
+  to: 08. Risk, Legal & Compliance Gate
+- from: 08. Human Go/No-Go Review Gate
+  to: 09. Human Go/No-Go Review Gate
+- from: 09. Graduated to PRD / Archived
+  to: 10. Graduated to PRD / Archived
