@@ -188,5 +188,5 @@ decisions:
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: cd2e1798e30a34033d80f1f9eab718bef96b2adb
+  last_commit_sha: ee8bbc4becd1ee9dfe123f3a9988e27085093a04
   pending_push: true
