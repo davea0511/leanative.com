@@ -4,7 +4,7 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T05:14:37Z'
+updated_at: '2026-12-31T05:15:01Z'
 status: discovery
 current_track: A
 current_stage: 04. Unit Economics & Pricing Stress-Test
@@ -16,11 +16,11 @@ vikunja_task_id: 10
 vikunja_card_url: https://thetick.tail68a304.ts.net:8443/tasks/10
 google_drive_folder_id: 1jb_Rs03wBwJPUTdtT7BsUVpqTqspisxq
 prd_path: docs/PRD.md
-prd_version: 0.1.0
+prd_version: '1.0'
 stages:
   01. Raw Concept & Thesis:
     status: succeeded
-    run_count: 0
+    run_count: 1
     last_run_at: '2026-12-31T05:14:01Z'
     artifact_path: docs/discovery/01.-raw-concept-thesis.md
     source_count: 0
@@ -29,7 +29,7 @@ stages:
       AI engineering partner for multi-party workflows with a human-in-the-know model.
   02. Market & Competitor Wide Scan:
     status: succeeded
-    run_count: 0
+    run_count: 1
     last_run_at: '2026-12-31T05:14:02Z'
     artifact_path: docs/discovery/02.-market-competitor-wide-scan.md
     source_count: 0
@@ -38,7 +38,7 @@ stages:
       multi-party process partner.
   03. ICP & Pain-Point Validation:
     status: succeeded
-    run_count: 0
+    run_count: 1
     last_run_at: '2026-12-31T05:14:03Z'
     artifact_path: docs/discovery/03.-icp-pain-point-validation.md
     source_count: 0
@@ -47,7 +47,7 @@ stages:
       and funnel tests.
   04. Unit Economics & Pricing Stress-Test:
     status: succeeded
-    run_count: 0
+    run_count: 1
     last_run_at: '2026-12-31T05:14:03Z'
     artifact_path: docs/discovery/04.-unit-economics-pricing-stress-test.md
     source_count: 0
@@ -153,25 +153,146 @@ stages:
     source_count: 0
     summary: ''
 metrics:
-  target_icp_revenue_min_usd: null
-  target_icp_revenue_max_usd: null
+  target_icp_revenue_min_usd: 10000000
+  target_icp_revenue_max_usd: 50000000
   estimated_gross_margin_pct:
-    low: null
-    base: null
-    high: null
-    notes: ''
-  validation_interviews_target: 0
+    low: 40.0
+    base: 58.0
+    high: 60.0
+    notes: 'Stage 04: audit 40.0%; build ~45% bespoke to ~60% with factory module
+      reuse; care retainer ~58%. Low=audit, base=retainer, high=factory-reused build.'
+  validation_interviews_target: 12
   validation_interviews_completed: 0
-  target_conversion_rate_pct: null
-  custom_metrics: []
+  target_conversion_rate_pct: 2.5
+  custom_metrics:
+  - name: target_icp_employees_min
+    value: 15
+    unit: employees
+    stage: 03. ICP & Pain-Point Validation
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 03 / PRD v1.0 section 2.1
+  - name: target_icp_employees_max
+    value: 150
+    unit: employees
+    stage: 03. ICP & Pain-Point Validation
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 03 / PRD v1.0 section 2.1
+  - name: target_icp_external_contractors_min
+    value: 10
+    unit: contractors
+    stage: 03. ICP & Pain-Point Validation
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: PRD v1.0 section 2.1 (10-100+ external contractors/vendors)
+  - name: icp_revenue_broad_min_usd
+    value: 5000000
+    unit: USD/year
+    stage: 03. ICP & Pain-Point Validation
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: PRD v1.0 section 2.1 ($5M-$50M broad; $10M-$50M sweet spot)
+  - name: pricing_audit_usd
+    value: 5000
+    unit: USD
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 offer ladder
+  - name: pricing_build_starting_usd
+    value: 18000
+    unit: USD
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 offer ladder (published 'starting at $18,000')
+  - name: pricing_build_typical_usd
+    value: 28000
+    unit: USD
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 offer ladder
+  - name: pricing_retainer_monthly_usd
+    value: 3500
+    unit: USD/month
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 offer ladder
+  - name: gross_margin_audit_pct
+    value: 40.0
+    unit: percent
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 section 4.2
+  - name: gross_margin_build_bespoke_pct
+    value: 45.0
+    unit: percent
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 executive summary
+  - name: gross_margin_build_factory_reused_pct
+    value: 60.0
+    unit: percent
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 executive summary
+  - name: gross_margin_retainer_pct
+    value: 58.0
+    unit: percent
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: Stage 04 executive summary
+  - name: validation_interviews_target_max
+    value: 15
+    unit: interviews
+    stage: 03. ICP & Pain-Point Validation
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: PRD v1.0 section 8.1 (12-15 interviews)
+  - name: target_visitor_to_inquiry_conversion_floor_pct
+    value: 1.5
+    unit: percent
+    stage: 04. Unit Economics & Pricing Stress-Test
+    recorded_at: '2026-12-31T05:15:01Z'
+    source: PRD v1.0 section 8.2
 pricing_scenarios:
-  one_time: []
-  recurring: []
+  one_time:
+  - label: Workflow Waste Audit
+    amount: 5000
+    currency: USD
+    unit: engagement
+    scope_summary: 1-2 weeks. Map one high-friction multi-party workflow, capture
+      pre-build baselines, design the Human-in-the-Know architecture, deliver a fixed-price
+      build spec and ROI payback model.
+    credit_or_refund_terms: Optional 50% ($2,500) credited if a Core Workflow Build
+      is signed within 30 days (open decision).
+    features:
+    - Workflow map
+    - Pre-build baselines
+    - Human-in-the-Know architecture
+    - Fixed-price build spec
+    - ROI payback model
+  recurring:
+  - label: Optional Care & Monitoring Retainer
+    amount: 3500
+    currency: USD
+    billing_interval: month
+    setup_fee: 0
+    minimum_term_months: 0
+    features:
+    - Monitoring
+    - Connector/API maintenance
+    - Drift checks
+    - Evaluation tuning
+    - Inference handling with capped allowance or client API key
   tiered: []
   usage_based: []
   hybrid: []
   freemium_or_trial: []
-  custom_quote: []
+  custom_quote:
+  - label: Core Workflow Build
+    starting_at: 18000
+    currency: USD
+    pricing_drivers:
+    - Number of systems connected (typically 3-5)
+    - Integration complexity
+    - Scope of human approval gates and exception handling
+    notes: Published as 'Starting at $18,000'. Typical fixed-scope build $28,000.
+      4-6 weeks. One-time project price.
 decisions:
 - decision_id: dec-0001
   date: '2026-12-31T05:14:35Z'
@@ -226,8 +347,32 @@ decisions:
   rationale: Avoid drift between duplicate .md and Google Doc copies.
   decided_by: David Saul Austin
   quantifiable_impact: ''
-open_questions: []
+open_questions:
+- id: q-0001
+  stage: 04. Unit Economics & Pricing Stress-Test
+  question: Offer a priced 'Build & Handoff (No Retainer)' option alongside the optional
+    $3,500/mo retainer? Stage 04 did not price a standalone no-retainer handoff.
+  status: open
+  resolved_decision_id: null
+- id: q-0002
+  stage: 04. Unit Economics & Pricing Stress-Test
+  question: 'Public pricing copy: publish the Care Retainer as ''$3,500/month'' or
+    ''Starting at $2,500/month'', and publicly advertise the 50% ($2,500) audit credit?'
+  status: open
+  resolved_decision_id: null
+- id: q-0003
+  stage: 04. Unit Economics & Pricing Stress-Test
+  question: 'Public qualifier copy: state ''$10M-$50M'' (Stage 04 sweet spot) or ''$5M-$50M''
+    revenue?'
+  status: open
+  resolved_decision_id: null
+- id: q-0004
+  stage: 04. Unit Economics & Pricing Stress-Test
+  question: Which day-one FTC-compliant proof assets ship on v1 (anonymized workflow
+    teardown, approval-queue walkthrough, software-factory build log for Leanative.com)?
+  status: open
+  resolved_decision_id: null
 sync:
   last_synced_at: null
-  last_commit_sha: 65793dcc398ec73144eed59e2185f916fd0a64b2
+  last_commit_sha: 30a23320d52629630050f05bcd9fa714a06a5d23
   pending_push: true

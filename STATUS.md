@@ -8,23 +8,23 @@
 - Current stage: 04. Unit Economics & Pricing Stress-Test
 - Next gate: 08. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T05:14:37Z
+- Updated: 2026-12-31T05:15:01Z
 
 ## Links
 
 - GitHub: https://github.com/davea0511/leanative.com.git
 - Vikunja card: https://thetick.tail68a304.ts.net:8443/tasks/10
 - Drive folder: 1jb_Rs03wBwJPUTdtT7BsUVpqTqspisxq
-- PRD: docs/PRD.md (version 0.1.0)
+- PRD: docs/PRD.md (version 1.0)
 
 ## Stage progress
 
 | Stage | Status | Runs | Last run | Summary |
 | :--- | :--- | :--- | :--- | :--- |
-| 01. Raw Concept & Thesis | succeeded | 0 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
-| 02. Market & Competitor Wide Scan | succeeded | 0 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
-| 03. ICP & Pain-Point Validation | succeeded | 0 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
-| 04. Unit Economics & Pricing Stress-Test | succeeded | 0 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
+| 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
+| 02. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
+| 03. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
+| 04. Unit Economics & Pricing Stress-Test | succeeded | 1 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
 | 05. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
 | 06. Go-to-Market & Distribution Fit | not_started | 0 |  |  |
 | 07. Risk, Legal & Compliance Gate | not_started | 0 |  |  |
@@ -42,10 +42,10 @@
 
 ## Metrics
 
-- Target ICP revenue: None to None USD
-- Estimated gross margin: {'low': None, 'base': None, 'high': None, 'notes': ''}
-- Validation interviews: 0 / 0
-- Target conversion rate: None
+- Target ICP revenue: 10000000 to 50000000 USD
+- Estimated gross margin: {'low': 40.0, 'base': 58.0, 'high': 60.0, 'notes': 'Stage 04: audit 40.0%; build ~45% bespoke to ~60% with factory module reuse; care retainer ~58%. Low=audit, base=retainer, high=factory-reused build.'}
+- Validation interviews: 0 / 12
+- Target conversion rate: 2.5
 
 ## Decisions
 
@@ -57,10 +57,13 @@
 
 ## Open questions
 
-No open questions.
+- q-0001: Offer a priced 'Build & Handoff (No Retainer)' option alongside the optional $3,500/mo retainer? Stage 04 did not price a standalone no-retainer handoff.
+- q-0002: Public pricing copy: publish the Care Retainer as '$3,500/month' or 'Starting at $2,500/month', and publicly advertise the 50% ($2,500) audit credit?
+- q-0003: Public qualifier copy: state '$10M-$50M' (Stage 04 sweet spot) or '$5M-$50M' revenue?
+- q-0004: Which day-one FTC-compliant proof assets ship on v1 (anonymized workflow teardown, approval-queue walkthrough, software-factory build log for Leanative.com)?
 
 ## Sync
 
-- Last commit: 65793dcc398ec73144eed59e2185f916fd0a64b2
+- Last commit: 30a23320d52629630050f05bcd9fa714a06a5d23
 - Last GitHub sync: none
 - Pending push: True

@@ -12,3 +12,4 @@
 - 2026-12-31T05:14:36Z | decision | dec-0003 Public pricing and lead funnel
 - 2026-12-31T05:14:37Z | decision | dec-0004 Recommended offer ladder
 - 2026-12-31T05:14:37Z | decision | dec-0005 Documentation source of truth
+- 2026-12-31T05:15:01Z | metrics_recorded | Recorded ICP, pricing scenarios, margins, decisions-related metrics and open questions from Stages 03-04 and PRD v1.0
