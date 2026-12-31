@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T05:14:02Z'
+updated_at: '2026-12-31T05:14:03Z'
 status: discovery
 current_track: A
-current_stage: 02. Market & Competitor Wide Scan
+current_stage: 03. ICP & Pain-Point Validation
 next_gate: 08. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -37,12 +37,14 @@ stages:
       and agent-washing skepticism; whitespace for a transparent, human-in-the-know,
       multi-party process partner.
   03. ICP & Pain-Point Validation:
-    status: not_started
+    status: succeeded
     run_count: 0
-    last_run_at: null
-    artifact_path: null
+    last_run_at: '2026-12-31T05:14:03Z'
+    artifact_path: docs/discovery/03.-icp-pain-point-validation.md
     source_count: 0
-    summary: ''
+    summary: Target U.S. operations-heavy SMBs bleeding margin across external contractors
+      and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery
+      and funnel tests.
   04. Unit Economics & Pricing Stress-Test:
     status: not_started
     run_count: 0
@@ -172,5 +174,5 @@ decisions: []
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: 8a4591c5edebf9ddf17b4715665b659ea1e0e101
+  last_commit_sha: f92966a27818170ec627d1dd1084ca01d2bc3dc4
   pending_push: true
