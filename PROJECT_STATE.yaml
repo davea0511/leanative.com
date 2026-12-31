@@ -1,0 +1,172 @@
+schema_version: 1.0.0
+product_id: leanative-com
+slug: leanative-com
+name: Leanative.com Marketing Website
+owner: David Saul Austin
+created_at: '2026-12-31T05:13:17Z'
+updated_at: '2026-12-31T05:13:17Z'
+status: discovery
+current_track: A
+current_stage: 01. Raw Concept & Thesis
+next_gate: 08. Human Go/No-Go Review Gate
+blocked_on: null
+github_repo: https://github.com/davea0511/leanative.com.git
+vikunja_project_id: 3
+vikunja_task_id: 10
+vikunja_card_url: https://thetick.tail68a304.ts.net:8443/tasks/10
+google_drive_folder_id: 1jb_Rs03wBwJPUTdtT7BsUVpqTqspisxq
+prd_path: docs/PRD.md
+prd_version: 0.1.0
+stages:
+  01. Raw Concept & Thesis:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  02. Market & Competitor Wide Scan:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  03. ICP & Pain-Point Validation:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  04. Unit Economics & Pricing Stress-Test:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  05. Technical Feasibility & Moat Audit:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  06. Go-to-Market & Distribution Fit:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  07. Risk, Legal & Compliance Gate:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  08. Human Go/No-Go Review Gate:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  09. Graduated to PRD / Archived:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  01. Backlog & Idea Intake:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  02. Modular PRD Drafting:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  03. Contract & Schema Lock:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  '04. Human Gate: Contract Sign-Off':
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  05. Sub-MVP Build Queue:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  06. Automated Verification & QA:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  '07. Human Gate: Diff & Demo Review':
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  08. Merged & Deployed:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+  09. Mandatory Staging Gate Approval & Release:
+    status: not_started
+    run_count: 0
+    last_run_at: null
+    artifact_path: null
+    source_count: 0
+    summary: ''
+metrics:
+  target_icp_revenue_min_usd: null
+  target_icp_revenue_max_usd: null
+  estimated_gross_margin_pct:
+    low: null
+    base: null
+    high: null
+    notes: ''
+  validation_interviews_target: 0
+  validation_interviews_completed: 0
+  target_conversion_rate_pct: null
+  custom_metrics: []
+pricing_scenarios:
+  one_time: []
+  recurring: []
+  tiered: []
+  usage_based: []
+  hybrid: []
+  freemium_or_trial: []
+  custom_quote: []
+decisions: []
+open_questions: []
+sync:
+  last_synced_at: null
+  last_commit_sha: null
+  pending_push: false

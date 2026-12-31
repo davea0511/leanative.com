@@ -1,0 +1,62 @@
+# Leanative.com Marketing Website
+
+- Product id: leanative-com
+- Slug: leanative-com
+- Owner: David Saul Austin
+- Status: discovery
+- Track: A
+- Current stage: 01. Raw Concept & Thesis
+- Next gate: 08. Human Go/No-Go Review Gate
+- Blocked on: none
+- Updated: 2026-12-31T05:13:17Z
+
+## Links
+
+- GitHub: https://github.com/davea0511/leanative.com.git
+- Vikunja card: https://thetick.tail68a304.ts.net:8443/tasks/10
+- Drive folder: 1jb_Rs03wBwJPUTdtT7BsUVpqTqspisxq
+- PRD: docs/PRD.md (version 0.1.0)
+
+## Stage progress
+
+| Stage | Status | Runs | Last run | Summary |
+| :--- | :--- | :--- | :--- | :--- |
+| 01. Raw Concept & Thesis | not_started | 0 |  |  |
+| 02. Market & Competitor Wide Scan | not_started | 0 |  |  |
+| 03. ICP & Pain-Point Validation | not_started | 0 |  |  |
+| 04. Unit Economics & Pricing Stress-Test | not_started | 0 |  |  |
+| 05. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
+| 06. Go-to-Market & Distribution Fit | not_started | 0 |  |  |
+| 07. Risk, Legal & Compliance Gate | not_started | 0 |  |  |
+| 08. Human Go/No-Go Review Gate | not_started | 0 |  |  |
+| 09. Graduated to PRD / Archived | not_started | 0 |  |  |
+| 01. Backlog & Idea Intake | not_started | 0 |  |  |
+| 02. Modular PRD Drafting | not_started | 0 |  |  |
+| 03. Contract & Schema Lock | not_started | 0 |  |  |
+| 04. Human Gate: Contract Sign-Off | not_started | 0 |  |  |
+| 05. Sub-MVP Build Queue | not_started | 0 |  |  |
+| 06. Automated Verification & QA | not_started | 0 |  |  |
+| 07. Human Gate: Diff & Demo Review | not_started | 0 |  |  |
+| 08. Merged & Deployed | not_started | 0 |  |  |
+| 09. Mandatory Staging Gate Approval & Release | not_started | 0 |  |  |
+
+## Metrics
+
+- Target ICP revenue: None to None USD
+- Estimated gross margin: {'low': None, 'base': None, 'high': None, 'notes': ''}
+- Validation interviews: 0 / 0
+- Target conversion rate: None
+
+## Decisions
+
+No decisions recorded yet.
+
+## Open questions
+
+No open questions.
+
+## Sync
+
+- Last commit: none
+- Last GitHub sync: none
+- Pending push: False
