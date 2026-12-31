@@ -60,6 +60,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: b768e37acdc394ee02b99250d089b23dfb2dc19c
+- Last commit: bc6d7fe5b3915cb6597246b0af1f9639bc8a8ec3
 - Last GitHub sync: none
 - Pending push: True
