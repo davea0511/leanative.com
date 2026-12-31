@@ -53,6 +53,7 @@
 - dec-0002: Primary website call to action -> Replace Contact Us with Book a Workflow Waste Audit (stage, 03. ICP & Pain-Point Validation)
 - dec-0003: Public pricing and lead funnel -> Publish starting prices openly and replace free discovery calls with a short qualifying form leading into the paid audit (stage, 04. Unit Economics & Pricing Stress-Test)
 - dec-0004: Recommended offer ladder -> 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer (stage, 04. Unit Economics & Pricing Stress-Test)
+- dec-0005: Documentation source of truth -> Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md); Google Drive holds Google-native files and binary assets (stage, 04. Unit Economics & Pricing Stress-Test)
 
 ## Open questions
 
@@ -60,6 +61,6 @@ No open questions.
 
 ## Sync
 
-- Last commit: bc6d7fe5b3915cb6597246b0af1f9639bc8a8ec3
+- Last commit: 546092479e6f046f018474d0c28724a35aba4c80
 - Last GitHub sync: none
 - Pending push: True

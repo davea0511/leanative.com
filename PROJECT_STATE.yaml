@@ -216,8 +216,18 @@ decisions:
   decided_by: David Saul Austin
   quantifiable_impact: Estimated gross margin about 40% audit, 45% bespoke to 60%
     factory-reused build, 58% retainer
+- decision_id: dec-0005
+  date: '2026-12-31T05:14:37Z'
+  stage: 04. Unit Economics & Pricing Stress-Test
+  is_gate: false
+  topic: Documentation source of truth
+  choice: 'Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md);
+    Google Drive holds Google-native files and binary assets'
+  rationale: Avoid drift between duplicate .md and Google Doc copies.
+  decided_by: David Saul Austin
+  quantifiable_impact: ''
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: bc6d7fe5b3915cb6597246b0af1f9639bc8a8ec3
+  last_commit_sha: 546092479e6f046f018474d0c28724a35aba4c80
   pending_push: true
