@@ -374,5 +374,5 @@ open_questions:
   resolved_decision_id: null
 sync:
   last_synced_at: null
-  last_commit_sha: 85cd4affbbc7756e85ce223614fbcbdd6e2a38b7
+  last_commit_sha: ccb827eef74c7384b33e873b913fe76b6c64de23
   pending_push: true
