@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T22:38:00Z'
+updated_at: '2026-12-31T22:40:03Z'
 status: in_play
 current_track: A
-current_stage: 05. Unit Economics & Pricing Stress-Test
+current_stage: 02. Market Landscape & Trends
 next_gate: 09. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -207,13 +207,19 @@ stages:
     model_run_id: null
     deeper_focus: []
   02. Market Landscape & Trends:
-    status: not_started
+    status: succeeded
     run_count: 0
-    last_run_at: null
-    artifact_path: null
+    last_run_at: '2026-12-31T22:40:02Z'
+    artifact_path: docs/discovery/02.-market-landscape-trends.md
     source_count: 0
-    summary: ''
-    artifact_history: []
+    summary: Landscape backfill.
+    artifact_history:
+    - run_number: 0
+      artifact_path: docs/discovery/02.-market-landscape-trends.md
+      run_at: '2026-12-31T22:40:02Z'
+      summary: Landscape backfill.
+      trigger: initial
+      status: current
     model_run_id: null
     deeper_focus: []
 metrics:
@@ -313,6 +319,97 @@ metrics:
     stage: 04. Unit Economics & Pricing Stress-Test
     recorded_at: '2026-12-31T05:15:01Z'
     source: PRD v1.0 section 8.2
+  - name: Worldwide IT Spending (2026)
+    value: 6370
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Gartner (July 2026 Forecast)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJ13BmHiJci6GtA0_cNXN7IkWxtZF039vO6aN2evgwBqMgcdM3zQ10wMCSFTW7KSAHPuL-t5kWI-sMfLUvKDeEAi9K2klUeeq4MCKEXUTOGzdeUM7cbxfBN5xWeneQPVMPuVD3Omr__EEGbJU90yR-sda9Dw4pP-NnayI8fXbzCqIFUiGxYuVLBdiMmQRqye6PcVxdYslLuNVLQsFknE4dv3SCI1oh_oVzFcVyz5PmVMpvrybGoz40h8ZZT_TysBLEtLxiNikP913bqG24T9UbPH_wcZNxm_vPMlE=
+    confidence: high
+    run_number: 0
+  - name: Global Custom Software Development Market Size (2026 TAM Proxy)
+    value: 53.5
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Grand View Research (2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExvuLnR7BURWHSv3GPhz59Y5mKHTw4L68Y2SkC_MdcO-ihVq0KOF5b4RsEQQQ-aZe9_ECSc0fQ7NF5Tc0EkmkbJV9ludGDelURMvURnk19uXqDQ4LS10BrPC9-zOJh1sMD6krhFz913xsBsZyoMHP-wZMm3jDaMoN5lvbkRq-Vj2frHgsrQJ74MaaM8ktoxTG5_G0=
+    confidence: high
+    run_number: 0
+  - name: U.S. Custom Software Development Market Size (2026 SAM Baseline)
+    value: 12.42
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Horizon / Grand View Research
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvuPmYbYXC9BSVgJKYclNRBRPw9sDtQHDZVWzfQZGi0Ut8SQm7DBOUO6IOUFhwfrP3RgQ9CAsJkkiJyZgFstc_j7NqEbJUDucaKCkcY_kF7FjbEuQoDcjJqq_Lbz5h9pds-vzUxgS_YtDsXQsu7Ma3ACy3_p1qe-AZjtFaEUw1q18chxlSaPRy-blygZBoJS-HCjHtjWC2SQ==
+    confidence: medium
+    run_number: 0
+  - name: Global AI in Software Development Market Size (2026)
+    value: 1.3
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Grand View Research (2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdCIJpATihFNQv0X7HgonTLDJ9tf5GfPBn53bOYRjWp43aO0hjThTyNOYL-rdi1UpXMZl8F7GZkjCo3qM6Aa7nGG5rLIBWZQixBx7c0F1Eaj5WnYuZ4P39YVnAq6Y4XddwO50Oxo4CMpxYinAycYCyFNRRqfdkK4QqgfPWh18hS35aQY2OPcYBTl5dF4RGNA==
+    confidence: medium
+    run_number: 0
+  - name: Global Web Design Services Market Size (2026)
+    value: 67.25
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Coherent Market Insights (Dec 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM-52hjqHxrrsnCn796hhJKjGm69iC0pFN4_JH9hyB59bIt5KzE31fUksSoQdM4smKZQuNgxcA--30bWsZx9_CU-MrUqvVS5QCdeq5wb_lSfOdTKPnOAwV4o1fqa85cLlpFbrFX1K3xseyKiOdvnZTO3wJzJ1vyAZcSAq8D1B1fS0dx17qsfMEOLrwRTzC_DTRv1t3Vw2-MbX4pVuRQC6dwjCd-yvOBqFQAAYtP3aVjg16vrI_L1KPO3KYvPCxKCZPyBkVFSdavaceybMD
+    confidence: medium
+    run_number: 0
+  - name: Global Headless CMS Market Size (2026)
+    value: 2.0
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Grand View Research (June 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAft37rN6plV42jlrzPp8Tq12j46u3FsRRWUTvihkGnXevWR3BQAG_AZS64m0LTigOP67g1RfQb1ouQ8aP1ortH82X-k981RAadZjVFmyx0MUFiz1NhAheU9J0xd1t--PRy339TXGV94IY4gZ3732l0s6FDfU55W-U3p7v6Vma8bObrAO1UqbIEld3fPL12otgyHhOEYWKts7dev5BuMy3rOH2
+    confidence: medium
+    run_number: 0
+  - name: AI Referral Conversion Rate vs. Google Organic
+    value: 14.2
+    unit: percent (vs 2.8% organic)
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Ewan Mak / Industry Benchmarks (2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuZXa1Q3vzeZPFsvBz7xGHxDHyONstVfrnUCQqybddRIMPudzFm6xsJ9-UIdzHVzp_E2Vq6QorZTjIvCckC5MVvizyumdQYVjDGcH5mL8ULx2wAS00D931ydCH5t3c7nrsO4qK5fkVKoBarh2aPUEvAl9ZxYWPGwgjvB-jtgi6JaxiI62REq17gZnkutHUKYi493l7cyFDqA==
+    confidence: medium
+    run_number: 0
+  - name: B2B Buyers Using AI Tools in Research
+    value: 73
+    unit: percent
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Omnibound AEO Statistics (July 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6NvPT6P1x3yT6pN-QEBkFI4wJB2R8ZbyIKGEIR7QfohZFq8lfd2xJqvCjCbA2UsLZKt8CC8yDe3rXHTpwaEZvtSW06VBmSDGB1eS-Gz3eEtgZmBh8CE_zA_LCPFxKBMP1YrUSqXPCKTXxhZIQFb9Jaa_WF-A4prahvFm1QQ==
+    confidence: medium
+    run_number: 0
+  - name: Leanative.com Digitally Active U.S. SAM (Derived Guess)
+    value: 1.94
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Internal Stage 02 Estimate (15.6% Forrester in-market rate x $12.42B U.S.
+      SAM)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkJLBsiUMs55t3inxkHBEOf5A62YCGvi6EYUj5ZFUcqtj-_OWeZRKVZGKBFeSRAVUtU9GgT4FLmRSbfs1ZHOqx7u3hZyPl8e6oh-teJNCdvYdXzDdJqz0UEtNennZbj4LhMG9dfkDK3gw8lHaUwQ==
+    confidence: low
+    run_number: 0
+  - name: Leanative.com Year 1-2 Website-Sourced SOM (Guess)
+    value: 0.25-1.50
+    unit: USD millions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2026-12-31T22:40:02Z'
+    source: Internal Stage 02 Bottom-Up Funnel Guess
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnVtgnYb5yaOaKoSUDyTlQyzvgTpntzYZVkE8V0Wi_1GAX35_fMdDDMalP-yexnSeixWSZev40zD5OwCL8bowmE7teVfgdsrg8Fo06
+    confidence: low
+    run_number: 0
 pricing_scenarios:
   one_time:
   - label: Workflow Waste Audit
@@ -436,6 +533,51 @@ decisions:
     evidence_refs: []
     pattern_ids: []
   authored_by: owner
+- decision_id: dec-0006
+  date: '2026-12-31T22:40:02Z'
+  stage: 02. Market Landscape & Trends
+  is_gate: false
+  topic: stage decision
+  choice: ''
+  reason:
+    reason_category: null
+    reason_text: leanative.com currently hosts only a placeholder page and no exclusion
+      or commercial offer file was present in Stage 02 inputs.
+    evidence_refs: []
+    pattern_ids: []
+  decided_by: factory
+  authored_by: factory_model
+  quantifiable_impact: ''
+- decision_id: dec-0007
+  date: '2026-12-31T22:40:02Z'
+  stage: 02. Market Landscape & Trends
+  is_gate: false
+  topic: stage decision
+  choice: ''
+  reason:
+    reason_category: null
+    reason_text: Prevents premature competitor selection while capturing all infrastructure,
+      distribution, and regulatory dependencies affecting site build and conversion.
+    evidence_refs: []
+    pattern_ids: []
+  decided_by: factory
+  authored_by: factory_model
+  quantifiable_impact: ''
+- decision_id: dec-0008
+  date: '2026-12-31T22:40:02Z'
+  stage: 02. Market Landscape & Trends
+  is_gate: false
+  topic: stage decision
+  choice: ''
+  reason:
+    reason_category: null
+    reason_text: All four rules are actively enforced or shifting traffic distribution
+      as of late 2026.
+    evidence_refs: []
+    pattern_ids: []
+  decided_by: factory
+  authored_by: factory_model
+  quantifiable_impact: ''
 open_questions:
 - id: q-0001
   stage: 05. Unit Economics & Pricing Stress-Test
@@ -469,9 +611,43 @@ open_questions:
   resolved_decision_id: null
   raised_at: null
   owner: ''
+- id: q-0005
+  stage: 02. Market Landscape & Trends
+  question: Are there approved exclusion decisions (excluded regions, verticals, customer
+    tiers, or tech stacks) from Stage 01 or human gates that must constrain Stage
+    03?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2026-12-31T22:40:02Z'
+  owner: ''
+- id: q-0006
+  stage: 02. Market Landscape & Trends
+  question: What is Leanative's primary commercial offer advertised on leanative.com
+    (e.g., AI-native custom software factory services, productized SaaS builds, or
+    developer factory tooling) and target deal size?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2026-12-31T22:40:02Z'
+  owner: ''
+- id: q-0007
+  stage: 02. Market Landscape & Trends
+  question: Will leanative.com target U.S./North America only or also EU/UK buyers
+    (determining mandatory EAA/EU AI Act Article 50 scope)?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2026-12-31T22:40:02Z'
+  owner: ''
+- id: q-0008
+  stage: 02. Market Landscape & Trends
+  question: Which CMS and hosting architecture will Leanative adopt (e.g., composable
+    Astro/Next.js + Sanity on Cloudflare/Vercel vs. Webflow)?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2026-12-31T22:40:02Z'
+  owner: ''
 sync:
-  last_synced_at: '2026-12-31T22:38:00Z'
-  last_commit_sha: b55c931a3d9dc77f5dd101346b1968703c735046
+  last_synced_at: '2026-12-31T22:40:03Z'
+  last_commit_sha: b576809a159799eb7cb5491b7a0b3cc5e94aea29
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null
