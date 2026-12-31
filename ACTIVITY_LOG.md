@@ -13,3 +13,4 @@
 - 2026-12-31T05:14:37Z | decision | dec-0004 Recommended offer ladder
 - 2026-12-31T05:14:37Z | decision | dec-0005 Documentation source of truth
 - 2026-12-31T05:15:01Z | metrics_recorded | Recorded ICP, pricing scenarios, margins, decisions-related metrics and open questions from Stages 03-04 and PRD v1.0
+- 2026-12-31T05:15:02Z | pricing | loaded 9 competitors and 24 scenarios from the Stage 02 write-up table into data/pricing.db
