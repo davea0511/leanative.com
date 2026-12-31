@@ -4,7 +4,7 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2026-12-31T05:14:35Z'
+updated_at: '2026-12-31T05:14:36Z'
 status: discovery
 current_track: A
 current_stage: 04. Unit Economics & Pricing Stress-Test
@@ -185,8 +185,17 @@ decisions:
   rationale: David agreed with the Stage 03 recommendations (Dec 30, 2026).
   decided_by: David Saul Austin
   quantifiable_impact: ''
+- decision_id: dec-0002
+  date: '2026-12-31T05:14:36Z'
+  stage: 03. ICP & Pain-Point Validation
+  is_gate: false
+  topic: Primary website call to action
+  choice: Replace Contact Us with Book a Workflow Waste Audit
+  rationale: Stage 03 recommendation accepted by David.
+  decided_by: David Saul Austin
+  quantifiable_impact: ''
 open_questions: []
 sync:
   last_synced_at: null
-  last_commit_sha: 7579977e7e31608730801da8c9eefd403720f75f
+  last_commit_sha: ac14fc5db18250d601e8c7e9f115dc9c6d418b56
   pending_push: true
