@@ -7,8 +7,8 @@
 - Track: A
 - Current stage: 06. Unit Economics & Pricing Stress-Test
 - Next gate: 10. Human Go/No-Go Review Gate
-- Blocked on: none
-- Updated: 2027-01-01T07:00:45Z
+- Blocked on: decision gate after 02. Market Landscape & Trends
+- Updated: 2027-01-01T07:01:03Z
 
 ## Links
 
@@ -22,7 +22,7 @@
 | Stage | Status | Runs | Last run | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
-| 02. Market Landscape & Trends | succeeded | 0 | 2027-01-01T07:00:40Z | Landscape backfill. |
+| 02. Market Landscape & Trends | awaiting_review | 0 | 2027-01-01T07:00:40Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
 | 04. Key Differentiator Stress-Test | not_started | 0 |  |  |
 | 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
@@ -76,7 +76,7 @@
 
 ## Sync
 
-- Previous content commit: ee450c2c760ca9896520d2612c263214423f0221
+- Previous content commit: 07c560ba002ccde86728a9233eb1ee8b4629ccfe
 - Last GitHub sync: 2027-01-01T07:00:45Z
-- Pending push: False
+- Pending push: True
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.

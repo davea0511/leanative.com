@@ -4,12 +4,12 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-01T07:00:45Z'
+updated_at: '2027-01-01T07:01:03Z'
 status: in_play
 current_track: A
 current_stage: 06. Unit Economics & Pricing Stress-Test
 next_gate: 10. Human Go/No-Go Review Gate
-blocked_on: null
+blocked_on: decision gate after 02. Market Landscape & Trends
 github_repo: https://github.com/davea0511/leanative.com.git
 vikunja_project_id: 3
 vikunja_task_id: 10
@@ -207,7 +207,7 @@ stages:
     model_run_id: null
     deeper_focus: []
   02. Market Landscape & Trends:
-    status: succeeded
+    status: awaiting_review
     run_count: 0
     last_run_at: '2027-01-01T07:00:40Z'
     artifact_path: docs/discovery/02-market-landscape-trends.md
@@ -226,7 +226,7 @@ stages:
       summary: Landscape backfill.
       trigger: initial
       status: current
-    model_run_id: null
+    model_run_id: run-0001
     deeper_focus: []
   04. Key Differentiator Stress-Test:
     status: not_started
@@ -752,8 +752,8 @@ open_questions:
   owner: ''
 sync:
   last_synced_at: '2027-01-01T07:00:45Z'
-  last_commit_sha: ee450c2c760ca9896520d2612c263214423f0221
-  pending_push: false
+  last_commit_sha: 07c560ba002ccde86728a9233eb1ee8b4629ccfe
+  pending_push: true
 prd_updated_at: null
 prd_commit_sha: null
 source_of_truth: github
@@ -797,14 +797,43 @@ value_chain:
   step_count: 0
   player_count: 0
   approved_exclusion_count: 0
-gate_reviews: []
+gate_reviews:
+- gate_id: gate-0001
+  stage: 02. Market Landscape & Trends
+  stage_run_number: 0
+  memo_path: docs/discovery/02-gate-memo.md
+  memo_written_at: '2027-01-01T07:01:03Z'
+  model_run_id: run-0001
+  recommended_decision: null
+  recommendation_rationale: ''
+  status: awaiting_decision
+  patterns: []
+  pivot_options: []
 pivots: []
 status_history:
 - from: discovery
   to: in_play
   changed_at: '2026-12-31T21:45:04Z'
   decision_id: null
-model_runs: []
+model_runs:
+- model_run_id: run-0001
+  stage: 02. Market Landscape & Trends
+  gate_id: null
+  purpose: gate_memo
+  provider: gemini
+  model: gemini-4-hydrogen
+  model_version: ''
+  prompt_id: gate_memo
+  prompt_version: 1.2.0
+  web_search: false
+  started_at: '2027-01-01T07:00:47Z'
+  finished_at: '2027-01-01T07:01:03Z'
+  input_tokens: null
+  output_thinking_tokens: null
+  estimated_cost_usd: null
+  attempts: 1
+  result: ok
+  artifact_path: docs/discovery/02-gate-memo.md
 prd_consistency_checks: []
 repo_provisioning:
   created_by: manual
