@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-01T06:57:50Z'
+updated_at: '2027-01-01T07:00:43Z'
 status: in_play
 current_track: A
-current_stage: 06. Unit Economics & Pricing Stress-Test
+current_stage: 02. Market Landscape & Trends
 next_gate: 10. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -209,7 +209,7 @@ stages:
   02. Market Landscape & Trends:
     status: succeeded
     run_count: 0
-    last_run_at: '2026-12-31T22:40:02Z'
+    last_run_at: '2027-01-01T07:00:40Z'
     artifact_path: docs/discovery/02-market-landscape-trends.md
     source_count: 0
     summary: Landscape backfill.
@@ -217,6 +217,12 @@ stages:
     - run_number: 0
       artifact_path: docs/discovery/02.-market-landscape-trends.md
       run_at: '2026-12-31T22:40:02Z'
+      summary: Landscape backfill.
+      trigger: initial
+      status: current
+    - run_number: 0
+      artifact_path: docs/discovery/02-market-landscape-trends.md
+      run_at: '2027-01-01T07:00:40Z'
       summary: Landscape backfill.
       trigger: initial
       status: current
@@ -418,6 +424,69 @@ metrics:
     recorded_at: '2026-12-31T22:40:02Z'
     source: Internal Stage 02 Bottom-Up Funnel Guess
     source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFnVtgnYb5yaOaKoSUDyTlQyzvgTpntzYZVkE8V0Wi_1GAX35_fMdDDMalP-yexnSeixWSZev40zD5OwCL8bowmE7teVfgdsrg8Fo06
+    confidence: low
+    run_number: 0
+  - name: Global AI Consulting Services Market (2026)
+    value: 11.91
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: Fortune Business Insights (Dec 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N
+    confidence: medium
+    run_number: 0
+  - name: Global Agentic AI Consulting Services Market (2026)
+    value: 3.55
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: Mordor Intelligence (Sep 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwMGTt1QXNnDUsbHRJ-6ZZOS8QwxcnDsTzJeJcygbk09-M-Mb63-1ubGwwVY1eS0YZ0eh-X4QcuhHe_4uP9NFAaveJ5SHqdMOoLFlFuWqEz3KcKNBmzdkwot_tg_DXCyGlDDiX0isXikluAH03y0-kdGub3zsyCbkl_ThtfuLgtNph-A2pau9EMpFbL5_BJQ==
+    confidence: medium
+    run_number: 0
+  - name: Global Workflow Automation Market (2026)
+    value: 26.01
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: Mordor Intelligence (Aug 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkEsp5HAQaX-Dmh-B7r2IVPFcTdStqKQOPn5AlL1yiWBJKgnOuFNWhB6f7mK322c2SrKF5bl5cys41MOLruVnoR0Pix9i7EqEbeF_Qnal7vTbQTZtV0gGr3Qp7PWfML9aKPLGRexWbpy5fbxG2oTPoKBBLXSRsoPgGG0y-OFj4Hp-KOW8=
+    confidence: high
+    run_number: 0
+  - name: U.S. Small Employer Firms (<500 employees)
+    value: 6395635
+    unit: firms
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: SBA Office of Advocacy (Feb 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5oxsl00FIL7R6D2NAM7XJLZn7rVYtvBes6Tp8gardCoCnZcBHk-cZWttfdelK-5BuyInOHREu6we0Wt4Dm-hfrS3BweOwnWcDalF8cdteTvzIdlRSnmuEN4Aah0Z84duN6GZpcwfjI2uwPi34yLj32E-ljKpSy0dCJusaIHgUjaWD_bqt2phTdL31OilVRNt9E3Cers=
+    confidence: high
+    run_number: 0
+  - name: U.S. Small Business AI Usage Rate (Any Tool, 2026)
+    value: 66
+    unit: percent
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: U.S. Chamber of Commerce (2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCqQMELcSF0BwCue13pI1LP7-vp_U-WfgU2EhjBzIqfV0gwPIp2tuW_4TD2FI9TVPewRNzL5diH9DEe10JmReLZnpbdtOEE6vUEPaXBs_aXtfhQwr8UqwKXIkX3X6d3ylmEXacVYu7zmlQ1WpuvFNMJWrFTRoH1PXC2BNmKMk4y4DxBSUp7QqJQbNazG6y9k4irp4Naa-gc4pjTlo5-tGDLa84EL9j5mrkxYxH0kKERCjhEFirqDs3YswESWVghapIyzHCzim0G_gu
+    confidence: high
+    run_number: 0
+  - name: Forecast Agentic AI Project Cancellation Rate by End of 2027
+    value: 40
+    unit: percent (>40%)
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: Gartner (Jun 2025 / Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM8Dw73ke2HMD-L7oINnHLTVUZ01LUOCLyzAZElWEFCrG0Tk6dnmsN_UREM8Vahxdtkyg1WhF6cupaELtFkG4Ja7eea4hXpUSbvAzJMJmNXQAoJQoMO4i1YRxzGKV7FkyK_YLmy4vtsSZKA5pquMUF6tDr2NhX3cJbqwKJOqbWwuUqiAnNjzfz_xxi85U0BuZTK1L0h6OhKHBm_vWGI6yguqWFE-wwVarhMOiAoFu3Og9v4eWxgyz0NdNVzNgPEIMp_q4tN3IHm8yFUb4=
+    confidence: high
+    run_number: 0
+  - name: Derived U.S. SMB Multi-Party AI Consulting SAM
+    value: 950
+    unit: USD millions / year
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-01T07:00:40Z'
+    source: Derived estimate from Fortune Business Insights & SBA data
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N
     confidence: low
     run_number: 0
 pricing_scenarios:
@@ -655,9 +724,35 @@ open_questions:
   resolved_decision_id: null
   raised_at: '2026-12-31T22:40:02Z'
   owner: ''
+- id: q-0009
+  stage: 02. Market Landscape & Trends
+  question: Which specific multi-party U.S. SMB vertical (e.g., commercial trades/construction,
+    logistics/3PL, or outsourced healthcare/billing ops) demonstrates the highest
+    urgency and willingness to pay $5,000 upfront for a Workflow Waste Audit?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:00:40Z'
+  owner: ''
+- id: q-0010
+  stage: 02. Market Landscape & Trends
+  question: What channel economics (referral fees vs. co-delivery) work best with
+    fractional COOs, CPAs/ProAdvisors, and vertical SaaS consultants?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:00:40Z'
+  owner: ''
+- id: q-0011
+  stage: 02. Market Landscape & Trends
+  question: Which Texas TRAIGA / Colorado SB 26-189 compliance artifacts (audit logs,
+    ADMT disclosures, human review SLAs) should be packaged into Leanative's standard
+    build deliverables?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:00:40Z'
+  owner: ''
 sync:
-  last_synced_at: '2027-01-01T06:57:50Z'
-  last_commit_sha: 41bf435aaab728b881621480abeb38e1d2b43972
+  last_synced_at: '2027-01-01T07:00:43Z'
+  last_commit_sha: 4515e852597316d78b3521fedb25fde51961b035
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null
@@ -764,7 +859,10 @@ stage_title_history:
 - from: 10. Graduated to PRD / Archived
   to: 11. Graduated to PRD / Archived
 description: ''
-analysis_focus: "Analyze Leanative as an AI automation consulting business: its services, target buyers, competitors and market. Use the Stage 01 thesis and docs/PRD.md for the offer, pricing and target customer. Treat the leanative.com website only as its marketing channel, not as the product."
+analysis_focus: 'Analyze Leanative as an AI automation consulting business: its services,
+  target buyers, competitors and market. Use the Stage 01 thesis and docs/PRD.md for
+  the offer, pricing and target customer. Treat the leanative.com website only as
+  its marketing channel, not as the product.'
 key_differentiators: []
 parent_product_slug: ''
 parent_task_id: null

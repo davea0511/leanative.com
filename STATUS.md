@@ -5,10 +5,10 @@
 - Owner: David Saul Austin
 - Status: in_play
 - Track: A
-- Current stage: 06. Unit Economics & Pricing Stress-Test
+- Current stage: 02. Market Landscape & Trends
 - Next gate: 10. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2027-01-01T06:57:50Z
+- Updated: 2027-01-01T07:00:43Z
 
 ## Links
 
@@ -22,7 +22,7 @@
 | Stage | Status | Runs | Last run | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
-| 02. Market Landscape & Trends | succeeded | 0 | 2026-12-31T22:40:02Z | Landscape backfill. |
+| 02. Market Landscape & Trends | succeeded | 0 | 2027-01-01T07:00:40Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
 | 04. Key Differentiator Stress-Test | not_started | 0 |  |  |
 | 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
@@ -70,10 +70,13 @@
 - q-0006: What is Leanative's primary commercial offer advertised on leanative.com (e.g., AI-native custom software factory services, productized SaaS builds, or developer factory tooling) and target deal size?
 - q-0007: Will leanative.com target U.S./North America only or also EU/UK buyers (determining mandatory EAA/EU AI Act Article 50 scope)?
 - q-0008: Which CMS and hosting architecture will Leanative adopt (e.g., composable Astro/Next.js + Sanity on Cloudflare/Vercel vs. Webflow)?
+- q-0009: Which specific multi-party U.S. SMB vertical (e.g., commercial trades/construction, logistics/3PL, or outsourced healthcare/billing ops) demonstrates the highest urgency and willingness to pay $5,000 upfront for a Workflow Waste Audit?
+- q-0010: What channel economics (referral fees vs. co-delivery) work best with fractional COOs, CPAs/ProAdvisors, and vertical SaaS consultants?
+- q-0011: Which Texas TRAIGA / Colorado SB 26-189 compliance artifacts (audit logs, ADMT disclosures, human review SLAs) should be packaged into Leanative's standard build deliverables?
 
 ## Sync
 
-- Previous content commit: 41bf435aaab728b881621480abeb38e1d2b43972
-- Last GitHub sync: 2027-01-01T06:57:50Z
+- Previous content commit: 4515e852597316d78b3521fedb25fde51961b035
+- Last GitHub sync: 2027-01-01T07:00:43Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.
