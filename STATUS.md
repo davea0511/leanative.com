@@ -5,10 +5,10 @@
 - Owner: David Saul Austin
 - Status: in_play
 - Track: A
-- Current stage: 05. Unit Economics & Pricing Stress-Test
-- Next gate: 09. Human Go/No-Go Review Gate
+- Current stage: 06. Unit Economics & Pricing Stress-Test
+- Next gate: 10. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2026-12-31T22:40:05Z
+- Updated: 2027-01-01T06:57:50Z
 
 ## Links
 
@@ -24,13 +24,14 @@
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
 | 02. Market Landscape & Trends | succeeded | 0 | 2026-12-31T22:40:02Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
-| 04. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
-| 05. Unit Economics & Pricing Stress-Test | succeeded | 1 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
-| 06. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
-| 07. Go-to-Market & Distribution Fit | not_started | 0 |  |  |
-| 08. Risk, Legal & Compliance Gate | not_started | 0 |  |  |
-| 09. Human Go/No-Go Review Gate | not_started | 0 |  |  |
-| 10. Graduated to PRD / Archived | not_started | 0 |  |  |
+| 04. Key Differentiator Stress-Test | not_started | 0 |  |  |
+| 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
+| 06. Unit Economics & Pricing Stress-Test | succeeded | 1 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
+| 07. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
+| 08. Go-to-Market & Distribution Fit | not_started | 0 |  |  |
+| 09. Risk, Legal & Compliance Gate | not_started | 0 |  |  |
+| 10. Human Go/No-Go Review Gate | not_started | 0 |  |  |
+| 11. Graduated to PRD / Archived | not_started | 0 |  |  |
 | 01. Backlog & Idea Intake | not_started | 0 |  |  |
 | 02. Modular PRD Drafting | not_started | 0 |  |  |
 | 03. Contract & Schema Lock | not_started | 0 |  |  |
@@ -50,11 +51,11 @@
 
 ## Decisions
 
-- dec-0001: Stage 03 ICP and positioning recommendations -> Accepted: target U.S. SMBs, lead verticals commercial GCs/specialty trades and property managers, positioning "Zero-waste AI automation for multi-party operations, with humans in the know", who-we-help/who-we-are-not-for section, human approval diagram (stage, 04. ICP & Pain-Point Validation)
-- dec-0002: Primary website call to action -> Replace Contact Us with Book a Workflow Waste Audit (stage, 04. ICP & Pain-Point Validation)
-- dec-0003: Public pricing and lead funnel -> Publish starting prices openly and replace free discovery calls with a short qualifying form leading into the paid audit (stage, 05. Unit Economics & Pricing Stress-Test)
-- dec-0004: Recommended offer ladder -> 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer (stage, 05. Unit Economics & Pricing Stress-Test)
-- dec-0005: Documentation source of truth -> Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md); Google Drive holds Google-native files and binary assets (stage, 05. Unit Economics & Pricing Stress-Test)
+- dec-0001: Stage 03 ICP and positioning recommendations -> Accepted: target U.S. SMBs, lead verticals commercial GCs/specialty trades and property managers, positioning "Zero-waste AI automation for multi-party operations, with humans in the know", who-we-help/who-we-are-not-for section, human approval diagram (stage, 05. ICP & Pain-Point Validation)
+- dec-0002: Primary website call to action -> Replace Contact Us with Book a Workflow Waste Audit (stage, 05. ICP & Pain-Point Validation)
+- dec-0003: Public pricing and lead funnel -> Publish starting prices openly and replace free discovery calls with a short qualifying form leading into the paid audit (stage, 06. Unit Economics & Pricing Stress-Test)
+- dec-0004: Recommended offer ladder -> 5,000 USD Workflow Waste Audit (one-time); Core Workflow Build 28,000 USD typical, published as starting at 18,000 USD; optional 3,500 USD/month Care Retainer (stage, 06. Unit Economics & Pricing Stress-Test)
+- dec-0005: Documentation source of truth -> Option A: GitHub is the single source of truth for Markdown docs (docs/PRD.md); Google Drive holds Google-native files and binary assets (stage, 06. Unit Economics & Pricing Stress-Test)
 - dec-0006: stage decision ->  (stage, 02. Market Landscape & Trends)
 - dec-0007: stage decision ->  (stage, 02. Market Landscape & Trends)
 - dec-0008: stage decision ->  (stage, 02. Market Landscape & Trends)
@@ -72,7 +73,7 @@
 
 ## Sync
 
-- Previous content commit: 403a7a812fea7ceb820741d26a301f4bdd7ec104
-- Last GitHub sync: 2026-12-31T22:40:05Z
+- Previous content commit: 41bf435aaab728b881621480abeb38e1d2b43972
+- Last GitHub sync: 2027-01-01T06:57:50Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.
