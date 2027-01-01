@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-01T07:01:04Z'
+updated_at: '2027-01-01T07:03:21Z'
 status: in_play
 current_track: A
-current_stage: 06. Unit Economics & Pricing Stress-Test
+current_stage: 04. Key Differentiator Stress-Test
 next_gate: 10. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -229,13 +229,19 @@ stages:
     model_run_id: run-0001
     deeper_focus: []
   04. Key Differentiator Stress-Test:
-    status: not_started
+    status: succeeded
     run_count: 0
-    last_run_at: null
-    artifact_path: null
+    last_run_at: '2027-01-01T07:03:21Z'
+    artifact_path: docs/discovery/04-key-differentiator-stress-test.md
     source_count: 0
-    summary: ''
-    artifact_history: []
+    summary: Differentiator backfill.
+    artifact_history:
+    - run_number: 0
+      artifact_path: docs/discovery/04-key-differentiator-stress-test.md
+      run_at: '2027-01-01T07:03:21Z'
+      summary: Differentiator backfill.
+      trigger: initial
+      status: current
     model_run_id: null
     deeper_focus: []
 metrics:
@@ -488,6 +494,51 @@ metrics:
     source: Derived estimate from Fortune Business Insights & SBA data
     source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N
     confidence: low
+    run_number: 0
+  - name: Agentic AI project cancellation forecast by end of 2027
+    value: 40
+    unit: percent_minimum
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-01T07:03:21Z'
+    source: Gartner (June 2025 / Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOkHD_n_UnWdY2qXWnF0IUT_ZXs6gudwC3XDVsGhfAnrPdBhLXj907Rs9XUDog0OZgvUslxXB3JeIcdzraJlrx66V8z3LIHIfJnePG5KUtEQHxTfb0kbm9NhXIiPHg9QiOx1D3fPftniqaRwcopXVWKK4HwT0cJXpVBf5UHvx223FFD6cGfjuxQVjlbzN0sNyLG-zRY4XCbXBdJ3cATxFyqcy8XXd3g9t5g0WDqVp9aprnIDHzpXJL2XwZcnKccRgU1GKNRPugpMjqV3M=
+    confidence: high
+    run_number: 0
+  - name: Small businesses using AI vs. fully embedded in core operations
+    value: 14
+    unit: percent_fully_embedded_vs_76_percent_using
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-01T07:03:21Z'
+    source: Goldman Sachs 10,000 Small Businesses Voices (March 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYlsI59jbAtQyz9XVCmxfFcdSWTl3AgmW9md4HCS4U3S21GBU8YkMh5p02CRqCyBEtnsMhZQEqthK6Fu435Oqh_pU-hXrf0gMr5cbXbvo_k37kgbF33VlG1v4D1shjjS9yppIe1d0i3IdhWqlKm9P3cDg-8fgThazlMm0nz_tdaEgZM6GW3VA3qM2aitiO4AtRXtY9gg25coHuuOnNVCD_xo_B6Omgvrfn8W1HY1VrmuRrwq2bt9CxxSdbB8UBOQ==
+    confidence: high
+    run_number: 0
+  - name: Median AI automation agency entry price (workflow vs. agent across 48 agencies)
+    value: 3558
+    unit: USD_agent_median_vs_1000_USD_workflow_median
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-01T07:03:21Z'
+    source: Aumiqx via Syncxperts (Sept/Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWK6PcU_bQdo0VV968japELYx7G9nsXKfIfD9Sns1caynPOdkNAYnzd6lIlGhBkHi7eoxd-XFHQTNP27J3tKSDgPhu41Hq_gn9sYGFkHhxp2zRsuqJ1WiFrgVVn3PYLSV2RNZtnhte9AELsb8Q
+    confidence: high
+    run_number: 0
+  - name: RPA firms experiencing weekly bot breakage
+    value: 45
+    unit: percent
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-01T07:03:21Z'
+    source: Forrester Consulting via Skills Technology Solutions
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoQrY94w3hwfDuEHmXkq4mveHadz4yZcbDi7jKjyodA-4XzIOudDyeRN_hS4CD69n2MwZWdCjrJqnErj82bTCSROJuX2a2H958gRMtSH5v_4-RDe1Ufwbb_zfS9McKCf7wE5wMgOY40AIx_SbBGOzslJ4ewUUsZJn3jm5dRY6lIxCd-XGLQ6X
+    confidence: medium
+    run_number: 0
+  - name: Competing paid AI audit prices (credited toward builds)
+    value: 2500
+    unit: USD_OperatorZero_and_XRAY_vs_5000_AWcode_and_750_Alpenglow
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-01T07:03:21Z'
+    source: OperatorZero / AWcode / 3rd Brain Pricing Verification (Dec 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe2LFV8dJoE09eBV83BJaVVghqwEFOUImummnwOfq6wrL6bXlS-U6Cro1r-PiEu4Y-BHNRe5NWtkTrOzj6ezt-lQjABt92hpr5ao0NGeQr0bu_oK_EIjXxI-lTADlGSfL-CVjW6P0xJmyH5cRsfwMpdgnDrVlHsoBgulTzJ8avgQPk0uDW
+    confidence: high
     run_number: 0
 pricing_scenarios:
   one_time:
@@ -750,9 +801,42 @@ open_questions:
   resolved_decision_id: null
   raised_at: '2027-01-01T07:00:40Z'
   owner: ''
+- id: q-0012
+  stage: 04. Key Differentiator Stress-Test
+  question: Which 1-2 U.S. SMB verticals (e.g., specialty construction/trades, 3PL/freight,
+    healthcare staffing) combine high external-party chasing pain with high budget
+    authority for $15K+ custom builds?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:03:21Z'
+  owner: ''
+- id: q-0013
+  stage: 04. Key Differentiator Stress-Test
+  question: Will SMB ops leaders accept an optional $500-$1,000/month Break-Fix &
+    Drift SLA alongside full client IP ownership?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:03:21Z'
+  owner: ''
+- id: q-0014
+  stage: 04. Key Differentiator Stress-Test
+  question: What is the real-world completion rate of external subcontractors/vendors
+    interacting via zero-onboarding email/SMS workflows?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:03:21Z'
+  owner: ''
+- id: q-0015
+  stage: 04. Key Differentiator Stress-Test
+  question: Should Leanative standardize on a $2,500 or $5,000 credited audit price
+    point after testing conversion elasticity in Stage 05?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-01T07:03:21Z'
+  owner: ''
 sync:
-  last_synced_at: '2027-01-01T07:01:04Z'
-  last_commit_sha: 96ce916419d732cbba28a8f50be692dc02831a2a
+  last_synced_at: '2027-01-01T07:03:21Z'
+  last_commit_sha: 3e56cf9030bf5cb4567ff8b551148f5b7968499e
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null

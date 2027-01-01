@@ -5,10 +5,10 @@
 - Owner: David Saul Austin
 - Status: in_play
 - Track: A
-- Current stage: 06. Unit Economics & Pricing Stress-Test
+- Current stage: 04. Key Differentiator Stress-Test
 - Next gate: 10. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2027-01-01T07:01:04Z
+- Updated: 2027-01-01T07:03:21Z
 
 ## Links
 
@@ -24,7 +24,7 @@
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
 | 02. Market Landscape & Trends | awaiting_review | 0 | 2027-01-01T07:00:40Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
-| 04. Key Differentiator Stress-Test | not_started | 0 |  |  |
+| 04. Key Differentiator Stress-Test | succeeded | 0 | 2027-01-01T07:03:21Z | Differentiator backfill. |
 | 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
 | 06. Unit Economics & Pricing Stress-Test | succeeded | 1 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
 | 07. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
@@ -73,10 +73,14 @@
 - q-0009: Which specific multi-party U.S. SMB vertical (e.g., commercial trades/construction, logistics/3PL, or outsourced healthcare/billing ops) demonstrates the highest urgency and willingness to pay $5,000 upfront for a Workflow Waste Audit?
 - q-0010: What channel economics (referral fees vs. co-delivery) work best with fractional COOs, CPAs/ProAdvisors, and vertical SaaS consultants?
 - q-0011: Which Texas TRAIGA / Colorado SB 26-189 compliance artifacts (audit logs, ADMT disclosures, human review SLAs) should be packaged into Leanative's standard build deliverables?
+- q-0012: Which 1-2 U.S. SMB verticals (e.g., specialty construction/trades, 3PL/freight, healthcare staffing) combine high external-party chasing pain with high budget authority for $15K+ custom builds?
+- q-0013: Will SMB ops leaders accept an optional $500-$1,000/month Break-Fix & Drift SLA alongside full client IP ownership?
+- q-0014: What is the real-world completion rate of external subcontractors/vendors interacting via zero-onboarding email/SMS workflows?
+- q-0015: Should Leanative standardize on a $2,500 or $5,000 credited audit price point after testing conversion elasticity in Stage 05?
 
 ## Sync
 
-- Previous content commit: 96ce916419d732cbba28a8f50be692dc02831a2a
-- Last GitHub sync: 2027-01-01T07:01:04Z
+- Previous content commit: 3e56cf9030bf5cb4567ff8b551148f5b7968499e
+- Last GitHub sync: 2027-01-01T07:03:21Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.
