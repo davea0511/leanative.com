@@ -764,7 +764,7 @@ stage_title_history:
 - from: 10. Graduated to PRD / Archived
   to: 11. Graduated to PRD / Archived
 description: ''
-analysis_focus: ''
+analysis_focus: "Analyze Leanative as an AI automation consulting business: its services, target buyers, competitors and market. Use the Stage 01 thesis and docs/PRD.md for the offer, pricing and target customer. Treat the leanative.com website only as its marketing channel, not as the product."
 key_differentiators: []
 parent_product_slug: ''
 parent_task_id: null
