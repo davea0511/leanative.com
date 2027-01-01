@@ -4,12 +4,12 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-01T07:01:03Z'
+updated_at: '2027-01-01T07:01:04Z'
 status: in_play
 current_track: A
 current_stage: 06. Unit Economics & Pricing Stress-Test
 next_gate: 10. Human Go/No-Go Review Gate
-blocked_on: decision gate after 02. Market Landscape & Trends
+blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
 vikunja_project_id: 3
 vikunja_task_id: 10
@@ -751,9 +751,9 @@ open_questions:
   raised_at: '2027-01-01T07:00:40Z'
   owner: ''
 sync:
-  last_synced_at: '2027-01-01T07:00:45Z'
-  last_commit_sha: 07c560ba002ccde86728a9233eb1ee8b4629ccfe
-  pending_push: true
+  last_synced_at: '2027-01-01T07:01:04Z'
+  last_commit_sha: 96ce916419d732cbba28a8f50be692dc02831a2a
+  pending_push: false
 prd_updated_at: null
 prd_commit_sha: null
 source_of_truth: github
