@@ -4,168 +4,185 @@
 
 | name | role | classification | trend | confidence | source_url |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| OpenAI | foundation model & reasoning API supplier | supplier | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpT02fqPdvvsj5I_2yETSowhCHLuL2oXpbVH0lD3SMq23a0sR-bDZIj5TwALwYIH-oBBlB3PWgf_6LWx0jEMepl4lzwvn7sLk0hS-D3MaLDrC0jFRsbuRXT03K |
-| Anthropic | foundation model API supplier & MCP originator | supplier | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtKQjH3yeAl9WbuUoQ9Jck1tbAmSjnyMUxOezZec4swW4YIkFPVKDIs6PFlCoFp5TxiXQhhKB3a7FDMsn9O7Ra60pavCuUdc-3ZukRC0GUI8g69x8d2rgRmluarccy1xguw0wF_Tg= |
-| Amazon Web Services (AWS) | cloud compute, Bedrock model host & AgentCore runtime owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgrYI897SgTKPopRjyzUL-uj1A6BIvRuARWH1MHTBNj1FiDtB63-6SmzFTPKXtllfuDKhNN71m42o4n8Kczplx60YJdXkqWlFaEafBydQ3z_gloE208SbioiFRpabLi5xG |
-| Temporal Technologies | durable execution engine for long-running stateful workflows | complementor | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtmzzFTz8Xiu8t29w-wUChuE0TlV05hiCOcZ72rzQ9spQ-fuleYMCGlzSjqGpLlqY2YCrbd1Xk6mIXVBuK1Fg6rQOCDUWb4kTyYhtMj4tYsIe-xnilIasgqr_U_mn1ipl67bj0AenLlfE6n74RFcJ |
-| Linux Foundation / Agentic AI Foundation (AAIF) | vendor-neutral governance body for MCP & A2A standards | other | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcmVSpVqoIVm4nLS-cKwJbfwHTuRtz_GD3CF3Zqv76pL8gQa3Ac8mq2dys1EjsVLEUIGezy5QaaJ5_aVeYFWw3DlASSspq_GIWj1OO8-CyRv49qhOmn2FklUO58QYFRXrr0OcYzVwQ-A== |
-| Intuit (QuickBooks Online) | SMB accounting system of record & ProAdvisor ecosystem | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq |
-| ServiceTitan | vertical trades & field-service SaaS platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEgZANqLxxAOx_mbXPwm07auSNco3zPzZXmT9kMEiKSWroMLGkAzC2IS3XFH46eeRRXAH6z6DwxCmNMuVlnjr3ucDVH0IjAibdmCIokillTWZHWM6oD_0z9nYN-0RlxEZKVLxQigvhyn9eqE3FEIgDZOQp2emTq-GuiGDLg== |
-| Procore Technologies | construction project & subcontractor platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgsdwIfuL020SMvpAjRGZvKfGENkq_sHb4QXDTlItIs_ikpMoAVqfRGw2MbQr7-InMfI7uezSRA9cfIWFq1hauwUkKjUJ6mNwqwA-QJR-JLo0ywSCEcQvwyCCrHwd8pw6KmuYAu7m-KjTD4rfsJDkOBJnfuiPgPeZ5HaJ6o8ZpKAzimuttNztPt77EZtLWNc-55Lv9622REHjNdPX63IQuX7Mj3RGd5a_0w52LNdzyTfO6QVK0kQchnaewF2Pfrc3FIqIw78D- |
-| Zapier / Make / n8n | connector middleware & webhook execution ecosystem | complementor | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvzX5J150wx5DnSttA_P9uXwlBQ1JpF0LT7TvqE2KmHtAqhZ5QpOocHhc2NZhiAOVD5LJbl85WC_gYHvJ0PZkhs3qOVPPD7gbP5rzVc8nDcI9yrD_DACcek5FwBjDIwBy0viUOkPAdQlEHGw== |
-| LangChain (LangGraph / LangSmith) & WorkOS | agent orchestration, observability & MCP OAuth tooling partners | partner | Growing | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9UnSM3-FF0n31H5eeejrWwPfStfj7xYRSoiybxLGIGX6bdPdaK2jX9NXNanYn9E7fjWwGnVkd4sIqokQN_sbCi8VdZ-YqoyBGm14EaLi0KRDlYPYsUt3rx5ZjrvCUz_HkoylOUXV8ktAZVaq5tlQ= |
-| Fractional COOs, CPA Firms & SMB Peer Networks (NFIB / Vistage) | trusted SMB operational advisory & referral channel | channel | Growing | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64= |
+| Anthropic (Claude API & Claude Code) | supplier | supplier | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rqVmL40_ye2dBkPXZ2881lzzJHkfkN8f3HnEwRODzHZYR9mpJPXPVQzg_XqEt_0TI15s8evEVhsSD45Fx4SfzsaA1VnUGGiCgsg79qz5V3R8fpZ8uxSPZzzHau9LdFxA_hsO9KN3AYA= |
+| OpenAI (GPT-6 API) | supplier | supplier | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuzi0HM0NQVZYKHzdHT0-j09hEGPsYWwMmS6bEfOW3Ljj0mymoxiwYCkrbW_ZPHpT-8SXAo61xGyxYJ16Fy3dr0TYg8cGeSBfQzL5neYTGYcnNAxOoZw73gKbCmilicb-A44D8FftpdCWihJRmw7JigdHqGSQp8Q== |
+| AWS / Cloud & Edge Infrastructure | platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJf_Oje3gpiMYgBXDW4nWB7_Qo97z6cTzxyubteDKBMblr3yr_lINE2Hay3d3kxI5JZ1nDfDS7f7XVYx3e-1ue-BjKWjwcNWO5Qj2yzr0B6psz758t4X71wuoOnRoo5Ph7BBKp3hVFQ8XzJsxr |
+| Linux Foundation Agentic AI Foundation (MCP & A2A) | platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM= |
+| n8n | platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNOJVihsFlr4bXCUMAm3TYxgM7vzI9HVf67ZTPyPQtYrisxD14Iolrox2mzr2znqh8FrGjNeba7PtfoYMF5AlFHnohdxy3_zf2nkBWExvtliOybj7PX9Lr78BJxmRFHwsucEStjw== |
+| Microsoft Copilot Studio | platform owner | platform_owner | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3_dlBqXavyyWCFH6vVDM71UH_PAQ2M4jlGyfJ4yy4bVVc7lGse9TyrfHt_XUvX56SutAKqhQ5O5YIQptpxgIYKAyXjeLNA4qUvG427jryPk1vIxiAjJtknb8ycBUhBI6kdro43FMu |
+| Zapier & Make | platform owner | platform_owner | Stable | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNOJVihsFlr4bXCUMAm3TYxgM7vzI9HVf67ZTPyPQtYrisxD14Iolrox2mzr2znqh8FrGjNeba7PtfoYMF5AlFHnohdxy3_zf2nkBWExvtliOybj7PX9Lr78BJxmRFHwsucEStjw== |
+| ServiceTitan (Max & Atlas AI) | complementor | complementor | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpLeGWWX7YdF5UCSxvarM3RD_FYm5RK7ES_OGREJCJNjcYO-JD8H1McVAK74EM9EgvqgTwX9UAH638eC2Ju4imn6G-nR57qoE9QXX80mJfdZSwjG0nkIboy108VM721vj49QYzTwejBbb59RLBRYfDD1swdz2bS-Wub39cOQCeMhePiriT9GTgXUUkMveHQJxNKfcdAOkTGp1epkhCTfk= |
+| Procore (Procore AI & Datagrid) | complementor | complementor | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF05SEty1kdQYJciSYCdqifQl2HYsAh5YvA8B5LA4pAJwj77OIn4ejpSWE7SQdd50SYYJBtf7wnAMltzmcUI3y1-sTtwHJzZz9-xdgX-1LTtDY35kzmgG1nKli3apJ5vd1mjhxbeTtpVnj-iA= |
+| Intuit QuickBooks & HubSpot | complementor | complementor | Growing | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEb9BrUCdsrMaoXihINuvJSwMzaiBtpEtlDZS23WbnJQOncCLskmOiW-26gnC8rwtzBenKUwSAfi7z6k4jeKynrZpdTbs-umSx38b-8z7WzAH-F3-enMqBLHBu2FBV9yzhxIAIMb2gp_EoMd34pcSjnxd9mZEVslY= |
+| Fractional COOs, Vistage Chairs & SMB CPAs | partner | partner | Growing | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJjoeMH6MOuFod5DnxfQ9XASPnsw6G6ZfP80h7N0Lh5wZ6AvN_3BT6uHzSj4HB3S7uhSbqD7kDeLoy6SC8npYtCFhrBidUP3LNmra3tVbPWyhdo-ZO6C0BP_k= |
+| leanative.com & Founder Outbound/LinkedIn | channel | channel | Growing | medium |  |
 
 ## Market size
 
 | Measure | Value | Method | Sources | Guess |
 | :--- | :--- | :--- | :--- | :--- |
-| TAM | $11.91B | Top-down 2026 global AI Consulting Services valuation (growing 25.6% CAGR to $73.89B by 2034); corroborated by Future Market Insights ($13.7B) and Mordor Agentic AI Consulting ($3.55B). | Fortune Business Insights (Dec 2026); Future Market Insights (Dec 2026); Mordor Intelligence (Sep 2026) |  |
-| SAM | $950M | Top-down share of North America AI consulting (38.13% of $11.91B = $4.54B) multiplied by estimated 21% SMB multi-party operations share; cross-checked against SBA 6.4M U.S. employer firms. | Fortune Business Insights (Dec 2026); SBA Office of Advocacy (Feb 2026) | Derived estimate: the 21% SMB multi-party operations share of North America AI consulting is an analytical assumption, not directly reported. |
-| SOM | $350K–$600K | Bottom-up Year-1 founder-led capacity estimate: 15-20 Workflow Waste Audits ($5K) converting 50%-60% into 8-12 fixed 4-6 week builds ($25K-$40K). |  | Early planning guess based on Leanative PRD offer pricing and solo/software-factory delivery capacity. |
+| TAM | $11.91B | Top-down global AI consulting services market (2026), covering strategy, analytics, automation, application development, and integration (adjacent workflow automation market is $26.01B) | Fortune Business Insights (updated Dec 4, 2026) via Paul Okhrem AI Consulting Statistics 2026 |  |
+| SAM | $1.64B | Bottom-up U.S. SMB ICP model: 654,501 U.S. employer firms with 20-499 employees x 10% assumed addressable annual buyer share x $25,000 blended annual engagement ($459M across 4 core multi-party sectors alone) | U.S. Census Bureau SUSB 2022 (654,501 firms) & SBA Office of Advocacy 2025 Profile (183,723 firms in 4 core sectors) | Planning guess: 10% addressable annual buyer share and $25,000 blended ACV are Leanative assumptions applied to sourced Census SUSB firm counts |
+| SOM | $60,000 to $600,000 | Year-1 founder-led delivery capacity model: 12-24 paid client engagements x $5,000 (Audit-only floor) to $25,000 (Audit + fixed-scope 4-6 week build ceiling) | Leanative PRD offer ladder ($5,000 Workflow Waste Audit + 4-6 week builds) | Early Year-1 founder-led capacity and conversion planning guess |
+
+SOM recomputed as $60,000 to $600,000.
 
 ## Demand signals and drivers
 
 | name | kind | trend | evidence | confidence | source_url |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| SMB AI Experimentation vs. Operational Integration Gap | signal | Growing | 66% of U.S. small businesses use AI tools (U.S. Chamber 2026), yet Federal Reserve 2026 data shows only 8.8% use AI in core business operations. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-IBUnpDE23_EXEqIa3TNYH3kNO59ryBgW0mOXn26cA5zRHGowOdE_Ff9fvOwG67jR6VzvHorhsEDhe6pzw1mRZasIMOmpkDmxIqlgWMlKI1LzojZJ3i5Cgz7faU9n4e2KaShQ |
-| Gartner >40% Agentic AI Project Cancellation Warning | driver | Growing | Gartner forecasts >40% of agentic AI projects will be canceled by end of 2027 due to escalating costs, unclear ROI, and weak risk controls—driving demand for audited, human-governed builds. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM8Dw73ke2HMD-L7oINnHLTVUZ01LUOCLyzAZElWEFCrG0Tk6dnmsN_UREM8Vahxdtkyg1WhF6cupaELtFkG4Ja7eea4hXpUSbvAzJMJmNXQAoJQoMO4i1YRxzGKV7FkyK_YLmy4vtsSZKA5pquMUF6tDr2NhX3cJbqwKJOqbWwuUqiAnNjzfz_xxi85U0BuZTK1L0h6OhKHBm_vWGI6yguqWFE-wwVarhMOiAoFu3Og9v4eWxgyz0NdNVzNgPEIMp_q4tN3IHm8yFUb4= |
-| Persistent U.S. SMB Labor & Skills Shortages | driver | Growing | 24% of small business owners cite labor quality/availability as their #1 problem (NFIB Nov 2026), with 34%-36% reporting unfilled job openings in 2026. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64= |
-| Disproportionate Paperwork & Coordination Overhead on SMBs | driver | Growing | Federal paperwork alone costs U.S. small businesses >$81B annually, yielding half the revenue per paperwork dollar compared to large firms ($265 vs. $572). | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5oxsl00FIL7R6D2NAM7XJLZn7rVYtvBes6Tp8gardCoCnZcBHk-cZWttfdelK-5BuyInOHREu6we0Wt4Dm-hfrS3BweOwnWcDalF8cdteTvzIdlRSnmuEN4Aah0Z84duN6GZpcwfjI2uwPi34yLj32E-ljKpSy0dCJusaIHgUjaWD_bqt2phTdL31OilVRNt9E3Cers= |
-| Integration Complexity & Unclear ROI Blocking Trades SMBs | signal | Growing | ServiceTitan's 2026 trades survey (1,032 contractors) found 66% expect major/moderate AI impact, but only 12% embedded AI due to training gaps (44%), integration complexity (44%), and unclear ROI (37%). | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVAFIE-pNSaOXb6EfJk8Lhqqlbq0Gocrmi8xSWYsZPqyO42LAcapfDwTYydFytoOkNr-smse1n6o4DmDWeFQB64fXrtPpJoL1QewbVzM_HxCNmSqtsWfdYEHZ2cHoWsGAs3mkvKHmRKc6OMCGhdN0= |
-| Rising Paid SMB AI Adoption & Declining Self-Assessed Expertise | signal | Growing | 57.8% of U.S. Ramp businesses paid for AI in Nov 2026 (+13.5 pts YoY), while SMB owners calling themselves knowledgeable about AI dropped from 74% (2025) to 68% (2026). | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVrFF9T_UQpVfezhkG23AYCB_hnFpTA7COZy8wq4-LqVnkNka8I2zc-703Hbcapj6bemzUEvYJHzURZ5vJBEgwOkcVfPEvbDr8k3lmsK73ZTyDKQmUbTgv8_GoqxsmfgeABIieIyLaOw== |
+| Persistent SMB labor quality and availability shortages | driver | Growing | 24% of small business owners cite labor quality/availability as their #1 problem in Nov 2026 (double the 12% historical avg). | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs |
+| SMB SaaS sprawl (6+ platforms) creating cross-app friction | driver | Growing | 41% of U.S. small businesses use 6+ tech platforms (up 9 pts YoY, ~3x 2022) and 84% plan to expand tech use in 2-3 years. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-wKSOQQP3j4bX5WQ1aFHNbLTngxb7UdqVKOPD0qd2Mq3Y9yGVqvfWEZHlXS5_r3CHt1CrsLn64epSf2k3o3PaHhXSr-2ss5Ag4OzVS44s0G_CuzP6YCBvmCSnkx1Wlk8IKnnZAd8bQ7cth0CK-w-v75zDtgyWwA1Rul-viuGF8g== |
+| Administrative paperwork and unpaid invoice drag | driver | Stable | Federal paperwork costs U.S. small firms >$81B/yr; 56% are owed unpaid invoices averaging $17.5K. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDpmYm3Vv1-lYHdkQUACMAzFo0fDbUo6-GBONQO-OGYV6a2buWyxIjkqyOfYHWWuhD5TGFEnMMdTYz9TJU6J6C1RKI02PYkCUeuCwYcdO7wvyERbTsobcVgkyttmBGexENTx3TcWCMwSR1sWozlVE8X9hu9ABH3OTBWndmRt0mnrkJJlgnaNqOh14hZ_5VvOxiqkWW_xM= |
+| SMB AI adoption-to-integration gap | signal | Growing | 66%-76% of surveyed SMBs use AI tools, yet only 14% have integrated AI into core operations and 54% struggle to find tools fitting their needs. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG03rCZwIzrIenq8DJ35EXOgeNz0MQd9rFKt03U5DShrRLfs07vBuFevmo-i9x9LyC67KmxWH_psknT4e7Dg_UocJnacqy68MDcHZpDUjMyRl_OQLBydl9aDtxrlwacS1eb5VhucxosOAVDfy8NVdcwfI276wzsK3g= |
+| Agentic AI project cancellations and cost overrun fears | signal | Growing | Gartner forecasts >40% of agentic AI projects canceled by end of 2027; 79% of finance leaders saw AI cost overruns, driving buyer demand for fixed-scope audits and HITK controls. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxP9CAepStSWs1-4qr5srUs2jEhOqTkHxmYtjLL8KwjWU-JQsUri1JfKaah92H_8piep_3l9zcTG4On9-ksETWpAfyTf4TGRK2hc3cSo0ccliljjZO8imWH1kN_g3sUp_v3k-AqY1pJ3w3b95r9gVRaHUveO8jRK9PSlleC-WhS8dCu4Hl55SsdwOrD1LBlZb8FdIX41LA5MlM3AV1XILlbZqTBMTxdKLcT49FKnK8szn0uh-9yxpgye048r9FHPthFJgz5iZ8dYRrlT8= |
+| Global AI services spending growth despite low EBIT attribution | signal | Growing | Gartner forecasts $576.5B AI services spend in 2026 (+33%) and $745.7B in 2027, while McKinsey notes only 37% see EBIT impact. | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuMiRfeuMLCxyx8QwjD8VpMRs0ioVKEN-ApoOYbmSEmhKHHF0JgkC3VK01kAIEfWfhEW3M62vhOs3uQUYOrGpqSDQYwjJB9wCS-IKBvWiJbmV6Dfj4ZEU_GDIQC9IQa0dCXJ17YBpJvcO-XtL1dXyDerX_Ryxe |
 
 ## Technologies
 
 | name | kind | effect | trend | evidence | confidence | source_url |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Model Context Protocol (MCP) | emerging | help | Growing | Vendor-neutral Linux Foundation standard (97M monthly SDK downloads; 41% of surveyed software orgs in production) replacing brittle N x M bespoke tool connectors. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcmVSpVqoIVm4nLS-cKwJbfwHTuRtz_GD3CF3Zqv76pL8gQa3Ac8mq2dys1EjsVLEUIGezy5QaaJ5_aVeYFWw3DlASSspq_GIWj1OO8-CyRv49qhOmn2FklUO58QYFRXrr0OcYzVwQ-A== |
-| Agent2Agent (A2A) Protocol | emerging | help | Growing | v1.0 shipped March 2026 with 150+ supporting orgs; enables cross-company agent task delegation without exposing internal state—directly supporting multi-party SMB workflows. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJiBI_nSYuXDMU5oS41JL-gq0oz5FaWBZ1UKg2V2kRF-q8wFgGl-EYFcaIuTdWdDYNQEoWb_7P10abrDIrOdaD-vtA8-fOKfPu_2VIQod4YjZEGWpchW5uSz-WX17sEuYnJpELI1bROvA8o8-2Yp8qEgCu5PloLdjpgFzgaTI5-9ICMU_KsbebkdSCdw3wUwDTLQp0UjxbYYzA3cigWkD2YlXvsLGtKQEf646BPc-4qrs1xQF6C1H_yVA_j2WRmP50rA_vcdUNcjJ0AM0bKGAJ7gu3GA== |
-| Durable Execution & Stateful Agent Graphs (Temporal / LangGraph) | related | help | Growing | Temporal (1.9T actions/mo) and LangGraph checkpointing preserve state across multi-day contractor delays, API failures, and human approval interrupts. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtmzzFTz8Xiu8t29w-wUChuE0TlV05hiCOcZ72rzQ9spQ-fuleYMCGlzSjqGpLlqY2YCrbd1Xk6mIXVBuK1Fg6rQOCDUWb4kTyYhtMj4tYsIe-xnilIasgqr_U_mn1ipl67bj0AenLlfE6n74RFcJ |
-| Prompt Caching & Tiered Mini/Fast Models (Haiku 5.5, GPT-6 Luna) | related | help | Growing | Prompt caching (90%-97.5% input discounts) plus small-model routing cuts 40-turn agent session costs by ~88% ($7.40 to $0.83), protecting fixed-price build margins. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpT02fqPdvvsj5I_2yETSowhCHLuL2oXpbVH0lD3SMq23a0sR-bDZIj5TwALwYIH-oBBlB3PWgf_6LWx0jEMepl4lzwvn7sLk0hS-D3MaLDrC0jFRsbuRXT03K |
-| Native Vertical SaaS Embedded Agents (QuickBooks, Procore, ServiceTitan) | emerging | disrupt | Growing | QuickBooks AI, Procore Helix/Agent Builder, and ServiceTitan embed agents directly in existing subscriptions, shrinking demand for single-app custom bots. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq |
-| Low-Code iPaaS Agent Builders (Zapier MCP, Make AI Agents, n8n) | related | disrupt | Growing | Self-serve visual builders commoditize simple 2-5 step automations, though per-task/credit meters ($489-$733.50/mo at 100K Zapier tasks) and edge cases limit SMB scaling. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkqdaMD2NGxAER-LhtsQbx26cCSEt69EKJFkKBZM83F8Tql37CE0GKi9d0UPuiRxRYGCAd0owowH1GYB348F1UdashBsJX5IIxovXgSGnGMFNknbsRsNpWymjlVExO5HT8fnkja37-fR9VliXGytpYM_jep60_agzdjWHRHoQnmdKyNfs= |
+| Model Context Protocol (MCP) | related | help | Growing | 47,267 active servers in official MCP Registry (Oct 2026); stateless 2026-07-28 spec standardizes ERP/CRM integrations, while 382 CVEs require governed engineering. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM= |
+| Agent2Agent (A2A) Protocol | emerging | help | Growing | Reached stable 1.0 spec (Mar 2026) under Linux Foundation AAIF with 150+ orgs; standardizes cross-organization agent delegation. | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDlbJMEXLRR651w623mBSDowe4VDFmvjTCmD_YxUDR6R-XBIO2Rg0wfBDtA9aeKHYN4Ve8dbTAxeG2L8G1wWemi-Wt87zvhrZvIfT37HkgWxjJtZcrkyowncYcf2DhGR72fdZ8MEY98pKM |
+| Agentic Coding Harnesses (Claude Code & Cursor) | related | help | Growing | Compressed custom software delivery timelines by ~2 orders of magnitude in 2026 ($20-$200/mo), powering Leanative's fixed-price 4-6 week software factory. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKr7a3tXSBzUNvWpTj2K6BENBlqQ1oAhuqprrRUMbirgV9WlezZed5EloFqmRjfG03CqQ2QWNnlT0FOTocriuVnmwtCVa4udUhRKITOj3aSympjWAYh1vxHt1rRDhXGS87-sZ_ |
+| Embedded Vertical SaaS AI Agents (ServiceTitan Max, Procore AI, Intuit AI) | emerging | disrupt | Growing | Vertical SaaS incumbents shipped native workflow agents in 2026 (Atlas, Magpie 3.0, QuickBooks AI), absorbing single-system consulting opportunities. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpLeGWWX7YdF5UCSxvarM3RD_FYm5RK7ES_OGREJCJNjcYO-JD8H1McVAK74EM9EgvqgTwX9UAH638eC2Ju4imn6G-nR57qoE9QXX80mJfdZSwjG0nkIboy108VM721vj49QYzTwejBbb59RLBRYfDD1swdz2bS-Wub39cOQCeMhePiriT9GTgXUUkMveHQJxNKfcdAOkTGp1epkhCTfk= |
+| Self-Serve Agent Builders & Portable AI Logins | related | disrupt | Growing | Self-serve tools ($16-$50/mo) and OpenAI portable ChatGPT subscriptions push low-end buyers to DIY basic tasks, shrinking commodity wrapper consulting. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKr7a3tXSBzUNvWpTj2K6BENBlqQ1oAhuqprrRUMbirgV9WlezZed5EloFqmRjfG03CqQ2QWNnlT0FOTocriuVnmwtCVa4udUhRKITOj3aSympjWAYh1vxHt1rRDhXGS87-sZ_ |
+| Prompt Caching & Fast Tiered Routing Models | related | help | Growing | $0.10/1M-token fast models and 90%-97.5% cache read discounts make production workflow unit economics predictable for SMBs. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHntOvQxs_JTsjZwTcC8lGfNvOtzFpHYbML4rqrP5ONzBqdgW3Ea2kfOSRpN01amsXRb4pTYeAAfmE0EYlTMtz0MP65g63LvCM_T5N_arOYAXCxuDbrwlHy48D13SoDmOTzmKCk_tMGDHSrf3_mUw== |
 
 ## Dependencies and contingencies
 
 | name | kind | trend | impact | mitigation | confidence | source_url |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| AI Data Center Grid & Power Constraints | hardware | Growing | Upstream inference latency spikes, capacity throttling, or price hikes could degrade SLA reliability and client unit economics. | Maintain multi-provider model routing (OpenAI, Anthropic, AWS Bedrock, self-hosted SLMs) and aggressive prompt caching. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERbDOOpkWyj7XaqFjkKK9ZEsO4omoXbSvCkxIMSaw6yLsokg3tVaug-o3D6JgYldxiH04HXZsTDOnMpLjyB7sFBslCTI1DFBQc6esq265_NWG2zsuQYQ7E4UroY-HQTDj_UL6im0ssx7XhcuD2RW3UhHTM4Ord0vXFvmYTOw== |
-| Foundation Model API Pricing, Tokenizers & Rate Limits | software_platform | Growing | Unpredictable client API invoices post-delivery would contradict Leanative's zero-waste, predictable-cost positioning. | Enforce hard token/reasoning budgets, run deterministic code for fixed workflow steps, and use Temporal for rate-limit retries. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtKQjH3yeAl9WbuUoQ9Jck1tbAmSjnyMUxOezZec4swW4YIkFPVKDIs6PFlCoFp5TxiXQhhKB3a7FDMsn9O7Ra60pavCuUdc-3ZukRC0GUI8g69x8d2rgRmluarccy1xguw0wF_Tg= |
-| Vertical SaaS API Gatekeeping & Platform Bundling | software_platform | Growing | Restrictions on third-party API writes or higher developer fees could limit integration depth with SMB systems of record. | Anchor builds on open MCP/A2A connectors and focus on cross-company external handoffs (email, SMS, PDFs, subcontractors) outside single SaaS walls. | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq |
-| U.S. SMB Capital Caution & High Borrowing Costs | economic | Shrinking | Tighter SMB credit and discretionary capex slow down multi-month consulting sales cycles. | Lead with the low-commitment $5,000 fixed-scope Workflow Waste Audit and tie 4-6 week builds to immediate labor/overhead payback. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64= |
-| Federal vs. State AI Preemption & Workforce Policy Uncertainty | political | Unknown | Policy litigation creates compliance ambiguity for multi-state SMB clients, though labor tightness sustains automation demand. | Standardize human-in-the-know checkpoints and audit trails across all builds so compliance meets the strictest state baseline. | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP48x0rbQ8CLRtHLNkAcK6H6X2sUtfIdTtCnDKRSUz704poDDPQ11bWtqDRwDqvYA5Axpu7xWbFq5eyJvGgVfvl6Hc6cHPIujATgxRIJApgJeSlLO5KO0ie5-79AUyVK0zZkEghqKSj_06454Vv_GnQF1JMd6Uz9J5Fepuiu2hhRr4j1-PZHn2f3eDiQ== |
-| Patchwork U.S. State AI Laws (Texas TRAIGA, Colorado SB 26-189) & EU AI Act | regulatory_legal | Growing | Unattended autonomous workflows touching hiring, credit, healthcare, or external decisions expose clients and vendors to statutory penalties. | Productize human-in-the-know approval gates, immutable logs, and deployer oversight documentation as core Leanative deliverables. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnPw8xHly5X_9q82QnFnxFipxncE5r0b7m9W8gsmRXSO0eGOuIOSRVinN5w1RRRBwd3uO2wXhgXH_0r3ImrgYCEAT70CclRPCwp2xqUKVOpoDRlWM57WmwnxaawzrjYn-w2E7srIJNa5rXiopRif1fCgw2MyxUIfGC5CWzyCenCzyciuY2F0tVdU6pKtMgtN3Y9Y4MwhK34v5IM3FdFZdqVxM= |
+| Data center electrical grid & inference capacity constraints | hardware | Growing | Constrained inference capacity could slow token price declines or cause API latency spikes in production SMB workflows. | Architect deterministic-first workflows (code/rules before LLMs), aggressive prompt caching, and multi-provider model fallback. | medium | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_xLcr8E90l3_RNnRspolg2KcU6JEd0KiWCOhmrB40rbeT6WjUptHHUikAadc2dVqV0tg29Xa84dzcSM_PzzKO-SC7kgq16cB42ihxhsDWUI8I6kEAr-bRX5DjtEFxJV6vMegk97fbUixTevSe7hSsJvTemOmOhrWbSDq7 |
+| Frontier LLM API pricing, deprecation & data retention terms | software_platform | Stable | Sudden platform shutdowns, unexpected thinking-token bills, or retention rules can break client SLAs and privacy commitments. | Deploy via model-agnostic gateways inside client-owned cloud accounts with zero-data-retention agreements and hard spend caps. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rqVmL40_ye2dBkPXZ2881lzzJHkfkN8f3HnEwRODzHZYR9mpJPXPVQzg_XqEt_0TI15s8evEVhsSD45Fx4SfzsaA1VnUGGiCgsg79qz5V3R8fpZ8uxSPZzzHau9LdFxA_hsO9KN3AYA= |
+| MCP & agent security vulnerabilities (CVEs & prompt injection) | software_platform | Growing | Data breaches or unauthorized external actions would create severe client liability and destroy Leanative's trust positioning. | Enforce strict HITK approval gates for external mutations/payments, least-privilege RBAC, vetted dependencies, and immutable audit logs. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM= |
+| SMB macro uncertainty, elevated borrowing costs & tariff pressure | economic | Shrinking | Tighter SMB working capital slows large upfront retainers and lengthens sales cycles for discretionary automation builds. | Lead with the $5,000 fixed-scope Workflow Waste Audit tied to immediate labor and cash-flow ROI before proposing $15K-$35K builds. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs |
+| Patchwork U.S. state AI laws & stalled federal preemption | political | Growing | Regulatory uncertainty causes SMB buyers in multi-state, hiring, or healthcare workflows to delay AI adoption. | Package HITK human-review gates, disclosure templates, and audit logs as standard compliance-ready features in every build. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyqr3NHd-Q7ISDnWRvZHLhI7PwBZe5iSWgg60_5ssq3pfPcdJ3-RVGRFtO__Wu775ahGG3jw7ZYVeGAxapECHzXYS8PvASfbm6xLiJdQ_LHR5kZ2trnqujhmZh42ZAVryiMoFLScWmBaZ6aqOJ7dnAQPt1H-DeLPirTgXT35DyI-jmeQw3AAglkShfwQ== |
+| EU AI Act extraterritorial transparency & high-risk timelines | regulatory_legal | Growing | U.S. SMBs with European suppliers, clients, or contractors face Art. 50 synthetic-content marking and governance obligations. | Screen for EU workflow touchpoints during the $5,000 Workflow Waste Audit and enforce Art. 50 labeling on external AI-generated outputs. | high | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEej4s4U1CA6TVP-0voLcWDaW1lhTeGNLc8d3h1DBUAl_N9ox1CGPtW4r2Fgb2Asr63_xUW2pHZiyL5Oe3nfaQM5dYlXgjTNsNnz-zKgMx2F10fpsj9126enSjHIyQmwbBCMUHs8jXjuFk7wDRlRWtcdWY87b32Xezw20g4fmEPxDLhmj7cTYINsHDf1hSB0ljYnygU20fEGAnPYjYGwUVYBPIe |
 
 ## Stage write-up
 
-SUMMARY: Leanative operates in a fast-growing $11.91B–$13.7B global AI consulting and $26.01B workflow automation market where U.S. SMBs heavily experiment with AI (66%) yet rarely operationalize it (<14%), creating high demand for its $5,000 Workflow Waste Audit and human-in-the-know custom builds marketed through leanative.com.
+SUMMARY: Leanative enters a rapidly expanding $11.91B AI consulting and $26.01B workflow automation market where strong SMB labor-driven demand collides with a 40%+ agentic project cancellation risk, creating whitespace for zero-waste, human-in-the-know multi-party workflow engineering.
 
 <<<EXECUTIVE_SUMMARY>>>
-- **Business & Offer:** Leanative is an AI workflow automation consultancy for U.S. multi-party SMBs, offering a **$5,000 Workflow Waste Audit** and **4–6 week fixed builds** with human-in-the-know gates; `leanative.com` is its commercial front door, not the product.
-- **Market Sizing:** In 2026, global AI consulting reached **$11.91B–$13.7B**, agentic AI consulting **$3.55B**, and workflow automation **$26.01B**. Leanative's derived U.S. SMB multi-party SAM is **~$950M**, with a Year-1 SOM guess of **$350K–$600K**.
-- **Value Chain:** Leanative connects upstream AI/cloud suppliers (Anthropic, OpenAI, Temporal, AWS) and SMB vertical platforms (QuickBooks, ServiceTitan, Procore), leveraging fractional COO/CPA referral channels; direct competitors are handed off to Stage 03.
-- **Demand & Tech:** Although **66%** of U.S. SMBs use AI tools, under **14%** embed them in core operations, and Gartner forecasts **>40%** of agentic projects canceled by 2027—driving demand for Leanative's governed MCP/A2A workflows.
-- **Dependencies:** Key risks include fragmented state AI laws (Texas TRAIGA, Colorado SB 26-189), model API/rate-limit shifts, grid-constrained inference capacity, and elevated SMB borrowing caution.
+- **Scope & Positioning:** Analyzes Leanative as an AI automation consultancy serving U.S. multi-party SMBs (20–499 staff) via a $5,000 Workflow Waste Audit and 4–6 week fixed builds; treats `leanative.com` strictly as its commercial marketing channel.
+- **Market Sizing:** Sourced global AI consulting ($11.91B) and workflow automation ($26.01B) markets are growing rapidly; bottom-up U.S. multi-party SMB SAM is estimated at $1.64B (planning guess), with Year-1 founder-led SOM modeled at $60K–$600K (12–24 engagements).
+- **Value Chain & Technology:** Ecosystem spans frontier LLM suppliers (Anthropic, OpenAI), cloud/orchestration platforms (AWS, n8n, Copilot Studio), open standards (MCP, A2A), and vertical SaaS complementors (ServiceTitan, Procore, QuickBooks) whose embedded AI agents threaten single-app consulting.
+- **Demand & Macro Tension:** Acute SMB labor shortages (24% top issue) and an integration gap (66%–76% use AI, only 14% integrated) drive demand, tempered by falling NFIB optimism (95.2) and Gartner's 40%+ agentic cancellation forecast.
+- **Dependencies & Handoff:** Power-constrained inference, API pricing/retention rules, and state AI laws (Texas TRAIGA, Colorado SB 26-189) favor deterministic, auditable human-in-the-know architectures; direct competitors are handed off to Stage 03.
 <<<END_EXECUTIVE_SUMMARY>>>
 
 ---
 
 # Stage 02 Deliverable: Market Landscape & Trends
-**Task:** `leanative-com` — Leanative.com Marketing Website  
-**Track:** A | **Current Stage:** 02. Market Landscape & Trends | **Next Stage:** 03. Market & Competitor Wide Scan  
 
-> **Scope & Analytical Boundary:** Per the Stage 01 thesis and `docs/PRD.md`, **Leanative** is analyzed as an **AI automation consulting and custom workflow engineering business**—selling a fixed-scope **$5,000 Workflow Waste Audit** followed by **4–6 week fixed-price custom builds** under a *"zero-waste, human-in-the-know"* operating model. The `leanative.com` website is treated strictly as Leanative's **commercial front door and qualification channel**, not the product itself. Direct competitor comparisons are scoped at a high level here and formally handed off to **Stage 03**.
+**Track:** A | **Stage:** 02. Market Landscape & Trends | **Next Stage:** 03. Market & Competitor Wide Scan  
+**Business Analyzed:** Leanative (AI Workflow Engineering & Automation Consultancy)  
+**Marketing Channel:** `leanative.com` (Commercial Front Door & Software Factory Proof Artifact)
 
 ---
 
-## 1. Value-Chain Players (Beyond Direct Competitors)
+## 1. Scope & Framing
 
-Leanative sits in the integration and governance layer between **upstream AI/compute infrastructure**, **horizontal orchestration standards**, **SMB systems of record**, and **trusted SMB advisory channels**. Rather than competing with infrastructure or SaaS vendors, Leanative orchestrates across them—particularly where multi-party workflows (vendors, subcontractors, regulators, customers) cross system boundaries that embedded SaaS AI does not touch.
+Per the Stage 01 thesis and `docs/PRD.md`, **Leanative** (*"lean native — zero waste"*) is an AI workflow engineering consultancy founded by David Saul Austin. Its core commercial offer is not a public SaaS subscription or a marketing website—`leanative.com` functions purely as the acquisition, qualification, and trust-building channel for Leanative's consulting services:
 
-| Player / Organization | Value-Chain Role | Classification | Trend | Evidence & Commercial Reality | Confidence |
+- **Entry Offer:** Fixed-scope **$5,000 Workflow Waste Audit** mapping multi-party coordination bottlenecks and ROI baselines.
+- **Core Delivery:** **4–6 week fixed-scope engineering builds** automating cross-party workflows (contractors, vendors, approvals, document extraction) under an explicit **"AI doing everything with human-in-the-know" (HITK)** architecture, with full client ownership of code and data.
+- **Primary ICP:** U.S. small and mid-sized businesses (SMBs, especially 20–499 employee employer firms) whose margins depend on external coordination and human accountability.
+
+This Stage 02 scan maps the surrounding ecosystem, value chain, market size, demand drivers, enabling/disruptive technologies, and macro/regulatory dependencies. Direct competitors (DIY no-code agencies, boutique dev shops, fractional AI officers, and enterprise system integrators) are intentionally handed off to **Stage 03: Market & Competitor Wide Scan**.
+
+---
+
+## 2. Value-Chain Players (Beyond Direct Competitors)
+
+Leanative operates as an engineering and integration layer sitting between **foundation model / cloud infrastructure suppliers**, **orchestration & agent platforms**, **vertical SaaS systems of record (complementors)**, and **B2B SMB advisory channels**.
+
+| Player | Role | Classification | Trend | Evidence & Public Pricing / Position | Confidence |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **OpenAI** (`GPT-6.1 Sol`, `GPT-6 Luna`) | Foundation model & reasoning API supplier | `supplier` | Growing | Standard API pricing spans **$0.10–$10.00 / 1M input tokens** and **$0.50–$50.00 / 1M output tokens** (with 90% cached input discounts on GPT-5.1+ tiers and 50% Batch discounts). Integrated MCP across Agents SDK. | High |
-| **Anthropic** (`Claude Sonnet 5.5`, `Haiku 5.5`) | Foundation model API supplier & MCP originator | `supplier` | Growing | Official 2026 API pricing ranges from **$0.10/$0.50 per MTok** (`Haiku 5.5` <100K) to **$2/$10** (`Sonnet 5.5`) and **$4/$20** (`Opus 5.5`), with 50% Batch discounts and 90%–97.5% prompt-caching read discounts. | High |
-| **Amazon Web Services (AWS)** (`Bedrock`, `AgentCore`) | Cloud runtime, model hosting & enterprise security | `platform_owner` | Growing | Hosts multi-model inference (`Bedrock Converse API`), supports MCP/A2A, and pairs serverless runtime (`AgentCore`) with durable execution partners like Temporal. | High |
-| **Temporal Technologies** | Durable execution runtime for long-running workflows | `complementor` | Growing | Raised $300M Series D and $550M Series E in 2026; processes **1.9 trillion Actions/month** across 4,300+ cloud customers. Preserves state across API failures, retries, and human approval pauses—critical for multi-party SMB workflows. | High |
-| **Linux Foundation / Agentic AI Foundation (AAIF)** | Vendor-neutral open protocol governance (`MCP` & `A2A`) | `other` | Growing | Anthropic donated **MCP** in Dec 2025 (97M monthly SDK downloads) and Google donated **A2A** (150+ supporting orgs by April 2026); both sit under AAIF with AWS, OpenAI, Google, and Microsoft backing. | High |
-| **Intuit (`QuickBooks Online` + `ProAdvisor` network)** | SMB financial system of record & accountant ecosystem | `platform_owner` | Growing | Ships native QuickBooks AI Agents (Accounting, Payments, Payroll, Project Management) gated across $38–$275/mo plans, but AI stops at the QuickBooks ledger boundary—creating integration demand across inboxes, CRMs, and field ops. | High |
-| **ServiceTitan** | Field-service & trades SaaS platform | `platform_owner` | Growing | Survey of 1,032 contractors (*2026 State of AI in the Trades*) shows **59%** of AI-adopting contractors use embedded features, while **42%** also rely on external tools to bridge gaps. | High |
-| **Procore Technologies** (`Procore Helix`) | Construction project & subcontractor management platform | `platform_owner` | Growing | Launched Procore Assist, Agent Builder (open beta), and submittal/procurement log AI agents in 2025–2026, yet cross-company subcontractor, permitting, and ERP handoffs remain fragmented. | High |
-| **Zapier / Make / n8n** | Horizontal connector & workflow middleware ecosystem | `complementor` | Growing | Complementary connector layer (Zapier 9,000–10,000+ apps; Make 3,500+ apps; n8n open-source/self-hostable). Acts as complementor when Leanative builds deterministic webhook bridges or self-hosts n8n, though DIY tiers compete on simple flows (handoff to Stage 03). | High |
-| **LangChain (`LangGraph` / `LangSmith`) & WorkOS** | Agent orchestration, tracing & OAuth/MCP auth infrastructure | `partner` | Growing | LangGraph provides stateful human-in-the-loop `interrupt()` checkpoints and LangSmith tracing ($39+/mo); WorkOS provides enterprise/SMB OAuth 2.1 authentication patterns for MCP servers. | Medium |
-| **Fractional COOs, CPA/Advisory Firms & SMB Peer Networks** (e.g., NFIB, Vistage, Intuit ProAdvisors) | Trusted operational advisors & warm referral channels | `channel` | Growing | SMB owners distrust cold AI hype but trust operational peers, CPAs, and fractional executives who already diagnose coordination and margin leaks (49% of SMBs lack in-house engineers to build fixes). | Medium |
+| **Anthropic** (Claude API & Claude Code) | Foundation model & agentic coding supplier | Supplier | Growing | API rates as of Dec 2026: Haiku 5.5 ($0.10/$0.50 per 1M in/out tokens), Sonnet 5.6 ($2/$10), Opus 5.6 ($4/$20), Fable 5.2 ($8/$40); US data residency adds 1.1x multiplier. Claude Code ($20–$200/mo or API) accelerates factory build velocity. | High |
+| **OpenAI** (GPT-6 / API) | Foundation model supplier | Supplier | Growing | API rates as of Dec 2026: GPT-6 Luna ($0.10/$0.50) and GPT-6.1 Sol ($2/$10 per 1M tokens); regional residency adds 10% uplift. Portable ChatGPT logins reshape app economics. | High |
+| **AWS / Vercel / Supabase / Cloudflare** | Cloud hosting, Postgres, edge & auth infrastructure | Platform Owner | Growing | Core runtime layer for client-owned custom workflows; AWS (5.50% AI automation share, $7.4B 2025 rev) and Cloudflare support MCP deployment. | High |
+| **Linux Foundation — Agentic AI Foundation (AAIF)** | Open-protocol governance (MCP & A2A) | Platform Owner | Growing | Houses Anthropic's MCP (47,267 active servers by Oct 2026; 286 member orgs) and Google's A2A (1.0 spec Mar 2026; 150+ orgs) with OpenAI, AWS, Microsoft, and Google backing. | High |
+| **n8n** | Self-hostable workflow & agent orchestration platform | Platform Owner | Growing | Free self-hosted Community edition; Cloud Starter from $24/mo ($240/yr) for 2,500 executions; Business €20–€667/mo regardless of headcount. Often used as Leanative-compatible client-owned runtime. | High |
+| **Microsoft Copilot Studio / Azure AI** | Enterprise-suite agent platform | Platform Owner | Growing | $200/mo per 25,000 Copilot Credits capacity pack or Azure pay-as-you-go; M365 Copilot Business at $21/user/mo. Default incumbent in Microsoft-heavy SMBs. | High |
+| **Zapier & Make** | Horizontal no-code automation platforms | Platform Owner | Stable | Zapier Team from $69/mo (2,000 tasks, capped at 25 users); Zapier Agents Pro $50/mo; Make Core $16/mo (10,000 credits). Entry DIY tools whose credit spikes push growing SMBs toward custom builds. | High |
+| **ServiceTitan** (Max / Atlas) | Vertical SaaS system of record (Trades & Field Services) | Complementor | Growing | Launched Max Agentic OS and Atlas virtual agents (site walk, daily log, invoice review, touchless AP) at Pantheon Oct 2026, plus Homh AI booking. Potential complementor for cross-system work, disruptor for single-app tasks. | High |
+| **Procore** (Procore AI & Datagrid) | Vertical SaaS system of record (Construction) | Complementor | Growing | Ships Procore AI agents (RFIs, submittals, daily logs) and Magpie 3.0 (GA Nov 2026) with Control Tower spend tracking. Defines data boundaries for construction workflows. | High |
+| **Intuit QuickBooks / HubSpot** | SMB accounting & CRM systems of record | Complementor | Growing | QuickBooks Online (from $85/mo Essentials) embeds Intuit AI for books; HubSpot embeds Breeze/marketing automation across 86.4% AI-using marketing orgs. Core endpoints for invoice/vendor workflows. | High |
+| **Fractional COOs, Vistage Chairs & SMB CPAs** | Trusted operational & financial advisors | Partner / Channel | Growing | High-trust referral channels to 20–499 employee founders/COOs experiencing coordination bottlenecks and seeking vetted non-hype engineering partners (no public pricing; referral/rev-share norms). | Medium |
+| **`leanative.com` & Founder LinkedIn** | Owned inbound qualification & thought leadership channel | Channel | Growing | Converts inbound SMB operations leaders into $5,000 Workflow Waste Audits while filtering out DIY shoppers; serves as live dogfooded artifact of Leanative's software factory. | Medium |
 
 ---
 
-## 2. Market Size Estimation (TAM / SAM / SOM)
+## 3. Market Size: TAM, SAM, and SOM
 
-Sourced analyst valuations are kept strictly separate from derived estimates and founder-capacity planning guesses. Because Leanative sells **AI workflow automation consulting and custom engineering** (not self-serve SaaS seats), the primary TAM is anchored on **AI Consulting Services**, cross-checked against **Agentic AI Consulting** and **Workflow Automation**.
+To preserve analytical rigor, **sourced top-down benchmarks and Census business counts are kept strictly separate from Leanative's bottom-up SAM and SOM planning assumptions**.
 
-### 2.1 Sourced Market Benchmarks vs. Derived Estimates
-
-| Tier | Value | Basis / Status | Method & Calculation | Sources | Trend | Confidence |
+| Market Tier | Figure | Method | Sourced Fact vs. Guess | Sources & Verification | Trend | Confidence |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **TAM (Primary)** | **$11.91B** *(2026)*<br>*(Range: $8.96B–$13.70B)* | **Sourced** *(no guess)* | Top-down global AI consulting services valuation in 2026, growing at **21.4%–25.6% CAGR** to $73.89B (2034) / $112.2B (2036). North America holds **38.13%** share (~$4.54B). | Fortune Business Insights (Dec 2026); Future Market Insights (Dec 2026); TBRC (May 2026) | Growing | Medium |
-| **TAM (Adjacent Benchmarks)** | **$3.55B** *(Agentic AI Consulting, 2026)*<br>**$26.01B** *(Workflow Automation, 2026)* | **Sourced** *(no guess)* | Agentic AI Consulting Services grew from $2.86B (2025) to **$3.55B (2026)**, projected to hit $10.27B by 2031 (**23.67% CAGR**). Global Workflow Automation hit **$26.01B (2026)**, reaching $40.77B by 2031 (**9.41% CAGR**). | Mordor Intelligence (Aug & Sep 2026) | Growing | High |
-| **SAM** | **~$950M / year** | **Derived Estimate** *(contains planning assumption)* | **Top-down cross-check:** North America share of Global AI Consulting (**38.13% × $11.91B = $4.54B**) × estimated **21% non-enterprise SMB multi-party operations share** = **~$953M**.<br>**Bottom-up cross-check:** Of **6,395,635** U.S. small employer firms (SBA Feb 2026), ~3.9% (~250,000 firms) have 50–499 employees and ~15%–20% in multi-party verticals (trades, construction, logistics, health/prof. services) spend ~$20K–$30K once on workflow automation consulting = **~$750M–$1.5B**. | Sourced inputs: Fortune Business Insights; SBA Office of Advocacy (Feb 2026); U.S. Census/EVY. *Guess:* 21% SMB share & 15%–20% vertical readiness. | Growing | Low |
-| **SOM (Year 1)** | **$350K–$600K** | **Planning Guess** *(unverified)* | **Bottom-up founder-capacity model:** Convert qualified `leanative.com` and referral leads into **15–20 Workflow Waste Audits** at **$5,000** ($75K–$100K), converting ~50%–60% into **8–12 fixed 4–6 week builds** at **$25K–$40K** ($275K–$500K), supported by Leanative's internal software factory velocity. | *No external source;* derived from Leanative PRD pricing ($5K audit, 4–6 week builds) and single-founder + AI-factory delivery bandwidth. | Unknown | Low |
+| **TAM (Primary): Global AI Consulting Services (2026)** | **$11.91B** | Top-down global market size covering strategy, analytics, automation, app dev, and integration (up from $9.65B in 2025; projected $73.89B by 2034). | **Sourced** | Fortune Business Insights (updated Dec 4, 2026), via Paul Okhrem AI Consulting Statistics 2026. | Growing | Medium |
+| **TAM (Adjacent Benchmark 1): Global Workflow Automation (2026)** | **$26.01B** | Top-down global software + services workflow automation spend (up from $23.77B in 2025; projected $40.77B by 2031 at 9.41% CAGR; North America largest share). | **Sourced** | Mordor Intelligence Workflow Automation Market Report (Aug 2026). | Growing | Medium |
+| **TAM (Adjacent Benchmark 2): Global SME AI Automation Spend (2025)** | **$45.49B** | Top-down SME share (33.80%) of global AI automation software & services market, growing faster than large enterprise. | **Sourced** | Precedence Research AI Automation Market Report (Nov 2026). | Growing | Medium |
+| **SAM (Sourced Population Proxy): U.S. 20–499 Employer Firms** | **654,501 firms** *(183,723 in 4 core multi-party sectors)* | Census firm count of U.S. employer SMBs with 20–499 workers (561,160 with 20–99; 93,341 with 100–499). Four core multi-party sectors: Construction (62,361), Prof/Tech Services (53,523), Other Services (43,971), Transportation & Warehousing (23,868). | **Sourced** | U.S. Census Bureau SUSB 2022 (released 2025) & SBA Office of Advocacy 2025 Small Business Profile. *(Note: Industry blog estimates 50–500 employee AI automation consulting at $4B–$5B, lower verification.)* | Stable | High |
+| **SAM (Modeled Annual Dollar Market): U.S. Multi-Party SMB Consulting** | **$1.64B** *(~$459M in 4 core sectors)* | Bottom-up estimate: 654,501 U.S. 20–499 employer firms × **10% assumed annual buyer readiness/budget fit** × **$25,000 blended annual engagement** ($5K Audit + $20K fixed build). | **Guess (hybrid: sourced firm count × assumed % & ACV)** | Firm counts sourced from Census SUSB; 10% penetration and $25K ACV are Leanative planning guesses grounded in `docs/PRD.md`. | Growing | Low |
+| **SOM (Year 1 Reachable Market): Founder-Led Practice** | **$60K–$600K** | Units × Price bottom-up capacity model: **12 to 24 paid client engagements** in Year 1 × **$5,000** (Audit-only floor) to **$25,000** (Audit + 4–6 week build ceiling). | **Guess** | Internal capacity & pricing model derived from `docs/PRD.md` ($5,000 Workflow Waste Audit + 4–6 week builds). | Unknown | Low |
+
+**Calculation Note on SOM:** A founder-led consultancy scaling alongside the Leanative software factory can realistically execute **1–2 Workflow Waste Audits per month (12–24/year)**. At a $5,000 audit floor (if zero audits convert to builds), revenue is **$60,000**; if 24 clients convert at an average $25,000 combined audit-plus-build engagement, ceiling revenue reaches **$600,000** (a realistic Year-1 base case of 16 audits with 50% build conversion yields ~$240,000).
 
 ---
 
-## 3. Demand Drivers & Demand Signals
+## 4. Demand Signals & Demand Drivers
 
-Demand for Leanative's specific model—**auditing waste first, engineering multi-party automation, and enforcing human-in-the-know controls**—is accelerating due to a widening gap between **AI experimentation** and **reliable operational execution**.
+U.S. SMBs face structural pressure to automate external coordination, yet experience severe skepticism toward hype-heavy "autonomous" promises.
 
 | Factor | Type | Trend | Evidence & Sources | Confidence |
 | :--- | :--- | :--- | :--- | :--- |
-| **SMB AI "Experimentation vs. Operations" Gap** | `signal` | Growing | U.S. Chamber of Commerce (*Empowering Small Business 2026*) reports **66%** of U.S. small businesses now use AI (up from 58% in 2025 and 23% in 2023), yet those calling themselves knowledgeable fell from 74% to 68%. Meanwhile, Federal Reserve 2026 data shows only **8.8%** of small businesses use AI in core business operations (and Census BTOS shows 24.6%–39.0% across firm size tiers). | High |
-| **Gartner Agentic Cancellation Forecast ("Reliability > Autonomy")** | `driver` | Growing | Gartner forecasts **>40%** of agentic AI projects will be canceled by end of 2027 due to escalating costs, unclear business value, and inadequate risk controls—warning of "agent washing" across thousands of vendors. This directly validates Leanative's paid $5K ROI audit and human-in-the-know gates. | High |
-| **Persistent U.S. SMB Labor Shortages** | `driver` | Growing | NFIB's Nov 2026 Small Business Economic Trends report shows **labor quality/availability** was the #1 small business problem for the fifth straight month (**24%**, double the 12% historical average), with **34%–36%** reporting unfilled job openings in 2026. Owners must automate coordination rather than hire back-office staff. | High |
-| **Administrative & Paperwork Burden on SMBs** | `driver` | Growing | SBA Office of Advocacy (Feb 2026) estimates federal paperwork alone costs small businesses **over $81B/year**, with small firms generating half the revenue per paperwork dollar ($265 vs. $572) compared to large enterprises. | High |
-| **Integration Complexity Blocking Trades & Ops SMBs** | `signal` | Growing | ServiceTitan's *2026 State of AI in the Trades* survey (1,032 contractors) found **66%** expect moderate/major AI transformation within 1–3 years, yet only **12%** have embedded AI—citing **lack of training (44%)**, **integration complexity (44%)**, and **unclear ROI (37%)** as top blockers. | High |
-| **Rising SMB Paid AI Spend & Multi-Function Automation** | `signal` | Growing | Ramp AI Index shows **57.8%** of U.S. businesses paid for an AI product/service in Nov 2026 (+13.5 pts YoY); paying SMBs spend a median of **$250/month** on tools (U.S. Chamber 2026), while Gartner notes **40%** of enterprise apps will embed task-specific AI agents by end of 2026. | Medium |
+| **Persistent SMB labor quality & availability shortages** | Driver | Growing | 24% of small business owners cite labor quality/availability as their #1 operating problem (5th straight month in Nov 2026, double the 12% historical average); forces lean teams to absorb higher workloads without adding headcount. | High |
+| **Rapidly rising SMB tech-stack fragmentation** | Driver | Growing | 41% of U.S. small businesses now run **6+ technology platforms** (up 9 points from 2025, nearly 3x 2022 levels), and 84% plan to increase tech usage over the next 2–3 years—creating severe cross-app handoff friction. | High |
+| **Heavy administrative & invoice/paperwork drag** | Driver | Stable | Federal paperwork alone costs U.S. small businesses >$81B annually, and 56% of U.S. SMBs are owed money on unpaid invoices averaging $17.5K, making AP/AR and compliance chasing prime automation targets. | High |
+| **Wide gap between SMB AI experimentation and core integration** | Signal | Growing | While 66% of U.S. small businesses (U.S. Chamber, Oct 2026) to 76% (Goldman Sachs, Feb 2026) use AI tools—up from 23% in 2023—only **14%** have integrated AI into core operations (19.8% across all employer firms per May 2026 Census BTOS), and 54% struggle to find tools fitting their business needs. | High |
+| **Surge in AI project cancellations & cost-overrun anxiety** | Signal | Growing | Gartner forecasts **>40% of agentic AI projects will be canceled by end of 2027** due to escalating costs, unclear ROI, and weak risk controls; S&P Global reported AI project abandonment jumped from 17% (2024) to 42% (2025), and 79% of finance leaders saw AI cost overruns. This directly validates Leanative's paid ROI Audit + HITK guardrails. | High |
+| **Surging enterprise & consulting AI spend despite ROI gap** | Signal | Growing | Gartner forecasts global AI services spending reaching $576.5B in 2026 (+33%) and $745.7B in 2027, yet McKinsey finds only 37% of organizations attribute EBIT impact to AI—signaling strong demand for ROI-disciplined implementation. | Medium |
 
 ---
 
-## 4. Related & Emerging Technologies (Help vs. Disrupt)
+## 5. Related & Emerging Technologies (Help vs. Disrupt)
 
-Several 2025–2026 infrastructure shifts directly empower Leanative's custom engineering margin, while embedded SaaS agents and low-code builders threaten simple, single-app automation pitches.
-
-| Technology | Kind | Effect on Leanative | Trend | Evidence & Strategic Implication | Confidence |
+| Technology | Kind | Effect on Leanative | Trend | Evidence & Sources | Confidence |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Model Context Protocol (MCP)** | `emerging` | **Help** | Growing | Now governed by the Linux Foundation's AAIF (97M monthly SDK downloads; 41% of surveyed software orgs run MCP servers in production; stateless spec released July 2026). Eliminates $N \times M$ bespoke connector maintenance for Leanative. | High |
-| **Agent2Agent (A2A) Protocol** | `emerging` | **Help** | Growing | Open standard launched by Google (April 2025), v1.0 shipped March 2026, supported by 150+ orgs. Enables cross-company/external-party agent handoffs without exposing internal state—directly enabling Leanative's multi-party thesis. | High |
-| **Durable Execution & Stateful Agent Graphs** (`Temporal`, `LangGraph`) | `related` | **Help** | Growing | Temporal processes 1.9T actions/month and pairs with LangGraph/Bedrock to survive API 429s, multi-day contractor delays, and human approval pauses (`interrupt()`)—delivering the reliability generic prompt chains lack. | High |
-| **Prompt Caching & Tiered SLMs/Mini Models** (`Haiku 5.5`, `GPT-6 Luna`) | `related` | **Help** | Growing | Prompt caching cuts input costs by **90%–97.5%**, while model routing + fast tiers ($0.10/$0.50 per MTok) lower 40-turn agent session costs by ~88% (e.g., $7.40 down to $0.83), making fixed-price SMB builds predictable and high-margin. | High |
-| **Native Embedded Vertical SaaS Agents** (`QuickBooks AI`, `Procore Helix`, `ServiceTitan`) | `emerging` | **Disrupt** | Growing | Vertical SaaS vendors now bundle categorization, invoicing, and submittal agents directly inside existing subscriptions. Disrupts single-system automation consulting, forcing Leanative to stay focused on **cross-system, external-party** workflows. | High |
-| **Self-Serve iPaaS & AI App Builders** (`Zapier MCP`, `Make AI Agents`, `n8n`) | `related` | **Disrupt** | Growing | Zapier (free MCP window through Jan 2027), Make (`Maia` & AI Agents Beta), and n8n lower the barrier for simple linear flows. However, per-task/credit meters spike at scale (100K tasks = $489–$733.50/mo on Zapier), and non-technical SMBs still hit maintenance walls. | High |
+| **Model Context Protocol (MCP)** | Related | **Help** | Growing | Donated to Linux Foundation's AAIF (Dec 2025); 47,267 active servers in the official registry by Oct 2026; stateless spec released July 2026. Eliminates brittle N×M custom glue code when connecting SMB ERPs, CRMs, and files—though 382 NVD CVEs and security concerns (64% top barrier) create demand for governed engineering. | High |
+| **Agent2Agent (A2A) Protocol** | Emerging | **Help** | Growing | Reached stable 1.0 spec in March 2026 with 150+ supporting orgs across AWS, Azure, and GCP. Directly enables Leanative's multi-party thesis: letting an SMB's internal workflow agent delegate tasks to external vendor/contractor agents across trust boundaries without sharing internal state. | Medium |
+| **Agentic Coding Harnesses (Claude Code, Cursor)** | Related | **Help** | Growing | Compressed custom software build timelines by ~2 orders of magnitude in 2026 (from weeks/months to days/hours) at $20–$200/mo tooling cost. Powers Leanative's "software factory" economics—making bespoke, client-owned 4–6 week builds profitable at SMB price points. *(Secondary disruption risk: empowers technical SMB founders to DIY simpler internal tools.)* | High |
+| **Embedded Vertical SaaS Agents (ServiceTitan Max/Atlas, Procore AI, Intuit AI)** | Emerging | **Disrupt** | Growing | Vertical incumbents shipped native agents in 2026 for daily logs, RFIs, estimating, and AP automation inside their closed ecosystems. Threatens single-system AI consulting; pushes Leanative to focus strictly on **cross-system, multi-party** workflows spanning outside contractors, email/PDFs, and multiple SaaS tools. | High |
+| **Self-Serve Agent Builders & Portable AI Subscriptions** | Related | **Disrupt** | Growing | Tools like Lindy ($29.99/seat), Zapier Agents ($50/mo), Gumloop ($37/mo), and OpenAI's portable login "data plans" lower the barrier for basic single-user automations. Squeezes low-end wrapper consulting, reinforcing Leanative's exclusion of low-budget DIY buyers. | High |
+| **Prompt Caching & Tiered Routing Models** | Related | **Help** | Growing | 2026 frontier APIs pair $0.10/1M-token fast models (Haiku 5.5, GPT-6 Luna) with 90%–97.5% prompt-cache read discounts ($0.01–$0.20/1M). Enables deterministic, predictable inference budgets that protect SMBs from runaway agent token bills. | High |
 
 ---
 
-## 5. Dependencies & Contingency Factors
+## 6. Dependencies & Contingency Factors
 
-Leanative's consulting delivery and SMB buyer appetite depend on five external risk domains.
-
-| Dependency / Contingency Factor | Kind | Trend | Evidence & Sources | Confidence | Impact if It Shifts | Possible Mitigation |
+| Factor | Kind | Trend | Evidence & Sources | Confidence | Impact if It Shifts | Mitigation |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **AI Data Center Grid & Power Constraints** | `hardware` | Growing | Gartner projects **40% of AI data centers will be power-constrained by 2027**, with new grid interconnection queues taking 24–36 months and inference now driving 80%–90% of AI compute load. | High | Upstream inference latency spikes, regional throttling, or wholesale token price hikes could erode ROI on high-volume client workflows. | Architect workflows with model-agnostic routing (switching between OpenAI, Anthropic, AWS Bedrock, or self-hosted SLMs) and aggressive prompt caching. |
-| **Foundation Model Pricing, Tokenizers & Rate Limits** | `software_platform` | Growing | Anthropic's Claude 4.7+ tokenizer uses ~30% more tokens for identical text; OpenAI's hidden reasoning tokens can consume up to 86% of billed output; and API 429 rate limits break naive loops. | High | Unchecked reasoning/token inflation causes client cloud bills to spike post-handoff, undermining Leanative's "zero-waste, predictable cost" promise. | Enforce hard token/reasoning budgets, deterministic code paths for known steps (reserve LLMs for unstructured tasks), and durable retries via Temporal. |
-| **Vertical SaaS API Gatekeeping & Platform Bundling** | `software_platform` | Growing | Intuit gates QuickBooks AI by plan ($38–$275/mo) and keeps agents inside its ledger; Procore and ServiceTitan invest heavily in closed Helix/Titan ecosystems. | Medium | SaaS vendors could restrict third-party API write-access, raise API fees, or replicate cross-tool features natively. | Build on open standards (MCP/A2A), secure official partner/developer API agreements early, and focus on multi-party external communications (email/SMS/PDF/subcontractors) outside any single SaaS. |
-| **U.S. SMB Capital Caution & Borrowing Costs** | `economic` | Shrinking *(Optimism)* / Growing *(Uncertainty)* | NFIB Small Business Optimism Index fell to a two-year low of **95.2** in Nov 2026 (Uncertainty Index **89** vs. 68 avg), with only **9%** saying it is a good time to expand amid high interest rates. | High | Tighter SMB cash flow lengthens sales cycles and pushes buyers away from open-ended $50K–$250K retainers. | Leanative's **$5,000 fixed-scope Audit** and **4–6 week fixed builds** act as a counter-cyclical wedge—offering low upfront risk and rapid payback against labor shortages. |
-| **Federal vs. State AI Preemption & Labor Policy Shifts** | `political` | Unknown | A Dec 2025 federal executive order directing the DOJ to challenge state AI laws has not preempted enforcement; meanwhile, restricted immigration and boomer retirements tightened the U.S. workforce (-178K workers in Nov 2026 BLS data). | Medium | Sudden federal preemption or state AG enforcement swings could alter client compliance scope mid-project; continued labor tightening sustains automation urgency. | Design modular compliance/audit logging into every workflow so state-specific disclosure or human-review rules can be toggled without re-architecting. |
-| **Patchwork U.S. State AI Laws & EU AI Act Spillover** | `regulatory_legal` | Growing | **Texas TRAIGA (HB 149)** took effect **Jan 1, 2026** ($10K–$200K/violation penalties, AG-enforced); **Colorado SB 26-189** (ADMT disclosures & human review rights) takes effect **Jan 1, 2027**; plus CA CCPA ADMT rules and EU AI Act GPAI/high-risk timelines. | High | Clients deploying automated screening, pricing, or customer-impacting workflows face statutory liability if AI operates without oversight or audit trails. | Make Leanative's **"human-in-the-know" approval gates and immutable audit logs** an explicit compliance selling point aligned with NIST AI RMF, TRAIGA, and SB 26-189. |
+| **Data center electrical grid & inference capacity limits** | Hardware | Growing | The primary AI hardware bottleneck shifted from H100 GPUs to electrical grid power; Gartner projects 40% of AI data centers will be power-constrained by 2027 (24–36 month grid queues), with inference at 80–90% of load. | Medium | Constrained inference supply could stall falling token prices or increase latency/throttling for production workflows. | Design workflows to be deterministic-first (use code/rules where possible, LLMs only for unstructured reasoning), cache prompts aggressively, and support multi-model fallback routing. |
+| **Frontier LLM API pricing, deprecation & retention policies** | Software / Platform | Stable | Anthropic (Opus 5.6 requires 30-day data retention unless eligible for zero-data retention; US-only routing adds 1.1x cost) and OpenAI (shut down OpenAI Agent Builder Nov 30, 2026; 10% regional uplift) frequently change endpoints and terms. | High | Model deprecation, unexpected token-cost spikes (e.g., default "thinking" tokens), or data-retention rules can break client SLAs or violate client NDA/HIPAA expectations. | Abstract model calls behind a vendor-agnostic gateway; run models in client-owned AWS/Azure/GCP accounts with enterprise zero-data-retention agreements and hard per-workflow spend caps. |
+| **MCP / Agent security vulnerabilities** | Software / Platform | Growing | 382 MCP-related CVEs recorded in the NVD by late 2026; supply-chain attacks (e.g., tampered Claude Code extension in Cursor store affecting up to 5,000 users in Oct 2026) and prompt-injection risks; 97% of breached AI apps lacked access controls. | High | A single client data leak or unauthorized external action (sending money/contracts) would destroy Leanative's credibility and trigger liability. | Enforce least-privilege OAuth/RBAC, strict HITK approval gates for all external mutations/payouts, sandboxed MCP gateways, and immutable audit logs. |
+| **SMB macro uncertainty, borrowing costs & tariff pressure** | Economic | Shrinking | NFIB Optimism Index fell to 95.2 in Nov 2026 (below 53-yr avg of 98.0); Uncertainty Index jumped to 89; only 9% say it is a good time to expand; 40%+ of employer firms (62% in manufacturing) face tariff cost pressures. | High | Tighter SMB working capital delays $20K–$35K discretionary capex builds and elongates sales cycles. | Lead with the low-friction **$5,000 fixed-scope Workflow Waste Audit** anchored to hard labor-hour and AR/cash-flow payback rather than speculative innovation budgets. |
+| **Fragmented U.S. state AI laws & stalled federal preemption** | Political / Regulatory | Growing | Texas TRAIGA (HB 149) took effect Jan 1, 2026 ($10K–$200K penalties per violation); Colorado SB 26-189 takes effect Jan 1, 2027 (ADMT disclosures & human review rights); Dec 2025 federal preemption EO is not in effect; 6 in 10 SMBs worry about patchwork compliance/litigation. | High | Clients in regulated hiring, healthcare, credit, or multi-state operations may pause AI deployments out of legal fear or require retroactive compliance rebuilds. | Turn HITK into a compliance moat: bake audit logs, human-review checkpoints, AI disclosure templates, and data-lineage documentation directly into every Leanative deliverable. |
+| **EU AI Act extraterritorial transparency & high-risk rules** | Regulatory / Legal | Growing | Digital Omnibus Regulation (EU) 2026/1744 deferred Annex III high-risk systems to Dec 2, 2027, while Art. 50 transparency/marking obligations took effect Aug–Dec 2026; applies extraterritorially if outputs are used in the EU. | High | Affects U.S. SMB clients with EU customers, suppliers, or contractors if workflows generate synthetic communications or automated evaluations. | Screen international/EU exposure during the $5,000 Audit and implement Art. 50 disclosure labeling where external communications touch EU jurisdictions. |
 
 ---
 
-## 6. Handoff to Stage 03: Market & Competitor Wide Scan
+## 7. Handoff to Stage 03: Market & Competitor Wide Scan
 
-Stage 02 establishes the structural market landscape, value chain, and macro demand/technology forces. **Stage 03** will now perform a deep-dive scan of **direct competitors** across the four buyer alternatives identified in the PRD:
-1. **DIY No-Code / Agent Builders** (Zapier, Make, n8n, Lindy, Gumloop, Microsoft Copilot Studio) — unit economics, credit/task traps, and self-serve failure modes.
-2. **SMB AI Automation Agencies & Freelancers** (opaque retainers, template resellers, "100% autonomous" hype).
-3. **Mid-Market & Enterprise AI Consultancies / SIs** (Deloitte Zora AI, 10Clouds, regional dev shops charging $50K–$250K+ over 16–36 weeks).
-4. **Native Vertical SaaS AI Suites** (QuickBooks AI, Procore Helix, ServiceTitan) as substitute spend.
+This landscape reveals clear **market whitespace**: vertical SaaS vendors own single-app automation, DIY platforms break under external-party complexity and unmonitored token/credit meters, and enterprises face 40%+ cancellation rates from hype-driven "autonomous" builds. 
+
+**Stage 03 (`03. Market & Competitor Wide Scan`)** will map and benchmark the direct competitive sets vying for this SMB budget:
+1. **Low-end AI automation agencies & freelancers** (Zapier/Make/n8n wrapper shops).
+2. **Traditional boutique custom dev agencies & MSPs** adding AI practices.
+3. **Mid-market/enterprise AI consultancies** (Accentures, Deloitte, $50K–$250K+ AI studios).
+4. **Productized "AI Employee" / vertical agent startups** (Lindy, Relevance AI, Avoca, Hatch, Cortex).
+5. **In-house DIY builds** enabled by Claude Code, Cursor, and Microsoft Copilot Studio.
 
 ---
 
@@ -176,16 +193,8 @@ Stage 02 establishes the structural market landscape, value chain, and macro dem
       "name": "Global AI Consulting Services Market (2026)",
       "value": 11.91,
       "unit": "USD billions",
-      "source": "Fortune Business Insights (Dec 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N",
-      "confidence": "medium"
-    },
-    {
-      "name": "Global Agentic AI Consulting Services Market (2026)",
-      "value": 3.55,
-      "unit": "USD billions",
-      "source": "Mordor Intelligence (Sep 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwMGTt1QXNnDUsbHRJ-6ZZOS8QwxcnDsTzJeJcygbk09-M-Mb63-1ubGwwVY1eS0YZ0eh-X4QcuhHe_4uP9NFAaveJ5SHqdMOoLFlFuWqEz3KcKNBmzdkwot_tg_DXCyGlDDiX0isXikluAH03y0-kdGub3zsyCbkl_ThtfuLgtNph-A2pau9EMpFbL5_BJQ==",
+      "source": "Fortune Business Insights (updated Dec 4, 2026) via Paul Okhrem",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbVz8ovh-8Uta_Q8K7-Bzmy5LWRAhjs5vaLgtVbGHotwop2xBctqVZG77tm-KFWlxPjXjNNsp22-5e4sxuG_DiygnsWAfXsQDtnvxs_NcM3qAnn4hhsLzsVJDDR8MNQOTne1zvDW7n",
       "confidence": "medium"
     },
     {
@@ -193,52 +202,59 @@ Stage 02 establishes the structural market landscape, value chain, and macro dem
       "value": 26.01,
       "unit": "USD billions",
       "source": "Mordor Intelligence (Aug 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkEsp5HAQaX-Dmh-B7r2IVPFcTdStqKQOPn5AlL1yiWBJKgnOuFNWhB6f7mK322c2SrKF5bl5cys41MOLruVnoR0Pix9i7EqEbeF_Qnal7vTbQTZtV0gGr3Qp7PWfML9aKPLGRexWbpy5fbxG2oTPoKBBLXSRsoPgGG0y-OFj4Hp-KOW8=",
-      "confidence": "high"
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZydPWMC8yllUu8tJsOqTrX3ZQtkYVCXnOvCsQin-W8SNmW1RVOkuDObqnu3ZhaVACO-KRPOuU_7_zh4Q3EC6alXy4GPX6uUGzaXJwFre71apRcni4JhSqhNVjcQtfLeHsBIq4NNK7kus6ikQsFVjappuEF_NmF29XgOlIt2If-3_wyEo=",
+      "confidence": "medium"
     },
     {
-      "name": "U.S. Small Employer Firms (<500 employees)",
-      "value": 6395635,
+      "name": "U.S. Employer Firms with 20-499 Employees",
+      "value": 654501,
       "unit": "firms",
-      "source": "SBA Office of Advocacy (Feb 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5oxsl00FIL7R6D2NAM7XJLZn7rVYtvBes6Tp8gardCoCnZcBHk-cZWttfdelK-5BuyInOHREu6we0Wt4Dm-hfrS3BweOwnWcDalF8cdteTvzIdlRSnmuEN4Aah0Z84duN6GZpcwfjI2uwPi34yLj32E-ljKpSy0dCJusaIHgUjaWD_bqt2phTdL31OilVRNt9E3Cers=",
+      "source": "U.S. Census Bureau SUSB 2022 (released 2025)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFM_a4UgJV2lmGvq9OAY9ocLaWTDvgne0Y0_W5PYzFgnFeMNhMxjQPdDOm54-88oShoTUluPOWN1deDqEaFCc74uFZtF6wf3UFTLpXhVgsDdbobU36i3fK6-id7oaO-Dd1-u_PWl7BqsmgA2V__ABkXG3CMpxsyb6deA==",
       "confidence": "high"
     },
     {
-      "name": "U.S. Small Business AI Usage Rate (Any Tool, 2026)",
+      "name": "U.S. Small Businesses Using AI (2026)",
       "value": 66,
       "unit": "percent",
-      "source": "U.S. Chamber of Commerce (2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCqQMELcSF0BwCue13pI1LP7-vp_U-WfgU2EhjBzIqfV0gwPIp2tuW_4TD2FI9TVPewRNzL5diH9DEe10JmReLZnpbdtOEE6vUEPaXBs_aXtfhQwr8UqwKXIkX3X6d3ylmEXacVYu7zmlQ1WpuvFNMJWrFTRoH1PXC2BNmKMk4y4DxBSUp7QqJQbNazG6y9k4irp4Naa-gc4pjTlo5-tGDLa84EL9j5mrkxYxH0kKERCjhEFirqDs3YswESWVghapIyzHCzim0G_gu",
+      "source": "U.S. Chamber of Commerce C_TEC 5th Edition (Oct 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-wKSOQQP3j4bX5WQ1aFHNbLTngxb7UdqVKOPD0qd2Mq3Y9yGVqvfWEZHlXS5_r3CHt1CrsLn64epSf2k3o3PaHhXSr-2ss5Ag4OzVS44s0G_CuzP6YCBvmCSnkx1Wlk8IKnnZAd8bQ7cth0CK-w-v75zDtgyWwA1Rul-viuGF8g==",
       "confidence": "high"
     },
     {
-      "name": "Forecast Agentic AI Project Cancellation Rate by End of 2027",
+      "name": "SMBs with AI Fully Integrated into Core Operations",
+      "value": 14,
+      "unit": "percent",
+      "source": "Goldman Sachs 10,000 Small Businesses Voices (Feb 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG03rCZwIzrIenq8DJ35EXOgeNz0MQd9rFKt03U5DShrRLfs07vBuFevmo-i9x9LyC67KmxWH_psknT4e7Dg_UocJnacqy68MDcHZpDUjMyRl_OQLBydl9aDtxrlwacS1eb5VhucxosOAVDfy8NVdcwfI276wzsK3g=",
+      "confidence": "high"
+    },
+    {
+      "name": "Agentic AI Projects Forecasted Canceled by End of 2027",
       "value": 40,
-      "unit": "percent (>40%)",
-      "source": "Gartner (Jun 2025 / Oct 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM8Dw73ke2HMD-L7oINnHLTVUZ01LUOCLyzAZElWEFCrG0Tk6dnmsN_UREM8Vahxdtkyg1WhF6cupaELtFkG4Ja7eea4hXpUSbvAzJMJmNXQAoJQoMO4i1YRxzGKV7FkyK_YLmy4vtsSZKA5pquMUF6tDr2NhX3cJbqwKJOqbWwuUqiAnNjzfz_xxi85U0BuZTK1L0h6OhKHBm_vWGI6yguqWFE-wwVarhMOiAoFu3Og9v4eWxgyz0NdNVzNgPEIMp_q4tN3IHm8yFUb4=",
+      "unit": "percent (greater than)",
+      "source": "Gartner (June 2025 / Oct 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxP9CAepStSWs1-4qr5srUs2jEhOqTkHxmYtjLL8KwjWU-JQsUri1JfKaah92H_8piep_3l9zcTG4On9-ksETWpAfyTf4TGRK2hc3cSo0ccliljjZO8imWH1kN_g3sUp_v3k-AqY1pJ3w3b95r9gVRaHUveO8jRK9PSlleC-WhS8dCu4Hl55SsdwOrD1LBlZb8FdIX41LA5MlM3AV1XILlbZqTBMTxdKLcT49FKnK8szn0uh-9yxpgye048r9FHPthFJgz5iZ8dYRrlT8=",
       "confidence": "high"
     },
     {
-      "name": "Derived U.S. SMB Multi-Party AI Consulting SAM",
-      "value": 950,
-      "unit": "USD millions / year",
-      "source": "Derived estimate from Fortune Business Insights & SBA data",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N",
-      "confidence": "low"
+      "name": "NFIB Small Business Optimism Index (Nov 2026)",
+      "value": 95.2,
+      "unit": "index points (53-yr avg 98.0)",
+      "source": "NFIB Small Business Economic Trends (Nov 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs",
+      "confidence": "high"
     }
   ],
   "decisions": [
-    "Scope Leanative's primary TAM on AI Consulting Services ($11.91B in 2026) with Agentic AI Consulting ($3.55B) and Workflow Automation ($26.01B) as secondary benchmarks, rather than web development or SaaS tooling.",
-    "Treat leanative.com strictly as Leanative's commercial front door and qualification filter for the $5,000 Workflow Waste Audit, not as the core product.",
-    "Position Leanative's architecture around open interoperability standards (MCP, A2A) and durable execution (Temporal/LangGraph) with human-in-the-know gates to counter Gartner's >40% agentic cancellation failure modes.",
-    "Hand off detailed direct competitor teardowns (DIY iPaaS, SMB AI agencies, enterprise SIs, and native vertical SaaS agents) to Stage 03."
+    "Anchor Leanative's positioning on multi-party, cross-system workflows rather than single-SaaS automation, avoiding head-on collisions with native embedded agents (ServiceTitan Atlas, Procore AI, Intuit AI).",
+    "Use the $5,000 fixed-scope Workflow Waste Audit as the primary risk-reversal wedge in a macro environment where NFIB optimism is depressed (95.2) and 79% of finance leaders fear AI cost overruns.",
+    "Standardize client builds on vendor-agnostic gateways, MCP/A2A open standards, client-owned cloud accounts, and explicit HITK audit trails to turn state AI regulations (Texas TRAIGA, Colorado SB 26-189) into a competitive moat."
   ],
   "open_questions": [
-    "Which specific multi-party U.S. SMB vertical (e.g., commercial trades/construction, logistics/3PL, or outsourced healthcare/billing ops) demonstrates the highest urgency and willingness to pay $5,000 upfront for a Workflow Waste Audit?",
-    "What channel economics (referral fees vs. co-delivery) work best with fractional COOs, CPAs/ProAdvisors, and vertical SaaS consultants?",
-    "Which Texas TRAIGA / Colorado SB 26-189 compliance artifacts (audit logs, ADMT disclosures, human review SLAs) should be packaged into Leanative's standard build deliverables?"
+    "Which 1-2 multi-party SMB verticals (e.g., Construction 62,361 firms vs. Transportation/Logistics 23,868 firms vs. Healthcare/Other Services) offer the highest audit-to-build conversion rate and fastest ROI?",
+    "Should Leanative standardize client-owned orchestration on self-hosted n8n vs. custom TypeScript/Python + Temporal/MCP codebases depending on client IT maturity?",
+    "What concrete referral/rev-share structure will activate Fractional COOs, Vistage chairs, and SMB CPAs as reliable channel partners?"
   ]
 }
 ```
@@ -247,192 +263,205 @@ Stage 02 establishes the structural market landscape, value chain, and macro dem
 {
   "players": [
     {
-      "name": "OpenAI",
-      "role": "foundation model & reasoning API supplier",
+      "name": "Anthropic (Claude API & Claude Code)",
+      "role": "supplier",
       "classification": "supplier",
       "trend": "Growing",
-      "evidence": "Standard API pricing from $0.10/$0.50 (GPT-6 Luna) to $2/$10 (GPT-6.1 Sol) per 1M tokens with 50% batch discounts and MCP support in Agents SDK.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpT02fqPdvvsj5I_2yETSowhCHLuL2oXpbVH0lD3SMq23a0sR-bDZIj5TwALwYIH-oBBlB3PWgf_6LWx0jEMepl4lzwvn7sLk0hS-D3MaLDrC0jFRsbuRXT03K",
+      "evidence": "Claude API priced $0.10-$8/1M input and $0.50-$40/1M output tokens (Dec 2026); Claude Code ($20-$200/mo) accelerates engineering delivery.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rqVmL40_ye2dBkPXZ2881lzzJHkfkN8f3HnEwRODzHZYR9mpJPXPVQzg_XqEt_0TI15s8evEVhsSD45Fx4SfzsaA1VnUGGiCgsg79qz5V3R8fpZ8uxSPZzzHau9LdFxA_hsO9KN3AYA=",
       "confidence": "high"
     },
     {
-      "name": "Anthropic",
-      "role": "foundation model API supplier & MCP originator",
+      "name": "OpenAI (GPT-6 API)",
+      "role": "supplier",
       "classification": "supplier",
       "trend": "Growing",
-      "evidence": "2026 Claude API rates span $0.10/$0.50 (Haiku 5.5 <100K) to $2/$10 (Sonnet 5.5) and $4/$20 (Opus 5.5) per MTok with 90%-97.5% prompt-cache read savings.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtKQjH3yeAl9WbuUoQ9Jck1tbAmSjnyMUxOezZec4swW4YIkFPVKDIs6PFlCoFp5TxiXQhhKB3a7FDMsn9O7Ra60pavCuUdc-3ZukRC0GUI8g69x8d2rgRmluarccy1xguw0wF_Tg=",
+      "evidence": "GPT-6 Luna ($0.10/$0.50) and GPT-6.1 Sol ($2/$10 per 1M tokens) pricing with 10% regional residency uplift (Dec 2026).",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuzi0HM0NQVZYKHzdHT0-j09hEGPsYWwMmS6bEfOW3Ljj0mymoxiwYCkrbW_ZPHpT-8SXAo61xGyxYJ16Fy3dr0TYg8cGeSBfQzL5neYTGYcnNAxOoZw73gKbCmilicb-A44D8FftpdCWihJRmw7JigdHqGSQp8Q==",
       "confidence": "high"
     },
     {
-      "name": "Amazon Web Services (AWS)",
-      "role": "cloud compute, Bedrock model host & AgentCore runtime owner",
+      "name": "AWS / Cloud & Edge Infrastructure",
+      "role": "platform owner",
       "classification": "platform_owner",
       "trend": "Growing",
-      "evidence": "Hosts Bedrock Converse API, supports MCP/A2A, and integrates serverless AgentCore Runtime with durable execution partners.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgrYI897SgTKPopRjyzUL-uj1A6BIvRuARWH1MHTBNj1FiDtB63-6SmzFTPKXtllfuDKhNN71m42o4n8Kczplx60YJdXkqWlFaEafBydQ3z_gloE208SbioiFRpabLi5xG",
+      "evidence": "AWS holds 5.50% AI automation share ($7.40B 2025 rev) and co-supports MCP enterprise infrastructure alongside Cloudflare and Azure.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJf_Oje3gpiMYgBXDW4nWB7_Qo97z6cTzxyubteDKBMblr3yr_lINE2Hay3d3kxI5JZ1nDfDS7f7XVYx3e-1ue-BjKWjwcNWO5Qj2yzr0B6psz758t4X71wuoOnRoo5Ph7BBKp3hVFQ8XzJsxr",
       "confidence": "high"
     },
     {
-      "name": "Temporal Technologies",
-      "role": "durable execution engine for long-running stateful workflows",
+      "name": "Linux Foundation Agentic AI Foundation (MCP & A2A)",
+      "role": "platform owner",
+      "classification": "platform_owner",
+      "trend": "Growing",
+      "evidence": "Stewards MCP (47,267 active servers by Oct 2026; 286 member orgs) and A2A (1.0 spec Mar 2026; 150+ orgs) across OpenAI, Anthropic, Google, Microsoft, and AWS.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM=",
+      "confidence": "high"
+    },
+    {
+      "name": "n8n",
+      "role": "platform owner",
+      "classification": "platform_owner",
+      "trend": "Growing",
+      "evidence": "Free self-hosted Community edition; Cloud Starter $24/mo ($240/yr) for 2,500 runs; Business €20-€667/mo flat regardless of headcount.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNOJVihsFlr4bXCUMAm3TYxgM7vzI9HVf67ZTPyPQtYrisxD14Iolrox2mzr2znqh8FrGjNeba7PtfoYMF5AlFHnohdxy3_zf2nkBWExvtliOybj7PX9Lr78BJxmRFHwsucEStjw==",
+      "confidence": "high"
+    },
+    {
+      "name": "Microsoft Copilot Studio",
+      "role": "platform owner",
+      "classification": "platform_owner",
+      "trend": "Growing",
+      "evidence": "Priced at $200/mo per 25,000 Copilot Credits capacity pack or Azure pay-as-you-go; M365 Copilot Business $21/user/mo (Dec 2026).",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3_dlBqXavyyWCFH6vVDM71UH_PAQ2M4jlGyfJ4yy4bVVc7lGse9TyrfHt_XUvX56SutAKqhQ5O5YIQptpxgIYKAyXjeLNA4qUvG427jryPk1vIxiAjJtknb8ycBUhBI6kdro43FMu",
+      "confidence": "high"
+    },
+    {
+      "name": "Zapier & Make",
+      "role": "platform owner",
+      "classification": "platform_owner",
+      "trend": "Stable",
+      "evidence": "Zapier Team from $69/mo (2,000 tasks, 25 user cap), Agents Pro $50/mo; Make Core $16/mo (10,000 credits) per Nov 2026 pricing checks.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGNOJVihsFlr4bXCUMAm3TYxgM7vzI9HVf67ZTPyPQtYrisxD14Iolrox2mzr2znqh8FrGjNeba7PtfoYMF5AlFHnohdxy3_zf2nkBWExvtliOybj7PX9Lr78BJxmRFHwsucEStjw==",
+      "confidence": "high"
+    },
+    {
+      "name": "ServiceTitan (Max & Atlas AI)",
+      "role": "complementor",
       "classification": "complementor",
       "trend": "Growing",
-      "evidence": "Processes 1.9 trillion Actions/month across 4,300+ cloud customers in 2026; preserves workflow state across API failures and human approval waits.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtmzzFTz8Xiu8t29w-wUChuE0TlV05hiCOcZ72rzQ9spQ-fuleYMCGlzSjqGpLlqY2YCrbd1Xk6mIXVBuK1Fg6rQOCDUWb4kTyYhtMj4tYsIe-xnilIasgqr_U_mn1ipl67bj0AenLlfE6n74RFcJ",
+      "evidence": "Announced Max Agentic OS, Atlas AI virtual agents (daily logs, invoice review, touchless AP), and Homh booking at Pantheon Oct 2026.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpLeGWWX7YdF5UCSxvarM3RD_FYm5RK7ES_OGREJCJNjcYO-JD8H1McVAK74EM9EgvqgTwX9UAH638eC2Ju4imn6G-nR57qoE9QXX80mJfdZSwjG0nkIboy108VM721vj49QYzTwejBbb59RLBRYfDD1swdz2bS-Wub39cOQCeMhePiriT9GTgXUUkMveHQJxNKfcdAOkTGp1epkhCTfk=",
       "confidence": "high"
     },
     {
-      "name": "Linux Foundation / Agentic AI Foundation (AAIF)",
-      "role": "vendor-neutral governance body for MCP & A2A standards",
-      "classification": "other",
-      "trend": "Growing",
-      "evidence": "Houses both MCP (donated by Anthropic Dec 2025) and A2A (donated by Google, joined AAIF Aug 2026) with backing from OpenAI, AWS, Microsoft, and Salesforce.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcmVSpVqoIVm4nLS-cKwJbfwHTuRtz_GD3CF3Zqv76pL8gQa3Ac8mq2dys1EjsVLEUIGezy5QaaJ5_aVeYFWw3DlASSspq_GIWj1OO8-CyRv49qhOmn2FklUO58QYFRXrr0OcYzVwQ-A==",
-      "confidence": "high"
-    },
-    {
-      "name": "Intuit (QuickBooks Online)",
-      "role": "SMB accounting system of record & ProAdvisor ecosystem",
-      "classification": "platform_owner",
-      "trend": "Growing",
-      "evidence": "Rolled out QuickBooks AI Agents across $38-$275/mo plans, but native automation stops at the QuickBooks ledger boundary.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq",
-      "confidence": "high"
-    },
-    {
-      "name": "ServiceTitan",
-      "role": "vertical trades & field-service SaaS platform owner",
-      "classification": "platform_owner",
-      "trend": "Growing",
-      "evidence": "2026 State of AI in the Trades report shows 59% of AI-adopting contractors use embedded SaaS features while 42% also use external tools.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxEgZANqLxxAOx_mbXPwm07auSNco3zPzZXmT9kMEiKSWroMLGkAzC2IS3XFH46eeRRXAH6z6DwxCmNMuVlnjr3ucDVH0IjAibdmCIokillTWZHWM6oD_0z9nYN-0RlxEZKVLxQigvhyn9eqE3FEIgDZOQp2emTq-GuiGDLg==",
-      "confidence": "high"
-    },
-    {
-      "name": "Procore Technologies",
-      "role": "construction project & subcontractor platform owner",
-      "classification": "platform_owner",
-      "trend": "Growing",
-      "evidence": "Launched Procore Helix AI capabilities, Agent Builder, and submittal/procurement agents in 2025-2026 while multi-party external coordination persists.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgsdwIfuL020SMvpAjRGZvKfGENkq_sHb4QXDTlItIs_ikpMoAVqfRGw2MbQr7-InMfI7uezSRA9cfIWFq1hauwUkKjUJ6mNwqwA-QJR-JLo0ywSCEcQvwyCCrHwd8pw6KmuYAu7m-KjTD4rfsJDkOBJnfuiPgPeZ5HaJ6o8ZpKAzimuttNztPt77EZtLWNc-55Lv9622REHjNdPX63IQuX7Mj3RGd5a_0w52LNdzyTfO6QVK0kQchnaewF2Pfrc3FIqIw78D-",
-      "confidence": "high"
-    },
-    {
-      "name": "Zapier / Make / n8n",
-      "role": "connector middleware & webhook execution ecosystem",
+      "name": "Procore (Procore AI & Datagrid)",
+      "role": "complementor",
       "classification": "complementor",
       "trend": "Growing",
-      "evidence": "Provides 1,000-10,000+ prebuilt app connectors and self-hosted workflow runtimes (n8n Community Edition) useful as plumbing inside custom builds.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvzX5J150wx5DnSttA_P9uXwlBQ1JpF0LT7TvqE2KmHtAqhZ5QpOocHhc2NZhiAOVD5LJbl85WC_gYHvJ0PZkhs3qOVPPD7gbP5rzVc8nDcI9yrD_DACcek5FwBjDIwBy0viUOkPAdQlEHGw==",
+      "evidence": "Ships AI agents for RFIs, submittals, daily logs, Magpie 3.0 GA (Nov 2026), and Control Tower AI spend tracking.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHF05SEty1kdQYJciSYCdqifQl2HYsAh5YvA8B5LA4pAJwj77OIn4ejpSWE7SQdd50SYYJBtf7wnAMltzmcUI3y1-sTtwHJzZz9-xdgX-1LTtDY35kzmgG1nKli3apJ5vd1mjhxbeTtpVnj-iA=",
       "confidence": "high"
     },
     {
-      "name": "LangChain (LangGraph / LangSmith) & WorkOS",
-      "role": "agent orchestration, observability & MCP OAuth tooling partners",
+      "name": "Intuit QuickBooks & HubSpot",
+      "role": "complementor",
+      "classification": "complementor",
+      "trend": "Growing",
+      "evidence": "QuickBooks Online (from $85/mo Essentials) embeds Intuit AI; HubSpot ecosystems report 86.4% marketing AI adoption.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEb9BrUCdsrMaoXihINuvJSwMzaiBtpEtlDZS23WbnJQOncCLskmOiW-26gnC8rwtzBenKUwSAfi7z6k4jeKynrZpdTbs-umSx38b-8z7WzAH-F3-enMqBLHBu2FBV9yzhxIAIMb2gp_EoMd34pcSjnxd9mZEVslY=",
+      "confidence": "high"
+    },
+    {
+      "name": "Fractional COOs, Vistage Chairs & SMB CPAs",
+      "role": "partner",
       "classification": "partner",
       "trend": "Growing",
-      "evidence": "LangGraph provides human-in-the-loop interrupt() checkpoints and LangSmith tracing ($39+/mo); WorkOS provides OAuth 2.1 auth flows for MCP servers.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9UnSM3-FF0n31H5eeejrWwPfStfj7xYRSoiybxLGIGX6bdPdaK2jX9NXNanYn9E7fjWwGnVkd4sIqokQN_sbCi8VdZ-YqoyBGm14EaLi0KRDlYPYsUt3rx5ZjrvCUz_HkoylOUXV8ktAZVaq5tlQ=",
+      "evidence": "High-trust B2B advisors positioned to refer multi-party SMB owners facing operational coordination and cash-flow drag.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJjoeMH6MOuFod5DnxfQ9XASPnsw6G6ZfP80h7N0Lh5wZ6AvN_3BT6uHzSj4HB3S7uhSbqD7kDeLoy6SC8npYtCFhrBidUP3LNmra3tVbPWyhdo-ZO6C0BP_k=",
       "confidence": "medium"
     },
     {
-      "name": "Fractional COOs, CPA Firms & SMB Peer Networks (NFIB / Vistage)",
-      "role": "trusted SMB operational advisory & referral channel",
+      "name": "leanative.com & Founder Outbound/LinkedIn",
+      "role": "channel",
       "classification": "channel",
       "trend": "Growing",
-      "evidence": "SMB owners face persistent labor shortages (24% cite labor as #1 problem) and lack internal engineers, relying on external operational and financial advisors.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64=",
+      "evidence": "Primary commercial front door qualifying SMB operations leaders for $5,000 Workflow Waste Audits per Stage 01 thesis and PRD.",
+      "source_url": "",
       "confidence": "medium"
     }
   ],
   "market_size": {
     "tam": {
       "value": "$11.91B",
-      "method": "Top-down 2026 global AI Consulting Services valuation (growing 25.6% CAGR to $73.89B by 2034); corroborated by Future Market Insights ($13.7B) and Mordor Agentic AI Consulting ($3.55B).",
-      "sources": "Fortune Business Insights (Dec 2026); Future Market Insights (Dec 2026); Mordor Intelligence (Sep 2026)",
+      "method": "Top-down global AI consulting services market (2026), covering strategy, analytics, automation, application development, and integration (adjacent workflow automation market is $26.01B)",
+      "sources": "Fortune Business Insights (updated Dec 4, 2026) via Paul Okhrem AI Consulting Statistics 2026",
       "guess": "",
       "trend": "Growing",
       "confidence": "medium",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxzGrJjsPdupiVj73oW9rVDjBEZtrRFY7xMlPtHwozXtrljqTkh3U401sAqFolZPOoLEEnoKlnwpvQPkTAwiBGsVPiGS8EAr7OqW57cRDJ1gI7mmaqQmHxEGNoUXajSMcFTgHT4y4G8EoEMg2zbevQsUMo5g0VJADRsz4rGVfiZM2N"
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbVz8ovh-8Uta_Q8K7-Bzmy5LWRAhjs5vaLgtVbGHotwop2xBctqVZG77tm-KFWlxPjXjNNsp22-5e4sxuG_DiygnsWAfXsQDtnvxs_NcM3qAnn4hhsLzsVJDDR8MNQOTne1zvDW7n"
     },
     "sam": {
-      "value": "$950M",
-      "method": "Top-down share of North America AI consulting (38.13% of $11.91B = $4.54B) multiplied by estimated 21% SMB multi-party operations share; cross-checked against SBA 6.4M U.S. employer firms.",
-      "sources": "Fortune Business Insights (Dec 2026); SBA Office of Advocacy (Feb 2026)",
-      "guess": "Derived estimate: the 21% SMB multi-party operations share of North America AI consulting is an analytical assumption, not directly reported.",
+      "value": "$1.64B",
+      "method": "Bottom-up U.S. SMB ICP model: 654,501 U.S. employer firms with 20-499 employees x 10% assumed addressable annual buyer share x $25,000 blended annual engagement ($459M across 4 core multi-party sectors alone)",
+      "sources": "U.S. Census Bureau SUSB 2022 (654,501 firms) & SBA Office of Advocacy 2025 Profile (183,723 firms in 4 core sectors)",
+      "guess": "Planning guess: 10% addressable annual buyer share and $25,000 blended ACV are Leanative assumptions applied to sourced Census SUSB firm counts",
       "trend": "Growing",
       "confidence": "low",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5oxsl00FIL7R6D2NAM7XJLZn7rVYtvBes6Tp8gardCoCnZcBHk-cZWttfdelK-5BuyInOHREu6we0Wt4Dm-hfrS3BweOwnWcDalF8cdteTvzIdlRSnmuEN4Aah0Z84duN6GZpcwfjI2uwPi34yLj32E-ljKpSy0dCJusaIHgUjaWD_bqt2phTdL31OilVRNt9E3Cers="
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFM_a4UgJV2lmGvq9OAY9ocLaWTDvgne0Y0_W5PYzFgnFeMNhMxjQPdDOm54-88oShoTUluPOWN1deDqEaFCc74uFZtF6wf3UFTLpXhVgsDdbobU36i3fK6-id7oaO-Dd1-u_PWl7BqsmgA2V__ABkXG3CMpxsyb6deA=="
     },
     "som": {
-      "value": "$350K–$600K",
-      "method": "Bottom-up Year-1 founder-led capacity estimate: 15-20 Workflow Waste Audits ($5K) converting 50%-60% into 8-12 fixed 4-6 week builds ($25K-$40K).",
-      "sources": "",
-      "guess": "Early planning guess based on Leanative PRD offer pricing and solo/software-factory delivery capacity.",
+      "value": "$60K-$600K",
+      "method": "Year-1 founder-led delivery capacity model: 12-24 paid client engagements x $5,000 (Audit-only floor) to $25,000 (Audit + fixed-scope 4-6 week build ceiling)",
+      "sources": "Leanative PRD offer ladder ($5,000 Workflow Waste Audit + 4-6 week builds)",
+      "guess": "Early Year-1 founder-led capacity and conversion planning guess",
       "trend": "Unknown",
       "confidence": "low",
-      "source_url": ""
+      "source_url": "",
+      "units_low": 12,
+      "units_high": 24,
+      "price_low": 5000,
+      "price_high": 25000
     }
   },
   "demand": [
     {
-      "name": "SMB AI Experimentation vs. Operational Integration Gap",
-      "kind": "signal",
-      "trend": "Growing",
-      "evidence": "66% of U.S. small businesses use AI tools (U.S. Chamber 2026), yet Federal Reserve 2026 data shows only 8.8% use AI in core business operations.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-IBUnpDE23_EXEqIa3TNYH3kNO59ryBgW0mOXn26cA5zRHGowOdE_Ff9fvOwG67jR6VzvHorhsEDhe6pzw1mRZasIMOmpkDmxIqlgWMlKI1LzojZJ3i5Cgz7faU9n4e2KaShQ",
-      "confidence": "high"
-    },
-    {
-      "name": "Gartner >40% Agentic AI Project Cancellation Warning",
+      "name": "Persistent SMB labor quality and availability shortages",
       "kind": "driver",
       "trend": "Growing",
-      "evidence": "Gartner forecasts >40% of agentic AI projects will be canceled by end of 2027 due to escalating costs, unclear ROI, and weak risk controls—driving demand for audited, human-governed builds.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHM8Dw73ke2HMD-L7oINnHLTVUZ01LUOCLyzAZElWEFCrG0Tk6dnmsN_UREM8Vahxdtkyg1WhF6cupaELtFkG4Ja7eea4hXpUSbvAzJMJmNXQAoJQoMO4i1YRxzGKV7FkyK_YLmy4vtsSZKA5pquMUF6tDr2NhX3cJbqwKJOqbWwuUqiAnNjzfz_xxi85U0BuZTK1L0h6OhKHBm_vWGI6yguqWFE-wwVarhMOiAoFu3Og9v4eWxgyz0NdNVzNgPEIMp_q4tN3IHm8yFUb4=",
+      "evidence": "24% of small business owners cite labor quality/availability as their #1 problem in Nov 2026 (double the 12% historical avg).",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs",
       "confidence": "high"
     },
     {
-      "name": "Persistent U.S. SMB Labor & Skills Shortages",
+      "name": "SMB SaaS sprawl (6+ platforms) creating cross-app friction",
       "kind": "driver",
       "trend": "Growing",
-      "evidence": "24% of small business owners cite labor quality/availability as their #1 problem (NFIB Nov 2026), with 34%-36% reporting unfilled job openings in 2026.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64=",
+      "evidence": "41% of U.S. small businesses use 6+ tech platforms (up 9 pts YoY, ~3x 2022) and 84% plan to expand tech use in 2-3 years.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-wKSOQQP3j4bX5WQ1aFHNbLTngxb7UdqVKOPD0qd2Mq3Y9yGVqvfWEZHlXS5_r3CHt1CrsLn64epSf2k3o3PaHhXSr-2ss5Ag4OzVS44s0G_CuzP6YCBvmCSnkx1Wlk8IKnnZAd8bQ7cth0CK-w-v75zDtgyWwA1Rul-viuGF8g==",
       "confidence": "high"
     },
     {
-      "name": "Disproportionate Paperwork & Coordination Overhead on SMBs",
+      "name": "Administrative paperwork and unpaid invoice drag",
       "kind": "driver",
-      "trend": "Growing",
-      "evidence": "Federal paperwork alone costs U.S. small businesses >$81B annually, yielding half the revenue per paperwork dollar compared to large firms ($265 vs. $572).",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFO5oxsl00FIL7R6D2NAM7XJLZn7rVYtvBes6Tp8gardCoCnZcBHk-cZWttfdelK-5BuyInOHREu6we0Wt4Dm-hfrS3BweOwnWcDalF8cdteTvzIdlRSnmuEN4Aah0Z84duN6GZpcwfjI2uwPi34yLj32E-ljKpSy0dCJusaIHgUjaWD_bqt2phTdL31OilVRNt9E3Cers=",
+      "trend": "Stable",
+      "evidence": "Federal paperwork costs U.S. small firms >$81B/yr; 56% are owed unpaid invoices averaging $17.5K.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDpmYm3Vv1-lYHdkQUACMAzFo0fDbUo6-GBONQO-OGYV6a2buWyxIjkqyOfYHWWuhD5TGFEnMMdTYz9TJU6J6C1RKI02PYkCUeuCwYcdO7wvyERbTsobcVgkyttmBGexENTx3TcWCMwSR1sWozlVE8X9hu9ABH3OTBWndmRt0mnrkJJlgnaNqOh14hZ_5VvOxiqkWW_xM=",
       "confidence": "high"
     },
     {
-      "name": "Integration Complexity & Unclear ROI Blocking Trades SMBs",
+      "name": "SMB AI adoption-to-integration gap",
       "kind": "signal",
       "trend": "Growing",
-      "evidence": "ServiceTitan's 2026 trades survey (1,032 contractors) found 66% expect major/moderate AI impact, but only 12% embedded AI due to training gaps (44%), integration complexity (44%), and unclear ROI (37%).",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVAFIE-pNSaOXb6EfJk8Lhqqlbq0Gocrmi8xSWYsZPqyO42LAcapfDwTYydFytoOkNr-smse1n6o4DmDWeFQB64fXrtPpJoL1QewbVzM_HxCNmSqtsWfdYEHZ2cHoWsGAs3mkvKHmRKc6OMCGhdN0=",
+      "evidence": "66%-76% of surveyed SMBs use AI tools, yet only 14% have integrated AI into core operations and 54% struggle to find tools fitting their needs.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG03rCZwIzrIenq8DJ35EXOgeNz0MQd9rFKt03U5DShrRLfs07vBuFevmo-i9x9LyC67KmxWH_psknT4e7Dg_UocJnacqy68MDcHZpDUjMyRl_OQLBydl9aDtxrlwacS1eb5VhucxosOAVDfy8NVdcwfI276wzsK3g=",
       "confidence": "high"
     },
     {
-      "name": "Rising Paid SMB AI Adoption & Declining Self-Assessed Expertise",
+      "name": "Agentic AI project cancellations and cost overrun fears",
       "kind": "signal",
       "trend": "Growing",
-      "evidence": "57.8% of U.S. Ramp businesses paid for AI in Nov 2026 (+13.5 pts YoY), while SMB owners calling themselves knowledgeable about AI dropped from 74% (2025) to 68% (2026).",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVrFF9T_UQpVfezhkG23AYCB_hnFpTA7COZy8wq4-LqVnkNka8I2zc-703Hbcapj6bemzUEvYJHzURZ5vJBEgwOkcVfPEvbDr8k3lmsK73ZTyDKQmUbTgv8_GoqxsmfgeABIieIyLaOw==",
+      "evidence": "Gartner forecasts >40% of agentic AI projects canceled by end of 2027; 79% of finance leaders saw AI cost overruns, driving buyer demand for fixed-scope audits and HITK controls.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxP9CAepStSWs1-4qr5srUs2jEhOqTkHxmYtjLL8KwjWU-JQsUri1JfKaah92H_8piep_3l9zcTG4On9-ksETWpAfyTf4TGRK2hc3cSo0ccliljjZO8imWH1kN_g3sUp_v3k-AqY1pJ3w3b95r9gVRaHUveO8jRK9PSlleC-WhS8dCu4Hl55SsdwOrD1LBlZb8FdIX41LA5MlM3AV1XILlbZqTBMTxdKLcT49FKnK8szn0uh-9yxpgye048r9FHPthFJgz5iZ8dYRrlT8=",
+      "confidence": "high"
+    },
+    {
+      "name": "Global AI services spending growth despite low EBIT attribution",
+      "kind": "signal",
+      "trend": "Growing",
+      "evidence": "Gartner forecasts $576.5B AI services spend in 2026 (+33%) and $745.7B in 2027, while McKinsey notes only 37% see EBIT impact.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuMiRfeuMLCxyx8QwjD8VpMRs0ioVKEN-ApoOYbmSEmhKHHF0JgkC3VK01kAIEfWfhEW3M62vhOs3uQUYOrGpqSDQYwjJB9wCS-IKBvWiJbmV6Dfj4ZEU_GDIQC9IQa0dCXJ17YBpJvcO-XtL1dXyDerX_Ryxe",
       "confidence": "medium"
     }
   ],
   "technologies": [
     {
       "name": "Model Context Protocol (MCP)",
-      "kind": "emerging",
+      "kind": "related",
       "effect": "help",
       "trend": "Growing",
-      "evidence": "Vendor-neutral Linux Foundation standard (97M monthly SDK downloads; 41% of surveyed software orgs in production) replacing brittle N x M bespoke tool connectors.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcmVSpVqoIVm4nLS-cKwJbfwHTuRtz_GD3CF3Zqv76pL8gQa3Ac8mq2dys1EjsVLEUIGezy5QaaJ5_aVeYFWw3DlASSspq_GIWj1OO8-CyRv49qhOmn2FklUO58QYFRXrr0OcYzVwQ-A==",
+      "evidence": "47,267 active servers in official MCP Registry (Oct 2026); stateless 2026-07-28 spec standardizes ERP/CRM integrations, while 382 CVEs require governed engineering.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM=",
       "confidence": "high"
     },
     {
@@ -440,107 +469,107 @@ Stage 02 establishes the structural market landscape, value chain, and macro dem
       "kind": "emerging",
       "effect": "help",
       "trend": "Growing",
-      "evidence": "v1.0 shipped March 2026 with 150+ supporting orgs; enables cross-company agent task delegation without exposing internal state—directly supporting multi-party SMB workflows.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJiBI_nSYuXDMU5oS41JL-gq0oz5FaWBZ1UKg2V2kRF-q8wFgGl-EYFcaIuTdWdDYNQEoWb_7P10abrDIrOdaD-vtA8-fOKfPu_2VIQod4YjZEGWpchW5uSz-WX17sEuYnJpELI1bROvA8o8-2Yp8qEgCu5PloLdjpgFzgaTI5-9ICMU_KsbebkdSCdw3wUwDTLQp0UjxbYYzA3cigWkD2YlXvsLGtKQEf646BPc-4qrs1xQF6C1H_yVA_j2WRmP50rA_vcdUNcjJ0AM0bKGAJ7gu3GA==",
-      "confidence": "high"
+      "evidence": "Reached stable 1.0 spec (Mar 2026) under Linux Foundation AAIF with 150+ orgs; standardizes cross-organization agent delegation.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDlbJMEXLRR651w623mBSDowe4VDFmvjTCmD_YxUDR6R-XBIO2Rg0wfBDtA9aeKHYN4Ve8dbTAxeG2L8G1wWemi-Wt87zvhrZvIfT37HkgWxjJtZcrkyowncYcf2DhGR72fdZ8MEY98pKM",
+      "confidence": "medium"
     },
     {
-      "name": "Durable Execution & Stateful Agent Graphs (Temporal / LangGraph)",
+      "name": "Agentic Coding Harnesses (Claude Code & Cursor)",
       "kind": "related",
       "effect": "help",
       "trend": "Growing",
-      "evidence": "Temporal (1.9T actions/mo) and LangGraph checkpointing preserve state across multi-day contractor delays, API failures, and human approval interrupts.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKtmzzFTz8Xiu8t29w-wUChuE0TlV05hiCOcZ72rzQ9spQ-fuleYMCGlzSjqGpLlqY2YCrbd1Xk6mIXVBuK1Fg6rQOCDUWb4kTyYhtMj4tYsIe-xnilIasgqr_U_mn1ipl67bj0AenLlfE6n74RFcJ",
+      "evidence": "Compressed custom software delivery timelines by ~2 orders of magnitude in 2026 ($20-$200/mo), powering Leanative's fixed-price 4-6 week software factory.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKr7a3tXSBzUNvWpTj2K6BENBlqQ1oAhuqprrRUMbirgV9WlezZed5EloFqmRjfG03CqQ2QWNnlT0FOTocriuVnmwtCVa4udUhRKITOj3aSympjWAYh1vxHt1rRDhXGS87-sZ_",
       "confidence": "high"
     },
     {
-      "name": "Prompt Caching & Tiered Mini/Fast Models (Haiku 5.5, GPT-6 Luna)",
-      "kind": "related",
-      "effect": "help",
-      "trend": "Growing",
-      "evidence": "Prompt caching (90%-97.5% input discounts) plus small-model routing cuts 40-turn agent session costs by ~88% ($7.40 to $0.83), protecting fixed-price build margins.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpT02fqPdvvsj5I_2yETSowhCHLuL2oXpbVH0lD3SMq23a0sR-bDZIj5TwALwYIH-oBBlB3PWgf_6LWx0jEMepl4lzwvn7sLk0hS-D3MaLDrC0jFRsbuRXT03K",
-      "confidence": "high"
-    },
-    {
-      "name": "Native Vertical SaaS Embedded Agents (QuickBooks, Procore, ServiceTitan)",
+      "name": "Embedded Vertical SaaS AI Agents (ServiceTitan Max, Procore AI, Intuit AI)",
       "kind": "emerging",
       "effect": "disrupt",
       "trend": "Growing",
-      "evidence": "QuickBooks AI, Procore Helix/Agent Builder, and ServiceTitan embed agents directly in existing subscriptions, shrinking demand for single-app custom bots.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq",
+      "evidence": "Vertical SaaS incumbents shipped native workflow agents in 2026 (Atlas, Magpie 3.0, QuickBooks AI), absorbing single-system consulting opportunities.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEpLeGWWX7YdF5UCSxvarM3RD_FYm5RK7ES_OGREJCJNjcYO-JD8H1McVAK74EM9EgvqgTwX9UAH638eC2Ju4imn6G-nR57qoE9QXX80mJfdZSwjG0nkIboy108VM721vj49QYzTwejBbb59RLBRYfDD1swdz2bS-Wub39cOQCeMhePiriT9GTgXUUkMveHQJxNKfcdAOkTGp1epkhCTfk=",
       "confidence": "high"
     },
     {
-      "name": "Low-Code iPaaS Agent Builders (Zapier MCP, Make AI Agents, n8n)",
+      "name": "Self-Serve Agent Builders & Portable AI Logins",
       "kind": "related",
       "effect": "disrupt",
       "trend": "Growing",
-      "evidence": "Self-serve visual builders commoditize simple 2-5 step automations, though per-task/credit meters ($489-$733.50/mo at 100K Zapier tasks) and edge cases limit SMB scaling.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkqdaMD2NGxAER-LhtsQbx26cCSEt69EKJFkKBZM83F8Tql37CE0GKi9d0UPuiRxRYGCAd0owowH1GYB348F1UdashBsJX5IIxovXgSGnGMFNknbsRsNpWymjlVExO5HT8fnkja37-fR9VliXGytpYM_jep60_agzdjWHRHoQnmdKyNfs=",
+      "evidence": "Self-serve tools ($16-$50/mo) and OpenAI portable ChatGPT subscriptions push low-end buyers to DIY basic tasks, shrinking commodity wrapper consulting.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKr7a3tXSBzUNvWpTj2K6BENBlqQ1oAhuqprrRUMbirgV9WlezZed5EloFqmRjfG03CqQ2QWNnlT0FOTocriuVnmwtCVa4udUhRKITOj3aSympjWAYh1vxHt1rRDhXGS87-sZ_",
+      "confidence": "high"
+    },
+    {
+      "name": "Prompt Caching & Fast Tiered Routing Models",
+      "kind": "related",
+      "effect": "help",
+      "trend": "Growing",
+      "evidence": "$0.10/1M-token fast models and 90%-97.5% cache read discounts make production workflow unit economics predictable for SMBs.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHntOvQxs_JTsjZwTcC8lGfNvOtzFpHYbML4rqrP5ONzBqdgW3Ea2kfOSRpN01amsXRb4pTYeAAfmE0EYlTMtz0MP65g63LvCM_T5N_arOYAXCxuDbrwlHy48D13SoDmOTzmKCk_tMGDHSrf3_mUw==",
       "confidence": "high"
     }
   ],
   "dependencies": [
     {
-      "name": "AI Data Center Grid & Power Constraints",
+      "name": "Data center electrical grid & inference capacity constraints",
       "kind": "hardware",
       "trend": "Growing",
-      "evidence": "Gartner projects 40% of AI data centers will be power-constrained by 2027, with 24-36 month grid interconnection queues and inference at 80%-90% of AI compute load.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERbDOOpkWyj7XaqFjkKK9ZEsO4omoXbSvCkxIMSaw6yLsokg3tVaug-o3D6JgYldxiH04HXZsTDOnMpLjyB7sFBslCTI1DFBQc6esq265_NWG2zsuQYQ7E4UroY-HQTDj_UL6im0ssx7XhcuD2RW3UhHTM4Ord0vXFvmYTOw==",
-      "confidence": "high",
-      "impact": "Upstream inference latency spikes, capacity throttling, or price hikes could degrade SLA reliability and client unit economics.",
-      "mitigation": "Maintain multi-provider model routing (OpenAI, Anthropic, AWS Bedrock, self-hosted SLMs) and aggressive prompt caching."
-    },
-    {
-      "name": "Foundation Model API Pricing, Tokenizers & Rate Limits",
-      "kind": "software_platform",
-      "trend": "Growing",
-      "evidence": "Newer tokenizers (e.g., Claude 4.7+) can increase token counts ~30%, hidden reasoning tokens can reach 86% of billed output, and 429 rate limits break naive loops.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtKQjH3yeAl9WbuUoQ9Jck1tbAmSjnyMUxOezZec4swW4YIkFPVKDIs6PFlCoFp5TxiXQhhKB3a7FDMsn9O7Ra60pavCuUdc-3ZukRC0GUI8g69x8d2rgRmluarccy1xguw0wF_Tg=",
-      "confidence": "high",
-      "impact": "Unpredictable client API invoices post-delivery would contradict Leanative's zero-waste, predictable-cost positioning.",
-      "mitigation": "Enforce hard token/reasoning budgets, run deterministic code for fixed workflow steps, and use Temporal for rate-limit retries."
-    },
-    {
-      "name": "Vertical SaaS API Gatekeeping & Platform Bundling",
-      "kind": "software_platform",
-      "trend": "Growing",
-      "evidence": "Platforms like Intuit QuickBooks, Procore, and ServiceTitan increasingly bundle native AI agents inside gated pricing tiers.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3QSC5u-qcomwCBQuxSnUDbxQNNqiy1TGUwzLbZtWyKzODcMCBmtl_iX_MzldPfCfRZHu3MCemKd9KWC-zXjXuFOvXKZUvC7Hto4kM2nrB_ZOFvXVU6BhiC4-D3QItaajq",
+      "evidence": "Gartner projects 40% of AI data centers will be power-constrained by 2027 (24-36 mo grid queues), with inference at 80-90% of load.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF_xLcr8E90l3_RNnRspolg2KcU6JEd0KiWCOhmrB40rbeT6WjUptHHUikAadc2dVqV0tg29Xa84dzcSM_PzzKO-SC7kgq16cB42ihxhsDWUI8I6kEAr-bRX5DjtEFxJV6vMegk97fbUixTevSe7hSsJvTemOmOhrWbSDq7",
       "confidence": "medium",
-      "impact": "Restrictions on third-party API writes or higher developer fees could limit integration depth with SMB systems of record.",
-      "mitigation": "Anchor builds on open MCP/A2A connectors and focus on cross-company external handoffs (email, SMS, PDFs, subcontractors) outside single SaaS walls."
+      "impact": "Constrained inference capacity could slow token price declines or cause API latency spikes in production SMB workflows.",
+      "mitigation": "Architect deterministic-first workflows (code/rules before LLMs), aggressive prompt caching, and multi-provider model fallback."
     },
     {
-      "name": "U.S. SMB Capital Caution & High Borrowing Costs",
+      "name": "Frontier LLM API pricing, deprecation & data retention terms",
+      "kind": "software_platform",
+      "trend": "Stable",
+      "evidence": "Opus 5.6 requires 30-day retention unless zero-data-retention eligible; US residency adds 1.1x cost; OpenAI deprecated Agent Builder Nov 30, 2026.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4rqVmL40_ye2dBkPXZ2881lzzJHkfkN8f3HnEwRODzHZYR9mpJPXPVQzg_XqEt_0TI15s8evEVhsSD45Fx4SfzsaA1VnUGGiCgsg79qz5V3R8fpZ8uxSPZzzHau9LdFxA_hsO9KN3AYA=",
+      "confidence": "high",
+      "impact": "Sudden platform shutdowns, unexpected thinking-token bills, or retention rules can break client SLAs and privacy commitments.",
+      "mitigation": "Deploy via model-agnostic gateways inside client-owned cloud accounts with zero-data-retention agreements and hard spend caps."
+    },
+    {
+      "name": "MCP & agent security vulnerabilities (CVEs & prompt injection)",
+      "kind": "software_platform",
+      "trend": "Growing",
+      "evidence": "382 MCP-related NVD CVEs by late 2026; Oct 2026 tampered extension incident in Cursor store; 97% of breached AI apps lacked access controls.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHa3dZKfuEv4jqrnXVHTWnIFuSUWBASNwVbstTzAHr7gk8SCGqGl-0P-DFkKQaKPz0ooHWoxhNJ3ZeZN-NHofwY8liwloBoWEBhGyaUtB_aLfEASjPVHgv9Ex5g2E_bywgJJ-9AVE9lGwUmoRMv5V3dY8mKRNYH2B-tkXSfwPRQR3mRC4MzypUdJTj4ZcM=",
+      "confidence": "high",
+      "impact": "Data breaches or unauthorized external actions would create severe client liability and destroy Leanative's trust positioning.",
+      "mitigation": "Enforce strict HITK approval gates for external mutations/payments, least-privilege RBAC, vetted dependencies, and immutable audit logs."
+    },
+    {
+      "name": "SMB macro uncertainty, elevated borrowing costs & tariff pressure",
       "kind": "economic",
       "trend": "Shrinking",
-      "evidence": "NFIB Small Business Optimism Index dropped to 95.2 in Nov 2026 (Uncertainty Index 89), with only 9% viewing it as a good time to expand amid high interest rates.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFey-JL-qL9BOE7j7kjVbUhPlEJ0izILG2kdimFVqX1Fy_gqhSGZlPallGU9VtqbWjKNgU6v4mnf7GbulxoQnfQX-cE6QcG-1M0CQ9dSdbJWPuvFxjhGBVEI1lD6LnU_6_iq64=",
+      "evidence": "NFIB Optimism fell to 95.2 in Nov 2026 (Uncertainty Index 89); only 9% say it is a good time to expand; >40% face tariff cost pressures.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs",
       "confidence": "high",
-      "impact": "Tighter SMB credit and discretionary capex slow down multi-month consulting sales cycles.",
-      "mitigation": "Lead with the low-commitment $5,000 fixed-scope Workflow Waste Audit and tie 4-6 week builds to immediate labor/overhead payback."
+      "impact": "Tighter SMB working capital slows large upfront retainers and lengthens sales cycles for discretionary automation builds.",
+      "mitigation": "Lead with the $5,000 fixed-scope Workflow Waste Audit tied to immediate labor and cash-flow ROI before proposing $15K-$35K builds."
     },
     {
-      "name": "Federal vs. State AI Preemption & Workforce Policy Uncertainty",
+      "name": "Patchwork U.S. state AI laws & stalled federal preemption",
       "kind": "political",
-      "trend": "Unknown",
-      "evidence": "A Dec 2025 federal executive order directing the DOJ to challenge state AI laws has not halted state enforcement, while tighter immigration and retirements shrank labor supply in late 2026.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP48x0rbQ8CLRtHLNkAcK6H6X2sUtfIdTtCnDKRSUz704poDDPQ11bWtqDRwDqvYA5Axpu7xWbFq5eyJvGgVfvl6Hc6cHPIujATgxRIJApgJeSlLO5KO0ie5-79AUyVK0zZkEghqKSj_06454Vv_GnQF1JMd6Uz9J5Fepuiu2hhRr4j1-PZHn2f3eDiQ==",
-      "confidence": "medium",
-      "impact": "Policy litigation creates compliance ambiguity for multi-state SMB clients, though labor tightness sustains automation demand.",
-      "mitigation": "Standardize human-in-the-know checkpoints and audit trails across all builds so compliance meets the strictest state baseline."
+      "trend": "Growing",
+      "evidence": "Texas TRAIGA effective Jan 1, 2026 ($10K-$200K penalties); Colorado SB 26-189 effective Jan 1, 2027; Dec 2025 federal preemption EO not in effect; 60% of SMBs fear compliance litigation.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyqr3NHd-Q7ISDnWRvZHLhI7PwBZe5iSWgg60_5ssq3pfPcdJ3-RVGRFtO__Wu775ahGG3jw7ZYVeGAxapECHzXYS8PvASfbm6xLiJdQ_LHR5kZ2trnqujhmZh42ZAVryiMoFLScWmBaZ6aqOJ7dnAQPt1H-DeLPirTgXT35DyI-jmeQw3AAglkShfwQ==",
+      "confidence": "high",
+      "impact": "Regulatory uncertainty causes SMB buyers in multi-state, hiring, or healthcare workflows to delay AI adoption.",
+      "mitigation": "Package HITK human-review gates, disclosure templates, and audit logs as standard compliance-ready features in every build."
     },
     {
-      "name": "Patchwork U.S. State AI Laws (Texas TRAIGA, Colorado SB 26-189) & EU AI Act",
+      "name": "EU AI Act extraterritorial transparency & high-risk timelines",
       "kind": "regulatory_legal",
       "trend": "Growing",
-      "evidence": "Texas TRAIGA took effect Jan 1, 2026 ($10K-$200K penalties per violation); Colorado SB 26-189 (ADMT disclosures & human review) takes effect Jan 1, 2027; CA CCPA ADMT and EU AI Act rules add layered duties.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnPw8xHly5X_9q82QnFnxFipxncE5r0b7m9W8gsmRXSO0eGOuIOSRVinN5w1RRRBwd3uO2wXhgXH_0r3ImrgYCEAT70CclRPCwp2xqUKVOpoDRlWM57WmwnxaawzrjYn-w2E7srIJNa5rXiopRif1fCgw2MyxUIfGC5CWzyCenCzyciuY2F0tVdU6pKtMgtN3Y9Y4MwhK34v5IM3FdFZdqVxM=",
+      "evidence": "Digital Omnibus Regulation (EU) 2026/1744 moved Annex III high-risk rules to Dec 2, 2027, while Art. 50 transparency duties took effect Aug-Dec 2026; applies if outputs enter EU.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEej4s4U1CA6TVP-0voLcWDaW1lhTeGNLc8d3h1DBUAl_N9ox1CGPtW4r2Fgb2Asr63_xUW2pHZiyL5Oe3nfaQM5dYlXgjTNsNnz-zKgMx2F10fpsj9126enSjHIyQmwbBCMUHs8jXjuFk7wDRlRWtcdWY87b32Xezw20g4fmEPxDLhmj7cTYINsHDf1hSB0ljYnygU20fEGAnPYjYGwUVYBPIe",
       "confidence": "high",
-      "impact": "Unattended autonomous workflows touching hiring, credit, healthcare, or external decisions expose clients and vendors to statutory penalties.",
-      "mitigation": "Productize human-in-the-know approval gates, immutable logs, and deployer oversight documentation as core Leanative deliverables."
+      "impact": "U.S. SMBs with European suppliers, clients, or contractors face Art. 50 synthetic-content marking and governance obligations.",
+      "mitigation": "Screen for EU workflow touchpoints during the $5,000 Workflow Waste Audit and enforce Art. 50 labeling on external AI-generated outputs."
     }
   ]
 }

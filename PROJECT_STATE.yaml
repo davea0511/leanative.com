@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-02T19:34:28Z'
+updated_at: '2027-01-02T19:36:48Z'
 status: in_play
 current_track: A
-current_stage: 06. Unit Economics & Pricing Stress-Test
+current_stage: 02. Market Landscape & Trends
 next_gate: 10. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -208,8 +208,8 @@ stages:
     deeper_focus: []
   02. Market Landscape & Trends:
     status: succeeded
-    run_count: 0
-    last_run_at: '2027-01-01T07:00:40Z'
+    run_count: 1
+    last_run_at: '2027-01-02T19:36:48Z'
     artifact_path: docs/discovery/02-market-landscape-trends.md
     source_count: 0
     summary: Landscape backfill.
@@ -223,6 +223,18 @@ stages:
     - run_number: 0
       artifact_path: docs/discovery/02-market-landscape-trends.md
       run_at: '2027-01-01T07:00:40Z'
+      summary: Landscape backfill.
+      trigger: initial
+      status: current
+    - run_number: 1
+      artifact_path: docs/discovery/history/02-market-landscape-trends-run-1.md
+      run_at: '2027-01-02T19:36:48Z'
+      summary: Landscape backfill.
+      trigger: manual_rerun
+      status: superseded
+    - run_number: 1
+      artifact_path: docs/discovery/02-market-landscape-trends.md
+      run_at: '2027-01-02T19:36:48Z'
       summary: Landscape backfill.
       trigger: initial
       status: current
@@ -540,6 +552,69 @@ metrics:
     source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe2LFV8dJoE09eBV83BJaVVghqwEFOUImummnwOfq6wrL6bXlS-U6Cro1r-PiEu4Y-BHNRe5NWtkTrOzj6ezt-lQjABt92hpr5ao0NGeQr0bu_oK_EIjXxI-lTADlGSfL-CVjW6P0xJmyH5cRsfwMpdgnDrVlHsoBgulTzJ8avgQPk0uDW
     confidence: high
     run_number: 0
+  - name: Global AI Consulting Services Market (2026)
+    value: 11.91
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: Fortune Business Insights (updated Dec 4, 2026) via Paul Okhrem
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbVz8ovh-8Uta_Q8K7-Bzmy5LWRAhjs5vaLgtVbGHotwop2xBctqVZG77tm-KFWlxPjXjNNsp22-5e4sxuG_DiygnsWAfXsQDtnvxs_NcM3qAnn4hhsLzsVJDDR8MNQOTne1zvDW7n
+    confidence: medium
+    run_number: 1
+  - name: Global Workflow Automation Market (2026)
+    value: 26.01
+    unit: USD billions
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: Mordor Intelligence (Aug 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHZydPWMC8yllUu8tJsOqTrX3ZQtkYVCXnOvCsQin-W8SNmW1RVOkuDObqnu3ZhaVACO-KRPOuU_7_zh4Q3EC6alXy4GPX6uUGzaXJwFre71apRcni4JhSqhNVjcQtfLeHsBIq4NNK7kus6ikQsFVjappuEF_NmF29XgOlIt2If-3_wyEo=
+    confidence: medium
+    run_number: 1
+  - name: U.S. Employer Firms with 20-499 Employees
+    value: 654501
+    unit: firms
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: U.S. Census Bureau SUSB 2022 (released 2025)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFM_a4UgJV2lmGvq9OAY9ocLaWTDvgne0Y0_W5PYzFgnFeMNhMxjQPdDOm54-88oShoTUluPOWN1deDqEaFCc74uFZtF6wf3UFTLpXhVgsDdbobU36i3fK6-id7oaO-Dd1-u_PWl7BqsmgA2V__ABkXG3CMpxsyb6deA==
+    confidence: high
+    run_number: 1
+  - name: U.S. Small Businesses Using AI (2026)
+    value: 66
+    unit: percent
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: U.S. Chamber of Commerce C_TEC 5th Edition (Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-wKSOQQP3j4bX5WQ1aFHNbLTngxb7UdqVKOPD0qd2Mq3Y9yGVqvfWEZHlXS5_r3CHt1CrsLn64epSf2k3o3PaHhXSr-2ss5Ag4OzVS44s0G_CuzP6YCBvmCSnkx1Wlk8IKnnZAd8bQ7cth0CK-w-v75zDtgyWwA1Rul-viuGF8g==
+    confidence: high
+    run_number: 1
+  - name: SMBs with AI Fully Integrated into Core Operations
+    value: 14
+    unit: percent
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: Goldman Sachs 10,000 Small Businesses Voices (Feb 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG03rCZwIzrIenq8DJ35EXOgeNz0MQd9rFKt03U5DShrRLfs07vBuFevmo-i9x9LyC67KmxWH_psknT4e7Dg_UocJnacqy68MDcHZpDUjMyRl_OQLBydl9aDtxrlwacS1eb5VhucxosOAVDfy8NVdcwfI276wzsK3g=
+    confidence: high
+    run_number: 1
+  - name: Agentic AI Projects Forecasted Canceled by End of 2027
+    value: 40
+    unit: percent (greater than)
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: Gartner (June 2025 / Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxP9CAepStSWs1-4qr5srUs2jEhOqTkHxmYtjLL8KwjWU-JQsUri1JfKaah92H_8piep_3l9zcTG4On9-ksETWpAfyTf4TGRK2hc3cSo0ccliljjZO8imWH1kN_g3sUp_v3k-AqY1pJ3w3b95r9gVRaHUveO8jRK9PSlleC-WhS8dCu4Hl55SsdwOrD1LBlZb8FdIX41LA5MlM3AV1XILlbZqTBMTxdKLcT49FKnK8szn0uh-9yxpgye048r9FHPthFJgz5iZ8dYRrlT8=
+    confidence: high
+    run_number: 1
+  - name: NFIB Small Business Optimism Index (Nov 2026)
+    value: 95.2
+    unit: index points (53-yr avg 98.0)
+    stage: 02. Market Landscape & Trends
+    recorded_at: '2027-01-02T19:36:48Z'
+    source: NFIB Small Business Economic Trends (Nov 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs
+    confidence: high
+    run_number: 1
 pricing_scenarios:
   one_time:
   - label: Workflow Waste Audit
@@ -834,9 +909,35 @@ open_questions:
   resolved_decision_id: null
   raised_at: '2027-01-01T07:03:21Z'
   owner: ''
+- id: q-0016
+  stage: 02. Market Landscape & Trends
+  question: Which 1-2 multi-party SMB verticals (e.g., Construction 62,361 firms vs.
+    Transportation/Logistics 23,868 firms vs. Healthcare/Other Services) offer the
+    highest audit-to-build conversion rate and fastest ROI?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:36:48Z'
+  owner: ''
+- id: q-0017
+  stage: 02. Market Landscape & Trends
+  question: Should Leanative standardize client-owned orchestration on self-hosted
+    n8n vs. custom TypeScript/Python + Temporal/MCP codebases depending on client
+    IT maturity?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:36:48Z'
+  owner: ''
+- id: q-0018
+  stage: 02. Market Landscape & Trends
+  question: What concrete referral/rev-share structure will activate Fractional COOs,
+    Vistage chairs, and SMB CPAs as reliable channel partners?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:36:48Z'
+  owner: ''
 sync:
-  last_synced_at: '2027-01-02T19:34:28Z'
-  last_commit_sha: a05752df0f1018964c096def905517082e2f1e51
+  last_synced_at: '2027-01-02T19:36:48Z'
+  last_commit_sha: cfde49546c05728744d96b58ebe2d37c5c17abc8
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null

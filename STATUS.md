@@ -5,10 +5,10 @@
 - Owner: David Saul Austin
 - Status: in_play
 - Track: A
-- Current stage: 06. Unit Economics & Pricing Stress-Test
+- Current stage: 02. Market Landscape & Trends
 - Next gate: 10. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2027-01-02T19:34:28Z
+- Updated: 2027-01-02T19:36:48Z
 
 ## Links
 
@@ -22,7 +22,7 @@
 | Stage | Status | Runs | Last run | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
-| 02. Market Landscape & Trends | succeeded | 0 | 2027-01-01T07:00:40Z | Landscape backfill. |
+| 02. Market Landscape & Trends | succeeded | 1 | 2027-01-02T19:36:48Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
 | 04. Key Differentiator Stress-Test | succeeded | 0 | 2027-01-01T07:03:21Z | Differentiator backfill. |
 | 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
@@ -77,10 +77,13 @@
 - q-0013: Will SMB ops leaders accept an optional $500-$1,000/month Break-Fix & Drift SLA alongside full client IP ownership?
 - q-0014: What is the real-world completion rate of external subcontractors/vendors interacting via zero-onboarding email/SMS workflows?
 - q-0015: Should Leanative standardize on a $2,500 or $5,000 credited audit price point after testing conversion elasticity in Stage 05?
+- q-0016: Which 1-2 multi-party SMB verticals (e.g., Construction 62,361 firms vs. Transportation/Logistics 23,868 firms vs. Healthcare/Other Services) offer the highest audit-to-build conversion rate and fastest ROI?
+- q-0017: Should Leanative standardize client-owned orchestration on self-hosted n8n vs. custom TypeScript/Python + Temporal/MCP codebases depending on client IT maturity?
+- q-0018: What concrete referral/rev-share structure will activate Fractional COOs, Vistage chairs, and SMB CPAs as reliable channel partners?
 
 ## Sync
 
-- Previous content commit: a05752df0f1018964c096def905517082e2f1e51
-- Last GitHub sync: 2027-01-02T19:34:28Z
+- Previous content commit: cfde49546c05728744d96b58ebe2d37c5c17abc8
+- Last GitHub sync: 2027-01-02T19:36:48Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.
