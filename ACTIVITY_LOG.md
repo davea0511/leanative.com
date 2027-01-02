@@ -33,3 +33,4 @@
 - 2027-01-01T07:01:03Z | gate_memo | 02. Market Landscape & Trends memo saved
 - 2027-01-01T07:03:21Z | stage | 04. Key Differentiator Stress-Test succeeded
 - 2027-01-01T07:03:23Z | backfill | differentiator stage recorded without moving the card
+- 2027-01-02T19:34:28Z | migrate | schema 1.6.1 | key=migrate:1.6.1
