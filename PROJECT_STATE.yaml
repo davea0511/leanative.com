@@ -937,7 +937,7 @@ open_questions:
   owner: ''
 sync:
   last_synced_at: '2027-01-02T19:36:52Z'
-  last_commit_sha: 22fb6e76ea359ecad95357f4402fda9c918ceba9
+  last_commit_sha: 36950c488a2775f7444046c601e379e82fa94c74
   pending_push: true
 prd_updated_at: null
 prd_commit_sha: null
@@ -1260,3 +1260,6 @@ posted_summaries:
   landscape:
     hash: cdf646a95d8bdd33ad0ce52023cd0fa0fb9dda5a1a009b308dd4907225f91b95
     posted_at: '2027-01-02T19:36:52Z'
+  market_landscape:
+    hash: cdf646a95d8bdd33ad0ce52023cd0fa0fb9dda5a1a009b308dd4907225f91b95
+    posted_at: '2027-01-02T19:37:25Z'
