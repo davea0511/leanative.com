@@ -4,7 +4,7 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-02T19:36:52Z'
+updated_at: '2027-01-02T19:37:25Z'
 status: in_play
 current_track: A
 current_stage: 06. Unit Economics & Pricing Stress-Test
@@ -238,7 +238,7 @@ stages:
       summary: Landscape backfill.
       trigger: initial
       status: current
-    model_run_id: run-0001
+    model_run_id: run-0002
     deeper_focus: []
   04. Key Differentiator Stress-Test:
     status: succeeded
@@ -937,8 +937,8 @@ open_questions:
   owner: ''
 sync:
   last_synced_at: '2027-01-02T19:36:52Z'
-  last_commit_sha: 2ae57440e73bce0df78178bad57d2cb3ed1b1161
-  pending_push: false
+  last_commit_sha: 22fb6e76ea359ecad95357f4402fda9c918ceba9
+  pending_push: true
 prd_updated_at: null
 prd_commit_sha: null
 source_of_truth: github
@@ -994,6 +994,163 @@ gate_reviews:
   status: informational
   patterns: []
   pivot_options: []
+- gate_id: gate-0002
+  stage: 02. Market Landscape & Trends
+  stage_run_number: 1
+  memo_path: docs/discovery/02-gate-memo.md
+  memo_written_at: '2027-01-02T19:37:25Z'
+  model_run_id: run-0002
+  recommended_decision: proceed
+  recommendation_rationale: Strong SMB demand drivers (24% labor shortages, 41% running
+    6+ platforms, 66%-76% AI use vs. 14% integration) and high agentic failure risk
+    (40%+ Gartner cancellation forecast) validate Leanative's human-in-the-know multi-party
+    engineering thesis; key risks around vertical SaaS agents and SOM conversion assumptions
+    are best tested against direct competitors in Stage 03.
+  status: informational
+  patterns:
+  - pattern_id: pat-0001
+    description: Severe SMB AI adoption-to-integration gap (66%-76% use AI, only 14%
+      integrated) combined with rising tool fragmentation (41% run 6+ platforms) and
+      24% labor shortages drives demand for cross-system workflow engineering.
+    kind: opportunity
+    evidence_refs:
+    - 'Executive Summary: Demand & Macro Tension'
+    - 'Section 4: Demand Signals & Demand Drivers'
+    selected_for_drilldown: false
+  - pattern_id: pat-0002
+    description: Vertical SaaS systems of record (ServiceTitan Max/Atlas, Procore
+      AI/Magpie 3.0, QuickBooks, HubSpot) are embedding native AI agents, threatening
+      single-app automation consulting.
+    kind: concerning
+    evidence_refs:
+    - 'Executive Summary: Value Chain & Technology'
+    - 'Section 2: Value-Chain Players'
+    selected_for_drilldown: false
+  - pattern_id: pat-0003
+    description: Gartner's 40%+ agentic project cancellation forecast and falling
+      NFIB optimism (95.2) favor deterministic, auditable human-in-the-know (HITK)
+      architectures over autonomous AI hype.
+    kind: interesting
+    evidence_refs:
+    - 'Executive Summary: Demand & Macro Tension'
+    - 'Section 1: Scope & Framing'
+    selected_for_drilldown: false
+  - pattern_id: pat-0004
+    description: While Census firm counts are sourced (654,501 U.S. 20-499 firms;
+      183,723 in 4 core sectors), Leanative's $1.64B SAM and $60K-$600K Year-1 SOM
+      rely on unvalidated buyer readiness (10%) and audit-to-build conversion (50%)
+      guesses amid macro caution.
+    kind: concerning
+    evidence_refs:
+    - 'Section 3: Market Size: TAM, SAM, and SOM'
+    - 'Executive Summary: Market Sizing'
+    selected_for_drilldown: false
+  - pattern_id: pat-0005
+    description: Open agent standards under Linux Foundation AAIF (47,267 active MCP
+      servers; A2A 1.0) and self-hostable n8n ($24/mo+ cloud or free self-hosted)
+      enable client-owned, portable builds without middleware credit spikes.
+    kind: opportunity
+    evidence_refs:
+    - 'Section 2: Value-Chain Players'
+    selected_for_drilldown: false
+  - pattern_id: pat-0006
+    description: State AI laws (Texas TRAIGA, Colorado SB 26-189), U.S. data residency
+      API uplifts (10% / 1.1x), and power-constrained inference increase governance
+      and model-routing requirements; Section 4 write-up was truncated mid-table before
+      Sections 5+.
+    kind: concerning
+    evidence_refs:
+    - 'Executive Summary: Dependencies & Handoff'
+    - 'Section 2: Value-Chain Players'
+    - 'Section 4: Demand Signals & Demand Drivers'
+    selected_for_drilldown: false
+  pivot_options:
+  - option_id: opt-0001
+    dimension: strategy
+    proposal: Anchor Leanative strictly on cross-system, multi-party workflow coordination
+      across external vendors/contractors and multiple SaaS tools rather than single-app
+      AI setup.
+    expected_impact: Creates defensible positioning above embedded ServiceTitan, Procore,
+      and QuickBooks agents.
+    risks: Cross-system integrations involve harder edge cases and tighter scoping
+      discipline.
+  - option_id: opt-0002
+    dimension: product
+    proposal: Position leanative.com strictly as a $5,000 Workflow Waste Audit qualification
+      portal with live HITK proof artifacts rather than a broad agency site.
+    expected_impact: Filters out DIY shoppers and improves lead readiness for 20-499
+      employee buyers.
+    risks: Requires ongoing maintenance of live dogfooded proof demos on the website.
+  - option_id: opt-0003
+    dimension: features
+    proposal: Embed an AI Governance, Cost & Auditability Scorecard (U.S. residency,
+      token budgets, HITK checkpoints for TRAIGA/SB 26-189) inside the $5,000 audit
+      deliverable.
+    expected_impact: Directly counters buyer fear from 40%+ agentic failure rates
+      and state AI rules.
+    risks: Adds compliance-documentation effort inside a fixed-price $5,000 engagement.
+  - option_id: opt-0004
+    dimension: scope
+    proposal: Focus initial 4-6 week builds on high-friction AP/AR, unpaid invoice
+      chasing, and compliance paperwork bottlenecks.
+    expected_impact: Delivers fast, measurable ROI baselines tied to immediate cash
+      and labor savings.
+    risks: Narrower pitch may miss buyers seeking broader front-office or sales automation.
+  - option_id: opt-0005
+    dimension: customer_segment
+    proposal: Concentrate initial targeting on the 183,723 U.S. firms in the four
+      core multi-party sectors (Construction, Prof/Tech Services, Other Services,
+      Transportation & Warehousing).
+    expected_impact: Sharpens leanative.com messaging and case-study resonance within
+      a well-defined ICP.
+    risks: Temporarily deprioritizes adjacent 20-499 SMBs in healthcare or manufacturing.
+  - option_id: opt-0006
+    dimension: competition
+    proposal: Position directly against autonomous AI hype and SaaS vendor lock-in
+      during Stage 03 testing by emphasizing deterministic recovery and code ownership.
+    expected_impact: Resonates with skeptical COOs who want reliability over flashy
+      bot demos.
+    risks: Less attractive to price-sensitive buyers looking for quick, cheap no-code
+      fixes.
+  - option_id: opt-0007
+    dimension: pricing
+    proposal: Credit 50%-100% of the $5,000 Workflow Waste Audit fee toward a 4-6
+      week fixed build signed within 30 days.
+    expected_impact: Lowers buyer friction amid falling NFIB optimism (95.2) and lifts
+      audit-to-build conversion.
+    risks: Reduces blended gross margin on converted builds.
+  - option_id: opt-0008
+    dimension: partners
+    proposal: Establish referral partnerships with Fractional COOs, Vistage Chairs,
+      and SMB CPAs alongside inbound traffic from leanative.com.
+    expected_impact: Generates high-trust introductions to 20-499 employee decision
+      makers.
+    risks: Partner relationship building is slow and may require 10%-20% referral
+      fees.
+  - option_id: opt-0009
+    dimension: business_model
+    proposal: Offer an optional post-build HITK monitoring and model-maintenance retainer
+      while keeping all code and data client-owned.
+    expected_impact: Adds recurring revenue stability on top of the $60K-$600K project-based
+      Year-1 SOM.
+    risks: Could be perceived as agency dependency if not clearly framed as optional.
+  - option_id: opt-0010
+    dimension: go_to_market
+    proposal: Publish sector-specific Workflow Waste Benchmarks via Founder LinkedIn
+      and leanative.com to convert AI users stuck in the 14% integration gap.
+    expected_impact: Demonstrates operational credibility before the first discovery
+      call.
+    risks: Creating deep vertical benchmarks before Stage 03 competitor mapping may
+      require rework.
+  - option_id: opt-0011
+    dimension: technology
+    proposal: Standardize delivery on client-owned open infrastructure (self-hosted
+      n8n, MCP/A2A connectors, AWS/Supabase/Cloudflare) with tiered model routing
+      and U.S. residency controls.
+    expected_impact: Avoids Zapier/Copilot Studio credit overages and ensures vendor
+      portability.
+    risks: Client-hosted stacks increase handoff documentation and client IT readiness
+      requirements.
 pivots: []
 status_history:
 - from: discovery
@@ -1013,6 +1170,24 @@ model_runs:
   web_search: false
   started_at: '2027-01-01T07:00:47Z'
   finished_at: '2027-01-01T07:01:03Z'
+  input_tokens: null
+  output_thinking_tokens: null
+  estimated_cost_usd: null
+  attempts: 1
+  result: ok
+  artifact_path: docs/discovery/02-gate-memo.md
+- model_run_id: run-0002
+  stage: 02. Market Landscape & Trends
+  gate_id: null
+  purpose: gate_memo
+  provider: gemini
+  model: gemini-4-hydrogen
+  model_version: ''
+  prompt_id: gate_memo
+  prompt_version: 1.2.0
+  web_search: false
+  started_at: '2027-01-02T19:36:54Z'
+  finished_at: '2027-01-02T19:37:25Z'
   input_tokens: null
   output_thinking_tokens: null
   estimated_cost_usd: null
