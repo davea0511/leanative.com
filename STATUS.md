@@ -5,10 +5,10 @@
 - Owner: David Saul Austin
 - Status: in_play
 - Track: A
-- Current stage: 06. Unit Economics & Pricing Stress-Test
+- Current stage: 04. Key Differentiator Stress-Test
 - Next gate: 10. Human Go/No-Go Review Gate
 - Blocked on: none
-- Updated: 2027-01-02T19:37:26Z
+- Updated: 2027-01-02T19:39:44Z
 
 ## Links
 
@@ -24,7 +24,7 @@
 | 01. Raw Concept & Thesis | succeeded | 1 | 2026-12-31T05:14:01Z | Leanative.com will be a conversion-focused marketing website, the first output of the Leanative software factory, positioning Leanative as a zero-waste AI engineering partner for multi-party workflows with a human-in-the-know model. |
 | 02. Market Landscape & Trends | succeeded | 1 | 2027-01-02T19:36:48Z | Landscape backfill. |
 | 03. Market & Competitor Wide Scan | succeeded | 1 | 2026-12-31T05:14:02Z | SMB/mid-market AI automation services category with low operational integration and agent-washing skepticism; whitespace for a transparent, human-in-the-know, multi-party process partner. |
-| 04. Key Differentiator Stress-Test | succeeded | 0 | 2027-01-01T07:03:21Z | Differentiator backfill. |
+| 04. Key Differentiator Stress-Test | succeeded | 1 | 2027-01-02T19:39:44Z | Differentiator backfill. |
 | 05. ICP & Pain-Point Validation | succeeded | 1 | 2026-12-31T05:14:03Z | Target U.S. operations-heavy SMBs bleeding margin across external contractors and third parties; lead CTA Book a Workflow Waste Audit; validate ICP with discovery and funnel tests. |
 | 06. Unit Economics & Pricing Stress-Test | succeeded | 1 | 2026-12-31T05:14:03Z | Offer ladder of 5,000 USD paid Workflow Audit, core build starting at 18,000 USD (typical 28,000 USD), optional 3,500 USD/month retainer; healthy margins if anchored on 10M-50M USD SMBs with a paid diagnostic gate. |
 | 07. Technical Feasibility & Moat Audit | not_started | 0 |  |  |
@@ -80,10 +80,16 @@
 - q-0016: Which 1-2 multi-party SMB verticals (e.g., Construction 62,361 firms vs. Transportation/Logistics 23,868 firms vs. Healthcare/Other Services) offer the highest audit-to-build conversion rate and fastest ROI?
 - q-0017: Should Leanative standardize client-owned orchestration on self-hosted n8n vs. custom TypeScript/Python + Temporal/MCP codebases depending on client IT maturity?
 - q-0018: What concrete referral/rev-share structure will activate Fractional COOs, Vistage chairs, and SMB CPAs as reliable channel partners?
+- q-0019: Discrepancy check: How should Stage 05 reconcile the 66%-74% Chamber AI usage rate against the 25.0% Census BTOS operational rate when sizing immediate buyer urgency?
+- q-0020: Discrepancy check: Should Stage 05/06 standardize on the PRD $950M SAM ($1.94M digitally active SAM / $0.25M-$1.50M SOM) or the Stage 02 structured $1.64B SAM ($60k-$600k SOM)?
+- q-0021: Which 1-2 multi-party U.S. SMB verticals (commercial specialty trades vs. 3PL/freight vs. healthcare staffing) show highest willingness to pay $2,500-$5,000 upfront for a paid audit?
+- q-0022: What real-world completion and exception rates do external subcontractors/carriers achieve via zero-onboarding SMS/email intake without portal logins?
+- q-0023: Which orchestration architecture (self-hosted n8n vs. custom TypeScript/Python + Temporal/MCP) best preserves client IP ownership without stranding 15-150 person SMBs that lack in-house engineers?
+- q-0024: What referral fee or co-delivery margin activates Fractional COOs, Vistage chairs, and vertical CPAs as reliable distribution partners?
 
 ## Sync
 
-- Previous content commit: db6b8424fb1b5d5e7efb0d798f773d4ac372f29f
-- Last GitHub sync: 2027-01-02T19:37:26Z
+- Previous content commit: 3eddba81983268306934ba324eb1296db82d1830
+- Last GitHub sync: 2027-01-02T19:39:44Z
 - Pending push: False
 - Current HEAD is `git rev-parse HEAD`. A commit cannot store its own SHA.

@@ -4,10 +4,10 @@ slug: leanative-com
 name: Leanative.com Marketing Website
 owner: David Saul Austin
 created_at: '2026-12-31T05:13:17Z'
-updated_at: '2027-01-02T19:37:26Z'
+updated_at: '2027-01-02T19:39:44Z'
 status: in_play
 current_track: A
-current_stage: 06. Unit Economics & Pricing Stress-Test
+current_stage: 04. Key Differentiator Stress-Test
 next_gate: 10. Human Go/No-Go Review Gate
 blocked_on: null
 github_repo: https://github.com/davea0511/leanative.com.git
@@ -242,8 +242,8 @@ stages:
     deeper_focus: []
   04. Key Differentiator Stress-Test:
     status: succeeded
-    run_count: 0
-    last_run_at: '2027-01-01T07:03:21Z'
+    run_count: 1
+    last_run_at: '2027-01-02T19:39:44Z'
     artifact_path: docs/discovery/04-key-differentiator-stress-test.md
     source_count: 0
     summary: Differentiator backfill.
@@ -251,6 +251,18 @@ stages:
     - run_number: 0
       artifact_path: docs/discovery/04-key-differentiator-stress-test.md
       run_at: '2027-01-01T07:03:21Z'
+      summary: Differentiator backfill.
+      trigger: initial
+      status: current
+    - run_number: 1
+      artifact_path: docs/discovery/history/04-key-differentiator-stress-test-run-1.md
+      run_at: '2027-01-02T19:39:44Z'
+      summary: Differentiator backfill.
+      trigger: manual_rerun
+      status: superseded
+    - run_number: 1
+      artifact_path: docs/discovery/04-key-differentiator-stress-test.md
+      run_at: '2027-01-02T19:39:44Z'
       summary: Differentiator backfill.
       trigger: initial
       status: current
@@ -615,6 +627,78 @@ metrics:
     source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrf022jrEs684y-oMeQh6G8ZFvABAh9sS5ct0mBd7qd9b2SzPQpcwwN2hkaekFegsoeH4DdOcyBE3o_SZN-zoWYphL7ir-ahaCSm_x8fyUlkwOQLwmt3HazQcHzYWRhebMa4gs
     confidence: high
     run_number: 1
+  - name: U.S. Small Business AI Usage Rate (Chamber Survey)
+    value: 66
+    unit: percent
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: U.S. Chamber of Commerce Empowering Small Business (Oct 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjATT3_ZZttkMf5dHF-aJNL2tI8j9EZm_8T8M7XirkDjRU249q9nsTQ2M81T6ZTmBG4GwOV3pqp1gcIoAzvqQbAEW1fq-UOQinVP2b6H0olXkYh_KAMEaPucLgI4KYlTK9x4lYJQhUAEXtdold0Nx5nXOyABWhywDlRMpP7DlPbw==
+    confidence: high
+    run_number: 1
+  - name: U.S. Employer Business AI Usage Rate (Strict Business Function)
+    value: 25.0
+    unit: percent
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: U.S. Census Bureau BTOS (Nov 15, 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbHEociIIhTO5h8ZP9wLnCpEDZMYYwA9rp6HDxscMdeun-J1_wiqxG8rpKBxF59J2Txl5kzW7ZTYDebHXvS7eyUhGJXzH7MeS-qZc42F_7P7F_ciLgbUdl2hN_TRQtMRlwHHd6SuIdO8TVTNUg8rcQKzZ8C0E2M0GgtLjOXrc=
+    confidence: high
+    run_number: 1
+  - name: SMBs with AI Fully Integrated into Core Operations
+    value: 14
+    unit: percent
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Goldman Sachs 10,000 Small Businesses Survey (2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbHEociIIhTO5h8ZP9wLnCpEDZMYYwA9rp6HDxscMdeun-J1_wiqxG8rpKBxF59J2Txl5kzW7ZTYDebHXvS7eyUhGJXzH7MeS-qZc42F_7P7F_ciLgbUdl2hN_TRQtMRlwHHd6SuIdO8TVTNUg8rcQKzZ8C0E2M0GgtLjOXrc=
+    confidence: medium
+    run_number: 1
+  - name: Forecast Agentic AI Project Cancellation Rate by End of 2027
+    value: 40
+    unit: percent_minimum
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Gartner Forecast (June 2025, re-cited Dec 2026)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE31SfIEBMm40SYD6o7lhxyN1z3HqQ7LIMKB8pVW5zjT7Hq9JGdxDAb6oYPG5YX6SPj6ff99LXBbZNXG-5CIFduQx8Y63dINkEbgKoZBQxwhDUuQugExVMLxTahp7azPHWYwHwAQxmM_E6EhEU6am11KYGOo0z0dlsUT60lmD_C1VSbWsiA1wO-HVppzK4wwK-82f16v68tg1TpV9JludGZNXK7q54axsLrAbyULVQTUOz4Z1KuOMW0rggmPVFE93ATHCIz5vj-G88k4g==
+    confidence: medium
+    run_number: 1
+  - name: Competing SMB AI Agency Paid Discovery Range (Low-End Market Benchmark)
+    value: 1500
+    unit: USD_min
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Enterprise DNA / ThinkAIWorks 2026 Agency Cost Guide
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETSEvP2P6pTCB5ByTECeGCwHi6dMCG4EKpMsRS3sZNykn7y-WRb-VRgTtSBcW52HH9S2ecvqHo6uJ7O1RtuwnOu3av2OdaziTHLCUexxz9piF9sCy2rp1laR4Qi8EVKIrpm3VTfvEK_g==
+    confidence: medium
+    run_number: 1
+  - name: Complex Multi-System AI Agency Build Market Range (Low End)
+    value: 15000
+    unit: USD
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Knowyours 2026 AI Automation Agency Pricing Guide
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBO5V2rzVZc5-KFdAY1omEf7Yq5WVv9vZ8LlFKChNPt8d7RT-Rb7t6liIR60dHWHi_MsY4dlQMPg4th0qT_f8Jul9s7JGme8UBPhc_3WLSycH2AXfOoPRxqQ6DfR_iWf7ahM4BdioMFm1k-KYI
+    confidence: medium
+    run_number: 1
+  - name: ServiceTitan Estimated Monthly Cost per Technician (Quote-Only)
+    value: 245
+    unit: USD_per_tech_month_min
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Fieldproxy / Cal ID 2026-2027 ServiceTitan Pricing Analyses
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJaqFkiR9vG8esEnHOuZB8YsgjdNJ2sOChJIDmKFm1JKaYZa6PUwWYaJuYPZHnIjdXjZPx99MlWjM1g6jRNHRrLZS_HSTPCVyIvh_ql1aHXPndWGfwH3UHaFbDaDMaoNYpTReP8E6FUNoLfYnOMVOd
+    confidence: low
+    run_number: 1
+  - name: Colorado SB 26-189 Compliance Record Retention Requirement
+    value: 3
+    unit: years
+    stage: 04. Key Differentiator Stress-Test
+    recorded_at: '2027-01-02T19:39:44Z'
+    source: Colorado SB 26-189 ADMT Act Summary (Effective Jan 1, 2027)
+    source_url: https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvfx6Kg8WyDMMECMlpEHMHCKVMdgM3r1H_OolwkYnGFLOq2j-7PckSVt8ww2-QIz4AzbQ3shF5NcE19hi8FIZPfg1fUfo_hSLxc97hz5d1I-N2ecynDzSCvQvF7nE67_MHAB0MTNYPhvmVPg==
+    confidence: high
+    run_number: 1
 pricing_scenarios:
   one_time:
   - label: Workflow Waste Audit
@@ -935,9 +1019,61 @@ open_questions:
   resolved_decision_id: null
   raised_at: '2027-01-02T19:36:48Z'
   owner: ''
+- id: q-0019
+  stage: 04. Key Differentiator Stress-Test
+  question: 'Discrepancy check: How should Stage 05 reconcile the 66%-74% Chamber
+    AI usage rate against the 25.0% Census BTOS operational rate when sizing immediate
+    buyer urgency?'
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
+- id: q-0020
+  stage: 04. Key Differentiator Stress-Test
+  question: 'Discrepancy check: Should Stage 05/06 standardize on the PRD $950M SAM
+    ($1.94M digitally active SAM / $0.25M-$1.50M SOM) or the Stage 02 structured $1.64B
+    SAM ($60k-$600k SOM)?'
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
+- id: q-0021
+  stage: 04. Key Differentiator Stress-Test
+  question: Which 1-2 multi-party U.S. SMB verticals (commercial specialty trades
+    vs. 3PL/freight vs. healthcare staffing) show highest willingness to pay $2,500-$5,000
+    upfront for a paid audit?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
+- id: q-0022
+  stage: 04. Key Differentiator Stress-Test
+  question: What real-world completion and exception rates do external subcontractors/carriers
+    achieve via zero-onboarding SMS/email intake without portal logins?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
+- id: q-0023
+  stage: 04. Key Differentiator Stress-Test
+  question: Which orchestration architecture (self-hosted n8n vs. custom TypeScript/Python
+    + Temporal/MCP) best preserves client IP ownership without stranding 15-150 person
+    SMBs that lack in-house engineers?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
+- id: q-0024
+  stage: 04. Key Differentiator Stress-Test
+  question: What referral fee or co-delivery margin activates Fractional COOs, Vistage
+    chairs, and vertical CPAs as reliable distribution partners?
+  status: open
+  resolved_decision_id: null
+  raised_at: '2027-01-02T19:39:44Z'
+  owner: ''
 sync:
-  last_synced_at: '2027-01-02T19:37:26Z'
-  last_commit_sha: db6b8424fb1b5d5e7efb0d798f773d4ac372f29f
+  last_synced_at: '2027-01-02T19:39:44Z'
+  last_commit_sha: 3eddba81983268306934ba324eb1296db82d1830
   pending_push: false
 prd_updated_at: null
 prd_commit_sha: null

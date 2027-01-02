@@ -4,236 +4,203 @@
 
 | id | name | type | impact_rating | recommendation | trend_check |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| diff-001 | Human-in-the-Know (HITK) approval gates and audit logs | other | medium | strengthen | Aligned with Stage 02 reliability demand, but already commoditized across Stage 03 competitors (SuperDupr, Aumiqx, Axonari) |
-| diff-002 | Multi-party and external-stakeholder workflow orchestration | other | high | strengthen | Strong whitespace against horizontal SMB agencies, but faces vertical SaaS (Procore, ServiceTitan) and vertical AI shops (Scooper) |
-| diff-003 | Zero-waste deterministic plus AI hybrid architecture and cost boundaries | other | medium | strengthen | Growing engineering standard (Temporal, MCP), but lacks an explicit post-launch maintenance/break-fix guarantee |
-| diff-004 | Transparent offer ladder with uncredited $5,000 Workflow Waste Audit, fixed builds, and full IP ownership | other | high | replace | Price transparency is rare and valuable, but cold uncredited $5K audits lose to free (CloudMotiv) and credited ($750-$5K) competitor diagnostics |
-| diff-005 | Software factory dogfooding (leanative.com website as capability proof) | other | low | drop | Fails SMB ops buyer proof expectations and risks FTC Section 5 substantiation scrutiny if treated as AI capability proof |
+| diff-001 | Multi-party external workflow automation with zero-onboarding SMS/email interaction | delivery_ux | high | strengthen | Growing opportunity in Stage 02/03 as ServiceTitan MAX and Procore AI absorb internal workflows, leaving cross-company external seams underserved |
+| diff-002 | Human-in-the-know governance, approval gates, and auditability | delivery_ux | medium | strengthen | Strong demand from Stage 02 cancellation fears, but rapidly commoditizing in Stage 03 as HITL becomes default industry positioning |
+| diff-003 | Transparent offer ladder anchored by fixed-scope $5,000 Workflow Waste Audit | business_model | high | strengthen | Stands out against opaque AI agency pricing in Stage 02/03, though $5,000 upfront faces friction from free-audit and $1,500-$3,500 prototype-discovery competitors |
+| diff-004 | AI-native software factory reuse and leanative.com dogfooding proof | cost_structure | low | replace | Agentic coding harnesses (Claude Code, Cursor) help margins in Stage 02 but are now industry parity in Stage 03 and do not prove operational workflow reliability |
+| diff-005 | Full client IP ownership and predictable infrastructure cost boundaries | business_model | high | strengthen | Strong tailwind in Stage 02/03 against Zapier/Lindy credit spikes and ServiceTitan seat lock-in, but undermined by a $3,500/month retainer without a lean SLA alternative |
 
 ## Assumptions
 
 | id | differentiator_id | statement | verdict | evidence | confidence | test_plan |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| asm-001 | diff-001 | SMBs prefer human oversight and approval gates over 100% autonomous AI hype. | supported | Gartner forecasts >40% agentic project cancellations due to weak risk controls and advises reliability/governance before autonomy. | high | Verified via Gartner 2025-2026 research; confirm exact approval UX preferences in Stage 05 ICP interviews. |
-| asm-002 | diff-001 | Human-in-the-know messaging uniquely differentiates Leanative from competing SMB AI agencies. | unsupported | SuperDupr, Aumiqx, and Axonari already advertise human approval gates, sign-offs, and audit logs as standard build features. | medium | Audit top 15 SMB AI agency homepages for HITL claims and test concrete threshold-SLA framing in Stage 05 interviews. |
-| asm-003 | diff-002 | Multi-party external coordination is an urgent pain point SMBs will pay $15K+ to automate. | unknown | Strong vertical evidence in construction (Scooper, Procore) and logistics (1-5% spend recovery), but unproven horizontally across generic SMBs. | medium | Interview 15 U.S. ops directors ($2M-$25M) across 3 target verticals to rank external coordination willingness-to-pay. |
-| asm-004 | diff-002 | External contractors and vendors will reliably complete automated multi-party workflows without dropping off. | unknown | No primary data; Procore notes external subcontractors fail when forced into unintegrated portals. | low | Analyze Procore/ServiceTitan G2 reviews for subcontractor friction, then propose concierge email/SMS MVP (mvp-001). |
-| asm-005 | diff-003 | Deterministic plus AI hybrid builds prevent runaway token and per-step platform costs. | supported | Gartner cites escalating costs as a top cancellation cause; 3rd Brain and indexed context benchmarks confirm bounded deterministic execution reduces variable AI spend. | high | Document worked 12-month TCO comparisons (Zapier/Lindy vs. custom hybrid) for sales collateral. |
-| asm-006 | diff-003 | SMBs without internal engineers will buy custom deterministic+AI builds without a bundled break-fix warranty. | unknown | 49% of SMBs lack engineers; RPA history shows 45% weekly bot breakage and 3rd Brain wins on 1-business-day break-fix guarantees. | low | Test build-only vs. build + optional break-fix SLA preference across 15 ICP interviews (mvp-003). |
-| asm-007 | diff-004 | Published pricing and full client IP ownership increase qualified SMB trust. | supported | Under 20% of 548 listed agent agencies state minimums; buyer guides (3rd Brain, CloudMotiv) highlight transparent pricing and account ownership. | high | Verified via late-2026 market directories; monitor qualified lead ratio post-launch. |
-| asm-008 | diff-004 | Cold SMB buyers will pay $5,000 upfront for an uncredited Workflow Waste Audit before getting a build quote. | unsupported | CloudMotiv offers free 30-min audits, OperatorZero/XRAY charge $2,500 (OperatorZero credits it), AWcode credits $5,000 in full, and SuperDupr warns buyers against paid discovery. | medium | Run landing-page/outbound offer split test comparing uncredited $5K audit vs. free triage + 100%-credited audit (mvp-002). |
-| asm-009 | diff-005 | SMB ops leaders treat leanative.com's own build quality as credible proof of backend multi-party AI engineering. | unsupported | Buyers evaluate automation agencies on production workflow case studies, ROI metrics, and named references; FTC Section 5 requires substantiated operational claims. | high | No MVP needed; replace dogfooding copy with interactive workflow architecture demos and pilot case studies. |
+| asm-001 | diff-001 | $10M-$50M U.S. SMBs experience their sharpest operational margin drag at external-party handoffs rather than internal workflows. | supported | Construction/subcontractor invoice, retainage, and backup paperwork bottlenecks are well documented (Building Optimal, AR Workflow Nov-Dec 2026), while internal workflows are increasingly covered by ServiceTitan/Procore. | medium | Quantify hours/week spent chasing external subcontractors or carriers across 15 Stage 05 discovery interviews. |
+| asm-002 | diff-001 | External subcontractors and vendors achieve high completion and data-accuracy rates via zero-onboarding email/SMS workflows. | unknown | Subcontractors often send unstructured text/email invoices without job identifiers (Building Optimal, Nov 2026), and PRD explicitly flags real-world completion rate as an open question. | low | Audit 200 historical external email/SMS submissions at 2-3 target SMBs, then gate-test a 15-vendor concierge SMS/email intake pilot. |
+| asm-003 | diff-002 | SMB ops leaders distrust fully autonomous AI hype and convert higher on explicit human-approval positioning. | supported | Gartner forecasts >40% agentic AI project cancellations by end of 2027 and 2026 SMB trend reports confirm human-in-the-loop has become the dominant buyer expectation. | medium | A/B test 'human-in-the-know' copy vs. concrete '1-click approval queue + exception SLA' proof on landing pages and Stage 05 interviews. |
+| asm-004 | diff-002 | Packaging TX TRAIGA and CO SB 26-189 compliance artifacts creates buying urgency for target SMB operations workflows. | unknown | TX TRAIGA (Jan 2026) and CO SB 26-189 (Jan 2027) focus on consequential decisions (hiring, credit, housing, healthcare), whereas trade dispatch and AP routing are rarely covered high-risk uses. | low | Ask 15 Stage 05 interviewees if any insurer, customer, or counsel has required AI audit logs in the past 12 months. |
+| asm-005 | diff-003 | Publishing full pricing ($5k audit, $18k-$28k build, $3.5k/mo retainer) keeps visitor-to-inquiry conversion at or above 1.5%. | unknown | Almost no AI automation agencies publish full pricing (gravity.fast Oct 2026), creating differentiation, but cold traffic with zero case studies may bounce at a $5,000 upfront anchor. | low | Run a 30-day landing page and targeted outbound conversion test comparing $2,500 vs. $5,000 published audit anchors. |
+| asm-006 | diff-003 | $10M-$50M SMBs will pay $5,000 upfront for a diagnostic Workflow Waste Audit before seeing working software. | unknown | Market discovery typically runs $1,500-$3,500 or free (Enterprise DNA, Knowyours, Goodspeed), and successful $2,400-$5,000 paid discoveries include a tested prototype rather than just a roadmap. | low | Test willingness-to-pay in Stage 05 interviews across $2,500 credited shadow-prototype audit vs. $5,000 diagnostic-only audit. |
+| asm-007 | diff-004 | Shipping leanative.com via the Leanative software factory serves as credible dogfooding proof for multi-party workflow buyers. | unsupported | A static/CMS marketing site does not demonstrate stateful multi-party coordination, OCR exception handling, or ERP/accounting resilience. | high | Replace website dogfooding claims with interactive workflow teardowns and verify buyer reaction during Stage 05 interviews. |
+| asm-008 | diff-004 | Reusable software factory modules will increase build gross margins from 45% to 60% despite AI coding tool commoditization. | unknown | IDC and Databar confirm 2-5x agency delivery acceleration via Claude Code, but widespread adoption across competing agencies risks compressing fixed-price fees. | medium | Instrument exact engineering hours, Claude Code/API costs, and rework time across the first 2 operational client builds. |
+| asm-009 | diff-005 | Target SMBs prefer custom client-owned builds over SaaS subscriptions to avoid vendor lock-in and per-step/seat cost spikes. | supported | Buyers face 12-36 month ServiceTitan seat floors (~$245-$500/tech/mo estimated), $2.75+/call AI usage fees, and Zapier step multipliers, driving demand for code ownership. | medium | Verify IT maintenance comfort level across 15 Stage 05 buyers comparing self-hosted n8n vs. custom TypeScript/Temporal repos. |
+| asm-010 | diff-005 | Clients who value zero vendor lock-in will pay a $3,500/month ongoing Care Retainer. | unsupported | 2026 agency benchmarks explicitly warn against multi-thousand-dollar monthly retainers for stable workflows, citing $400-$1,500/month maintenance norms. | medium | Force-rank Build & Handoff ($0/mo), Break-Fix & Drift SLA ($750/mo), and Expansion Retainer ($3,500/mo) in Stage 05 interviews. |
 
 ## Analogs
 
 | case_name | differentiator_id | outcome | lesson | source_url |
 | :--- | :--- | :--- | :--- | :--- |
-| Generic AI Copilot Positioning & Naive HITL Safeguards (2024-2026) | diff-001 | did not pay off | Generic HITL/safety claims blend into commodity vendor noise; buyers require inspectable state, hard permission boundaries, and verifiable override controls. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuA3wwJc6oaEGV_4JpyS9g68N_IEET5D3JFoVJE_NP-3cj7GcbomwwCPYrGBxnuHDzaw3jG4Yb_Ol6RQmNu1mji-7uyVYdr1pAgOuA3F3GRniU0TPNTWEJg== |
-| Construction Subcontractor Portals vs. Email/PDF Reality (Procore & Scooper) | diff-002 | mixed | Multi-party workflows fail when external contractors are forced into new portals; success requires unlimited/zero-friction participation at the field boundary. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9zLyul847_DFIu1gxXWEHSC4wYW4H9cq-DbugecMDioa9pi-faTuvd_KHgrOM3nMAdtMA35uRqk6sibDSVvKq-lduEQWu_Olw_oVoVMUkCydHyVYCp--DaCml7m6cxINYrfbFTzpSkxswuiPuA7PYcWda6iasDUQ= |
-| First-Wave Enterprise & Mid-Market RPA Deployments (2016-2023) | diff-003 | mixed | EY noted 30-50% initial RPA failures and Forrester found 45% suffered weekly breakage; deterministic bots without API stability and maintenance SLAs create heavy upkeep debt. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoQrY94w3hwfDuEHmXkq4mveHadz4yZcbDi7jKjyodA-4XzIOudDyeRN_hS4CD69n2MwZWdCjrJqnErj82bTCSROJuX2a2H958gRMtSH5v_4-RDe1Ufwbb_zfS9McKCf7wE5wMgOY40AIx_SbBGOzslJ4ewUUsZJn3jm5dRY6lIxCd-XGLQ6X |
-| Agency Paid Discovery Sprints (StartupCraft, OperatorZero, AWcode) | diff-004 | paid off when credited | Paid discovery filters out tire-kickers, but SMB conversion holds up best when preceded by a free fit call and 100% credited into the implementation build. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDH1Mk2ebbJIUeUwF3n1lLiF4eLuNuAMnm2idiFUT4Y2P8QfzoQAxplkqfRF83pTwh_K9FuxwFlSYYz4ldLDa8aYo5Y9leRVUPLUETkl3_-Ny8TqaWlw== |
-| Internal Dogfooding Competence Bias & FTC Operation AI Comply (2024-2026) | diff-005 | did not pay off | Internal dogfooding masks external user friction and fails as B2B capability proof; FTC B2B enforcement requires substantiated operational outcomes. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9uqmGWBquX10c1bVyQo7HdFRseiMl2ar5fNrnamFXBX-tg1hcTzkqba_GEgKr-wjVk5R7uuLOs58gwGMCtYwn2ZpUTe5utnJHOJJcZu8ynicJcfDM59e40bjkmqFm2KnSurVDTFiCsI0uecUJOg2Sk8lRfvX1VMbjqEYyqp_YVAV9yQ== |
+| Enterprise Vendor & Subcontractor Portals vs. Email/PDF Intake | diff-001 | mixed — portals saw chronic small-vendor non-compliance | Zero-onboarding SMS/email wins participation over portals, but shifts burden onto unstructured data extraction and validation loops. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ZMhbd4UlcKW6CBCwKdBrk3QDDGA__SRrZgmyAlMIghwkyQlmS5jz2wmKHTSOFv5webNRWziN-Vsrnw7UWSN9uThnkClBr0AjoBMjhEJeK42W4PnJDofs_XNKFOhDrse7GqACOwLnbRwU1ZIYmfuM71tsnGvd8zZG2qZn |
+| First-Wave Scripted RPA Rollouts (2018-2023) | diff-002 | did not pay off as 'lights-out' automation (50% EY failure / 60% maintenance load) | Over-promising full autonomy triggers high breakage and trust collapse; buyers pay for explicit exception routing and deterministic fallbacks. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWqzqYPVKCm3U5IzOCgGfCUgQukb0SltOig2bBy_T82PlHGDCtGloeG6JEdwa36-JtcIH-2RNIbxpnnQ-pvW3p9JLaPpHM1ybv9yrTUqMgiDbt5wXKC_qNrSfdfJwS4fsaGKX5MvbvGdqMtfKsWXgyAMkzWHywE-IP_QIU7C0FEvYHymWNuA== |
+| Digital Product Agency Paid Discovery Sprints (thefrontkit / Bolder Apps) | diff-003 | paid off when paired with risk prototyping and build credits | Paid discovery ($2,400-$5,000) qualifies serious buyers and stops free proposal bloat only when delivering a working prototype rather than slides. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbsYSsF9nVWngVlcfHJBcvySie6r3D9GE2-mgdzvE0YpkBFpRxuk5cGNH8ShBREITys2FPqUoqSVDE3D7xvsB5saW6rvkua6tsl4yL7uZDGcJOBgAfq9IvBVTOKZEoceiO-Nw8aw== |
+| Agency Adoption of Claude Code & No-Code Templates (2024-2026) | diff-004 | initial productivity gains eroded as tooling became universal parity | AI coding harnesses cut delivery hours 2-5x, but tool mastery alone is rapidly commoditized and cannot substitute for domain integration proof. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk6KU-tpVHagJiBZRfhojHbLQ_TjWtzke1cpnlCHh85z15jigu8Wq-NjwZAaee1zZX1HjP9WcFjFnvSEaJQWgFfgGv9UNqIPV9E7Agtskd-8VdURmVbZuvMs2twsZ46UiOETKAH_JOGWGDZ26VmJPT |
+| Closed No-Code (Bubble/Base44) vs. Exportable Client-Owned Codebases | diff-005 | paid off for buyer trust when paired with portable, low-ops deployment | Code ownership defeats vendor lock-in objections, but non-technical SMBs require simple hosting and lean break-fix SLAs instead of $3,500/mo lock-in retainers. | https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyBa0aULrORzzq8yMs6xYgsvqtHLJh1otEJvebpbVuHQK4zsNbFIPwVqTFAT1c0PViwy8sqi8Osd1-z05sFVgyMdjY_hHVZmYu810R2J9Gdr6iV_KGh3Fh8FhfINzEWnbfhNJ_UDOqmyXtti-piSVZVN9HpFYE2t4jOm-xMDQxuJ8E9Ncu_w== |
 
 ## MVP proposals
 
 | id | differentiator_id | scope | success_metric | time_estimate | cost_estimate |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| mvp-001 | diff-002 | Concierge Wizard-of-Oz test of 1 multi-party document/approval chasing workflow via plain email/SMS across 15 external vendors for 1-2 SMB ops partners | At least 80% valid vendor completion within 48 hours without portal logins or manual phone chasing | 2 weeks | under $500 |
-| mvp-002 | diff-004 | Outbound and landing-page split test across 40 qualified U.S. SMB ops leaders comparing cold $5,000 audit vs. free 30-min triage plus 100%-credited paid audit | Credited funnel generates >=2.5x qualified booking rate and >=3 paid audit commitments | 3 weeks | $600 |
-| mvp-003 | diff-003 | Structured pricing-preference module in 15 ICP discovery interviews testing 12-month TCO comparison and optional $500/mo break-fix SLA | At least 10 of 15 ICP interviewees rank TCO certainty and written break-fix SLA in top 2 buying criteria | 2 weeks | under $200 |
+| mvp-001 | diff-001 | Run a concierge SMS/email COI & invoice-collection workflow with 15 active subcontractors at one cooperating GC or 3PL broker. | At least 12 of 15 subcontractors (80%) submit compliant docs within 48 hours with under 20% human-exception intervention. | 2 weeks | under $500 |
+| mvp-002 | diff-003 | Outreach split-test to 50 operations leaders ($10M-$50M trades/3PL): 25 offered a $2,500 100%-credited Audit + Shadow Prototype vs. 25 offered a $5,000 50%-credited Workflow Waste Audit. | At least 10% (3+ paid audit bookings) in the winning tier within 30 days. | 4 weeks | under $500 |
+| mvp-003 | diff-002 | Deploy a clickable browser sandbox of a subcontractor invoice/exception approval queue with spend caps to test pre-audit conversion. | At least 3% of qualified visitors interact through approval and click to book an audit. | 1 week | under $300 |
 
 ## Additional differentiators worth testing
 
 | id | name | type | source |
 | :--- | :--- | :--- | :--- |
-| diff-alt-001 | 100% audit-fee credit plus written baseline ROI gate | pricing_and_risk_reversal | competitor gap |
-| diff-alt-002 | Written 1-business-day break-fix SLA alongside full client IP ownership | post_launch_reliability_assurance | competitor gap |
-| diff-alt-003 | Zero-onboarding external-party ingestion via email, SMS, and PDF parsing | workflow_delivery_ux | competitor gap |
+| diff-alt-001 | Interactive approval-queue sandbox and Zapier/ServiceTitan TCO calculator | delivery_ux | competitor gap |
+| diff-alt-002 | Audit + working shadow prototype with 100% 30-day build credit | business_model | competitor gap |
+| diff-alt-003 | Zero-migration cross-system overlay around Procore, ServiceTitan, and QuickBooks | delivery_ux | competitor gap |
+| diff-alt-004 | Hard token/API spend circuit-breakers with $750/month Break-Fix & Drift SLA | cost_structure | competitor gap |
+| diff-alt-005 | Certified Fractional COO and industry CPA co-sell partner channel | relationships | PRD partner gap |
+
+## Required type assessments
+
+| type | applicable | reason |
+| :--- | :--- | :--- |
+| proprietary_data | no | Pre-launch consultancy with an empty website repo and no accumulated dataset of multi-party workflow exceptions or industry benchmarks; client data ownership also limits pooling without anonymization. |
+| proprietary_technology | no | Built using widely accessible 2026 tooling (Claude Code, Cursor, TypeScript/Python, Temporal, MCP, n8n) with no patented or proprietary runtime infrastructure. |
+| brand | no | Possesses visual brand kit assets only; zero market awareness, public case studies, or third-party agency reviews as of January 2027. |
+| distribution | no | leanative.com is not yet launched, and founder outbound or partner channels (Fractional COOs, Vistage, CPAs) remain untested open decisions. |
+| supply_chain | no | Relies on commodity frontier LLM APIs (Anthropic, OpenAI) and standard public cloud compute with no exclusive vendor allocation or preferential cost structure. |
+| relationships | no | No formalized, repeatable channel partnerships, VAR alliances, or active client referral flywheels are documented or contracted yet. |
 
 ## Stage write-up
 
-SUMMARY: Stress-testing Leanative’s core differentiators against 2026 SMB AI consulting benchmarks reveals that multi-party workflow orchestration and deterministic-plus-AI reliability are durable wedges, whereas generic "human-in-the-know" framing, an uncredited $5,000 audit gate, and using the marketing website as proof of capability will underperform without structural adjustments.
+SUMMARY: Stress-testing Leanative's positioning shows that "software factory" dogfooding and generic "human-in-the-know" messaging will not differentiate on their own, while external-party workflow automation, transparent pricing, and client-owned code need sharper scoping and lower-friction entry offers before Stage 05 validation.
 
 <<<EXECUTIVE_SUMMARY>>>
-- **Challenger Verdict:** Only two of Leanative’s five stated differentiators create meaningful buyer separation today; three risk failing commercial conversion unless reshaped.
-- **Keep & Strengthen:**
-  - *Multi-party external workflow orchestration* targets real coordination pain, but faces vertical SaaS (Procore, ServiceTitan) and vertical AI shops (Scooper); narrow to 1–2 messy off-platform archetypes.
-  - *Zero-waste deterministic + AI architecture* counters Gartner’s >40% cancellation warning (cost/risk), but requires a written break-fix SLA to avoid RPA-style maintenance debt.
-  - *"Human-in-the-know" (HITK)* aligns with reliability trends, yet competitors (SuperDupr, Aumiqx, Axonari) already sell approval gates and audit logs; sharpen into concrete exception-handling SLAs.
-- **Replace or Drop:**
-  - *Uncredited $5,000 Workflow Waste Audit* faces intense price friction against free (CloudMotiv) or credited ($750–$5,000 at Alpenglow AI, OperatorZero, AWcode) diagnostics; replace with a free 30-min triage plus a 100%-credited audit.
-  - *Website dogfooding as capability proof* fails relevance and FTC substantiation standards for operations buyers; drop as a primary claim and substitute interactive workflow sandboxes and verified client ROI metrics.
+- **No traditional moats exist yet:** Leanative currently holds no active proprietary data, proprietary technology, brand equity, distribution, supply-chain advantage, or institutionalized partner relationships—making differentiation dependent on execution model and offer design.
+- **Keep & strengthen core wedges (`diff-001`, `diff-003`, `diff-005`):**
+  - **Multi-party external workflows:** High impact as vertical SaaS (ServiceTitan MAX, Procore AI) absorbs internal tasks, but external subcontractor email/SMS completion rates remain unproven.
+  - **Transparent $5,000 audit ladder:** Stands out in an opaque agency market, yet faces conversion risk against $1,500–$3,500 paid discoveries and free-audit competitors without day-one proof.
+  - **Client IP ownership:** Clashes with a $3,500/month retainer; pairing ownership with a $500–$1,000/month Break-Fix & Drift SLA resolves the contradiction.
+- **Strengthen or replace weak claims (`diff-002`, `diff-004`):**
+  - **"Human-in-the-know":** Rapidly commoditizing table stakes; must shift to SLA-backed exception queues and compliance logging (for regulated verticals).
+  - **Software factory dogfooding:** Replace marketing-site proof with interactive operational sandboxes, as AI coding tools (Claude Code/Cursor) are now parity.
+- **Next gate focus:** Test $2,500 vs. $5,000 shadow-prototype audits and zero-migration vertical overlays during Stage 05's 15 validation interviews.
 <<<END_EXECUTIVE_SUMMARY>>>
 
-# Stage 04 Deliverable: Key Differentiator Stress-Test — Leanative (AI Automation Consulting Business)
-
-**Task:** `leanative-com` (Leanative.com Marketing Website — Commercial Front Door for Leanative Consulting)  
-**Track:** A | **Stage:** 04. Key Differentiator Stress-Test | **Next Stage:** 05. ICP & Pain-Point Validation  
-**Scope Boundary:** This stress-test evaluates **Leanative as an AI automation consulting and engineering business** (its services, target SMB buyers, offer ladder, pricing, and delivery model). The `leanative.com` website is treated strictly as Leanative’s commercial marketing channel, not as the product being sold.  
-**Approved Exclusion Check:** No approved exclusion decisions were present in the supplied Stage 01–03 or PRD context.
+# Stage 04 Deliverable: Key Differentiator Stress-Test
+**Task:** `leanative-com` (Leanative AI Automation Consulting Business; `leanative.com` treated strictly as marketing channel)  
+**Role:** Challenger Review (Pre-Gate 04 → 05)  
+**Scope Note:** No MVPs are initiated in this deliverable; all test plans and small-ecosystem pilots are scoped for human decision at the Stage 04/05 gate.
 
 ---
 
-## 1. Challenger Framing: Where Leanative’s Thesis Collides With 2026 Market Reality
+## 1. Challenger Framing & PRD vs. Live Market Discrepancies
 
-Leanative’s Stage 01 thesis and PRD rest on a real market tension: **76% of small businesses report using AI, yet only 14% have it fully embedded in core operations** (Goldman Sachs 10,000 Small Businesses Voices, March 2026) ``, while Gartner forecasts **over 40% of agentic AI projects will be canceled by the end of 2027** due to escalating costs, unclear business value, and inadequate risk controls ``.
+Leanative's Stage 01 thesis and `docs/PRD.md` target U.S. SMBs at **$10M–$50M revenue** (broad floor **$5M**), **15–150 employees**, and **10+ external contractors**, pitching a **$5,000 Workflow Waste Audit**, **$18,000–$28,000 fixed 4–6 week builds**, and a **$3,500/month retainer**. As a challenger, the central question is whether any claimed differentiator actually changes a $10M–$50M COO's buying decision when `leanative.com` launches with zero live case studies against entrenched vertical SaaS suites and dozens of agile AI automation agencies.
 
-However, operating as a challenger reveals a critical blind spot in Leanative’s positioning: **the whitespace Leanative claims is no longer empty.** By late 2026, boutique SMB AI agencies routinely publish fixed pricing, promise full client IP ownership, and build human approval gates and audit trails into their standard pitch ``, ``, ``. Buyers also remain skeptical of paying $5,000 upfront for an audit when peers offer free scoping or 100% build credits ``, ``, ``.
+Live market verification surfaces **five explicit discrepancies** against the PRD/Stage 02 baseline that must not be papered over:
 
-Below is a rigorous stress-test of each stated differentiator (from Stage 01, the PRD, and the analysis focus), followed by three competitor-gap alternatives worth testing.
-
----
-
-## 2. Stress-Test of Stated Differentiators
-
-### Differentiator 1 (`diff-001`): "Human-in-the-Know" (HITK) Approval Gates & Audit Logs
-* **Type:** `operational_governance`
-* **Source:** Stage 01 Thesis & PRD (Sections 1.2–1.3)
-* **Trend Check (Stage 02 & Stage 03):** Strongly **aligned** with Gartner’s October 2026 thesis (*"AI Agent Success Hinges on Reliability, Not Autonomy"*) `` and IBM/Ponemon data showing 97% of breached AI systems lacked access controls ``. However, in Stage 03 competitive features, human approval gates and audit logs have already crossed from differentiator to **baseline expectation** among serious custom shops (e.g., SuperDupr builds multi-agent systems *"with human approval gates"* ``; Aumiqx includes *"an approval step and an audit log"* from $12,000 ``; Axonari states *"Audit trails and human sign-off are part of the build"* ``).
-
-#### Assumptions & Challenger Evaluation
-1. **`asm-001` — Buyers prefer "human-in-the-know" oversight over "100% autonomous" AI pitches.**
-   * **Verdict:** `supported` | **Confidence:** `high`
-   * **Evidence:** Gartner predicts >40% of agentic projects will be canceled due to inadequate risk controls and explicitly advises balancing autonomy with accountability and governance ``, ``.
-2. **`asm-002` — "Human-in-the-know" (HITK) meaningfully differentiates Leanative from competing SMB AI agencies.**
-   * **Verdict:** `unsupported` | **Confidence:** `medium`
-   * **Evidence:** Multiple direct competitors—including SuperDupr ``, Aumiqx ``, and Axonari ``—already advertise human approval gates and audit trails verbatim. Furthermore, recent technical literature (e.g., I-HITL research, Oct 2026) warns that naive email/chat HITL approvals can be bypassed or create approval fatigue if not backed by hard permission boundaries ``. "Human-in-the-know" also risks sounding like a marketing coinage rather than an enforceable control (unlike "Human-in-the-Loop" or "Role-Based Approval Gates").
-
-* **Historical Analog:** **Commodity Security Claims in B2B SaaS & Marketing AI (2024–2026).** Vendors claiming generic "AI safety" or "human oversight" without concrete policy enforcement or cryptographic/permission boundaries blended into noise, whereas decomposition with inspectable intermediate state and explicit override gates earned buyer trust ``, ``.
-  * *Source:* DEV Community Competitive Validation ``; SciTePress HITL Design Patterns ``.
-* **Overall Impact Rating:** `medium`
-* **Recommendation:** **`strengthen`** — Keep the philosophy, but drop generic slogan positioning on `leanative.com`. Define concrete, inspectable HITK mechanics in every proposal: (a) deterministic hard-stops on financial/external sends above dollar or confidence thresholds, (b) immutable action logs, and (c) explicit exception-escalation SLAs.
+1. **SMB AI Usage Rate (`66%` PRD vs. `25.0%` Census BTOS):** The PRD uses `66%` U.S. small business AI usage (and `58%–77%` experimenting vs. `7%–14%` core integration). U.S. Chamber of Commerce data confirms `66%` in October 2026 (rising to `74%` in its December 2026 Q4 Index), and Goldman Sachs supports the `14%` core-integration ceiling. However, the stricter **U.S. Census Bureau Business Trends and Outlook Survey (BTOS)** as of November 15, 2026 measures only **`25.0%`** of U.S. employer businesses using AI in a business function (`32%` among firms with 100–249 employees). *Implication:* Many $10M–$50M operations leaders are still pre-adoption rather than burned "post-pilot" buyers, which narrows immediate bottom-of-funnel audit demand.
+2. **$5,000 Audit Price vs. Market Benchmarks:** The PRD anchors a **$5,000** Workflow Waste Audit while noting competing credited audits at **$2,500**. Live 2026 agency pricing shows SMB discovery commonly priced at **$1,500–$3,500** (e.g., Enterprise DNA at $1,500–$3,000, thefrontkit Discovery Sprint at $2,400, Jahanzaib.ai audits from $3,500)—or offered **free** by agencies like Knowyours and Goodspeed Studio. Higher-priced $5,000–$10,000 audits (Flying Cat Marketing $5,000; Phos AI Labs $10,000) rely on proven track records or tangible prototype outputs.
+3. **$3,500/Month Retainer vs. Anti-Retainer Sentiment:** While mid-market AI agency retainers span $1,500–$8,000+/month, SMB maintenance tiers start at **$400–$1,500/month**, and buyers are increasingly warned against paying thousands per month for stable workflows. This directly pressures Leanative's $3,500/month anchor and elevates the PRD's open decision on a $500–$1,000/month Break-Fix & Drift SLA.
+4. **State AI Compliance Scope (TX TRAIGA & CO SB 26-189):** Live checks confirm **Texas TRAIGA (HB 149)** took effect January 1, 2026 (AG-enforced, NIST AI RMF safe harbor) and **Colorado SB 26-189 (ADMT Act)** replaced SB 24-205 effective **January 1, 2027** (with 3-year compliance recordkeeping). However, these laws primarily regulate **consequential decisions** (hiring, lending, housing, healthcare, insurance), *not* routine trade dispatch, submittal routing, or freight billing.
+5. **Internal SAM/SOM Baseline Consistency:** The PRD cites a Derived U.S. SMB Multi-Party AI Consulting SAM of **$950M** and a `leanative.com` Digitally Active U.S. SAM Guess of **$1.94M** (Year 1–2 Website-Sourced SOM Guess: **$0.25M–$1.50M**), whereas Stage 02 structured findings list `SAM = $1.64B` and `SOM = $60,000 to $600,000`. Stage 05 financial modeling must reconcile these before setting CAC targets.
 
 ---
 
-### Differentiator 2 (`diff-002`): Multi-Party & External-Stakeholder Workflow Orchestration
-* **Type:** `target_segment_specialization`
-* **Source:** Stage 01 Thesis & PRD (Sections 1.1, 1.3)
-* **Trend Check (Stage 02 & Stage 03):** **High structural need, rising vertical competition.** Stage 02 highlights platform owners (Procore, ServiceTitan, QuickBooks Online) and Stage 03 notes most horizontal SMB agencies focus on internal CRM/inbox/lead-gen flows (`$300–$5,000`) ``, ``. Yet vertical specialists like **Scooper** already target construction multi-party friction directly—automating RFIs, submittals, and subcontractor coordination on top of Procore and Buildertrend in 3–6 weeks ``—while **Workato Enterprise MCP** targets B2B/supply-chain orchestration across Procore and ERPs ``.
+## 2. Moat & Asset-Type Reality Check (`type_assessments`)
 
-#### Assumptions & Challenger Evaluation
-1. **`asm-003` — Multi-party coordination across external contractors/vendors is a top-priority pain point that SMBs will pay $15K+ to solve.**
-   * **Verdict:** `supported` (in specific verticals) / `unknown` (horizontally) | **Confidence:** `medium`
-   * **Evidence:** Construction/field-service data confirms subcontractor phone tag, RFI/submittal delays, and multi-tier supplier blind spots erode margins ``, ``, and logistics AI audit workflows recover 1%–5% of freight spend ``. However, horizontal SMBs often start AI automation with simple internal lead-capture or back-office bookkeeping rather than complex external coordination ``, ``.
-   * **Test Plan (Unverified Horizontal Aspect):** Interview 15 U.S. ops directors ($2M–$25M revenue) across 3 multi-party verticals (specialty trades/construction, 3PL/freight brokerage, healthcare staffing/clinics) to rank external chasing vs. internal ops pain and willingness-to-pay.
-2. **`asm-004` — External parties (subcontractors, vendors, clients) will comply with automated multi-party workflows without causing high failure/dropout rates.**
-   * **Verdict:** `unknown` | **Confidence:** `low`
-   * **Evidence:** No primary validation data exists for Leanative. Procore’s own documentation notes that external collaborators fail when forced across unintegrated tools or mobile-unfriendly portals ``. If Leanative’s workflows require external subcontractors to log into a new portal or interact with an obvious, brittle bot, response rates could collapse.
-   * **Test Plan:** Review public G2/Reddit complaints on Procore/ServiceTitan/Buildertrend subcontractor portal adoption; if unresolved, run a concierge MVP test (see `mvp-001`).
+Before testing Leanative's stated advantages, the challenger audit evaluates whether Leanative possesses any classic structural moats today:
 
-* **Historical Analog:** **Construction & Supply-Chain Extranet Portals (2010–2020s).** Early multi-party portals failed when general contractors forced small subcontractors to adopt proprietary web logins; platforms like Procore succeeded partly via unlimited collaborator licenses and email-reply bridges, yet email/PDF chaos still persists at the edges ``, ``.
-  * *Source:* Procore Specialty Contractor Workflow Analysis ``; Scooper Construction Diagnostic ``.
-* **Overall Impact Rating:** `high`
-* **Recommendation:** **`strengthen`** — Multi-party orchestration is Leanative’s strongest strategic wedge *if* Leanative (a) picks 1–2 beachhead verticals rather than pitching "any multi-party SMB," and (b) engineers **zero-onboarding external ingestion** (subs reply via standard email/SMS/PDF while AI normalizes into the client’s system of record).
+| Capability / Asset Type | Applicable Today? | Challenger Assessment & Reason |
+| :--- | :---: | :--- |
+| **`proprietary_data`** | **No** | Pre-launch consultancy (`leanative.com` repo is empty) with no proprietary dataset of cross-company workflow exceptions, subcontractor failure benchmarks, or fine-tuned domain corpora. Full client data ownership also restricts cross-client pooling without explicit anonymization consent. |
+| **`proprietary_technology`** | **No** | Orchestration built on Claude Code, Cursor, TypeScript/Python, Temporal, MCP, and/or self-hosted n8n uses widely available 2026 tooling. Neither the "software factory" nor standard HITL approval queues represent patentable or proprietary runtime IP today. |
+| **`brand`** | **No** | Leanative has visual identity assets (`Leanative-Brand-Kit.zip`) but zero market awareness, third-party case studies, G2/Clutch reviews, or earned authority as of January 2027. |
+| **`distribution`** | **No** | The primary web front door (`leanative.com`) does not yet exist, and founder LinkedIn/outbound plus partner channels (Fractional COOs, Vistage chairs, SMB CPAs) remain unvalidated open decisions in the PRD. |
+| **`supply_chain`** | **No** | Leanative relies on commodity frontier LLM APIs (Anthropic, OpenAI) and public cloud infrastructure with no preferential compute pricing, dedicated GPU supply, or exclusive model access. |
+| **`relationships`** | **No** | While the founder may hold personal industry contacts, Leanative currently has zero formalized referral agreements, co-delivery contracts, or embedded VAR partnerships documented in Stages 01–03. |
+
+**Strategic Takeaway:** Because all six structural moat categories are currently **not applicable**, Leanative's competitive edge rests entirely on **`delivery_ux`**, **`business_model`**, and **`cost_structure`**—advantages competitors can imitate unless Leanative converts early wins into vertical proof (`brand`) and Fractional COO/CPA partner channels (`relationships` / `distribution`).
 
 ---
 
-### Differentiator 3 (`diff-003`): "Zero-Waste" Deterministic + AI Hybrid Architecture & Predictable Cost Boundaries
-* **Type:** `technical_architecture`
-* **Source:** Stage 01 Thesis & PRD (Sections 1.2–1.3)
-* **Trend Check (Stage 02 & Stage 03):** **Growing rapidly in engineering practice, under-communicated to SMB buyers.** Stage 02 features durable execution (Temporal) and Model Context Protocol (MCP) standardization. Industry practitioners in 2026 explicitly advocate *"Cancel the agent loop when the work is a known path... Run the path as an automation"* to avoid $100K/year runaway agent token bills ``, ``. Meanwhile, 49% of SMBs lack in-house engineers to maintain Zapier/Make/n8n connectors when upstream APIs change.
+## 3. Stress-Test of Stated & Thesis Differentiators
 
-#### Assumptions & Challenger Evaluation
-1. **`asm-005` — Deterministic + AI hybrid engineering prevents escalating token/credit costs compared to pure agentic or Zapier/Lindy builds.**
-   * **Verdict:** `supported` | **Confidence:** `high`
-   * **Evidence:** Gartner identifies escalating usage costs as a primary driver of >40% agentic project cancellations ``, ``. Competitors like **3rd Brain** explicitly position against Zapier/Make per-task fee spikes (`$99–$1,499/mo` flat fee) ``, and Ballet/PipeHub benchmarks confirm deterministic routing plus indexed context slashes token spend ``, ``.
-2. **`asm-006` — SMB ops buyers understand and value "zero-waste deterministic + AI architecture" enough to pay custom engineering fees ($15K+) over $500/mo no-code agencies—without worrying about long-term maintenance.**
-   * **Verdict:** `unknown` | **Confidence:** `low`
-   * **Evidence:** While buyers care about TCO, SMBs lacking internal engineers worry about *who fixes the custom Python/Temporal pipeline when QuickBooks, Procore, or a vendor email format changes*. Competing agencies like **3rd Brain** win specifically by promising *"1 business day break fix included"* ``, and **Alpenglow AI** includes monitoring and repairs for `$250/mo` ``. Leanative’s PRD stresses fixed builds and full code ownership, but does not resolve ongoing break-fix ownership.
-   * **Test Plan:** Test pricing/architecture framing in 10 buyer discovery interviews comparing "custom code you own (no retainer)" vs. "custom code you own + optional $500–$1,000/mo break-fix SLA."
-
-* **Historical Analog:** **The Enterprise & Mid-Market RPA Wave (2016–2023).** EY observed 30%–50% of initial RPA projects failed ``, ``; a 2020 Forrester Consulting study found 45% of firms running RPA dealt with weekly bot breakage, and 40%–60% of RPA team time went to maintenance and exception handling ``.
-  * *Lesson:* Deterministic automation is reliable *only* at the API/data layer and still suffers severe maintenance drag when upstream external systems or document formats drift. Selling a "build-and-handover" without a break-fix model recreates RPA’s maintenance trap for engineer-less SMBs.
-  * *Source:* Skills Technology Solutions / Forrester 2020 ``; peppereffect 2026 ``.
-* **Overall Impact Rating:** `medium`
-* **Recommendation:** **`strengthen`** — Translate "zero-waste engineering" from developer jargon into two buyer guarantees: (1) a pre-build **12-month TCO & token ceiling estimate** vs. Zapier/Make/Lindy, and (2) an optional, low-friction **Break-Fix & Drift SLA** post-handover.
+### `diff-001` — Multi-Party External Workflow Automation with Zero-Onboarding Interaction
+* **Type:** `delivery_ux` (Source: Stage 01 & PRD)
+* **Trend Check (Stage 02/03):** **Strong opportunity, rising competition.** In Stage 02/03, embedded vertical SaaS agents are rapidly absorbing *internal* back-office workflows—**ServiceTitan** launched its four-tier AI lineup (Core, Demand AI, Field AI, MAX) in late 2026, and **Procore** acquired **Datagrid AI** in January 2026 to launch embedded Digital Coworkers and Procore AI Go. That leaves cross-company boundaries (external subcontractors, carriers, uninsured vendors) as the hardest, least-served seam—though open protocols (MCP/A2A) and platforms like INGENIOUS.BUILD (which gives invited collaborators free AI access) are beginning to encroach.
+* **Assumptions & Verdicts:**
+  * `asm-001`: *$10M–$50M U.S. SMBs experience their worst operational margin drag at external-party handoffs rather than internal back-office tasks.* — **Verdict: `supported` (Confidence: `medium`).** Subcontractor invoicing/retainage/lien-waiver friction, missing job names, and billing-cutoff misses are heavily documented pain points in specialty construction and logistics. However, specific urgency to spend $23K–$33K (audit + build) on this pain in 2027 remains unverified locally.
+  * `asm-002`: *External subcontractors and vendors will achieve high completion and data-accuracy rates via zero-onboarding email/SMS workflows without portal logins.* — **Verdict: `unknown` (Confidence: `low`).** Subcontractors frequently send unstructured invoices "on napkins, in text messages, and in emails with no job name". Eliminating portal logins removes login friction, but it shifts failure from *non-login* to *unstructured input variance, SMS carrier filtering, and email spoofing/exception loops*.
+* **Historical Analog:** **Enterprise Vendor Portals (SAP Ariba / GC Subcontractor Portals) vs. Email/PDF Ingestion.** Decades of construction and supply-chain rollouts showed small vendors ignoring buyer portals, forcing buyers to maintain manual email-chasing teams or adopt zero-onboarding OCR/email intake. *Lesson:* Zero-onboarding beats portals on participation, but requires strict schema validation and automated clarification loops.
+* **Unverified Assumption Plan (`asm-002`):** *Existing data first:* Audit 200 historical subcontractor emails/SMS threads from 2–3 target construction/3PL operators to measure missing-field rates. *MVP Test (Gate-Pending):* Run a 2-week concierge SMS/email COI & invoice-intake test with 15 real subcontractors of one cooperating GC/3PL; target `>=80%` valid submission within 48 hours and `<20%` human-escalation rate (Est. cost: `<$500`; Ecosystem: 1 specialty trade firm).
+* **Overall Impact & Recommendation:** **High Impact — `strengthen`.** Narrow positioning on `leanative.com` to 1–2 concrete multi-party seams (e.g., trade subcontractor pay-apps/COIs or 3PL carrier rate-cons/PODs) rather than abstract "multi-party workflows."
 
 ---
 
-### Differentiator 4 (`diff-004`): Transparent Offer Ladder Starting With a $5,000 "Workflow Waste Audit" + 4–6 Week Fixed Builds + Full Client IP Ownership
-* **Type:** `pricing_and_commercial_model`
-* **Source:** PRD (Section 1.3)
-* **Trend Check (Stage 02 & Stage 03):** **Pricing transparency is a real differentiator; the $5,000 uncredited audit is competitively outflanked.** Stage 03 noted that out of 548 agencies listing AI agents, only 100 state a minimum project size ``, giving transparent agencies an edge. However, verified late-2026 benchmarks show intense price compression and credit-back norms at the audit tier:
-  * **CloudMotiv:** **Free** 30-min audit (delivering top 3 wins), fixed builds from $1,500, and *"You own all code, accounts and data"* ``.
-  - **OperatorZero:** **$2,500** AI workflow audit (**100% credited** toward builds from $6,000), *"you own everything it builds"* ``, ``.
-  - **XRAY.Tech:** **$2,500** 2-week Solution Design Sprint ``.
-  - **Alpenglow AI:** **$750** audit (**credited** to $1,200 setup) ``.
-  - **AWcode:** **$5,000** fixed-fee audit (**credited in full** toward $10,000–$20,000 build) ``.
-  - **SuperDupr:** Explicitly publishes buyer-side counter-messaging: *"You're likely overpaying if (1) the agency requires a paid 'discovery phase' before quoting"* ``.
-
-#### Assumptions & Challenger Evaluation
-1. **`asm-007` — Price transparency and full client IP ownership increase qualified SMB trust and inquiry rates.**
-   * **Verdict:** `supported` | **Confidence:** `high`
-   * **Evidence:** Published pricing is rare (<20% of listed AI agent agencies publish minimums) ``, and 3rd Brain’s 2027 buyer checklist explicitly highlights *"pricing transparency"* and *"data and account ownership"* as top selection criteria ``.
-2. **`asm-008` — Target SMB buyers ($2M–$25M) will pay $5,000 upfront for a standalone diagnostic audit before seeing a build quote or ROI commitment.**
-   * **Verdict:** `unsupported` (as an uncredited cold gate) / `unknown` (if 100% credited) | **Confidence:** `medium`
-   * **Evidence:** Direct competitors targeting 10–200 person SMBs either offer free triage audits (CloudMotiv ``, APC ``), charge $750–$2,500 credited toward builds (Alpenglow AI ``, OperatorZero ``), or credit 100% of a $5,000 audit toward the build (AWcode ``). Median agency entry prices sit at $1,000–$3,558 ``. Without a free 30-min qualification call or a 100% build credit, a cold $5,000 audit gate on `leanative.com` will repel mid-funnel SMB buyers who can get a fixed quote elsewhere for free.
-   * **Test Plan:** Run an A/B offer test or outbound landing-page smoke test comparing "$5,000 Standalone Audit" vs. "Free 30-Min Triage + $2,500–$5,000 Audit (100% Credited Toward Build)" (see `mvp-002`).
-
-* **Historical Analog:** **Agency Paid Discovery / Roadmapping Sprints (2018–2026).** Custom dev shops (e.g., StartupCraft ``, CMDS ``) successfully use paid discovery to eliminate tire-kickers and RFP theater ``. *Crucial lesson:* Paid discovery works best **after** a free diagnostic/fit call and when priced as a low-risk bridge (often credited to implementation), not as a cold $5,000 e-commerce paywall against competitors offering free roadmaps.
-  * *Source:* My Web Audit ``; OperatorZero ``; AWcode ``.
-* **Overall Impact Rating:** `high`
-* **Recommendation:** **`replace`** — Retain transparent pricing, 4–6 week fixed builds, and full client IP ownership, but **replace the cold $5,000 audit gate** with a two-step funnel: (1) Free 30-minute Workflow Triage Call to verify fit and rough ROI, followed by (2) a **$2,500–$5,000 Paid Workflow Waste Audit that is 100% credited** toward any approved implementation build.
+### `diff-002` — "Human-in-the-Know" Governance & Auditability Architecture
+* **Type:** `delivery_ux` (Source: Stage 01 & PRD)
+* **Trend Check (Stage 02/03):** **High demand, rapidly commoditizing.** Gartner's June 2025 forecast (re-cited through December 2026) that **>40% of agentic AI projects will be canceled by end of 2027** due to cost, unclear value, and weak risk controls, alongside S&P Global's finding that AI abandonment jumped from 17% to 42%, validates buyer skepticism of "100% autonomous" hype. However, **Stage 03 market convergence has made HITL standard positioning**: industry trend reports declare *"Human-in-the-loop is the dominant model... This is the standard in 2026"*, and Procore AI explicitly markets *"staging every proposed change for human review before acting"*.
+* **Assumptions & Verdicts:**
+  * `asm-003`: *SMB ops leaders distrust "fully autonomous" claims and convert better on explicit human-approval positioning.* — **Verdict: `supported` (Confidence: `medium`).** Early autonomous failures spooked buyers toward "AI drafts, human approves". Yet the phrase *"human-in-the-know"* itself is untested and risks sounding indistinguishable from generic HITL unless tied to an inspectable UI/SLA.
+  * `asm-004`: *Packaging TX TRAIGA (NIST AI RMF) and CO SB 26-189 (3-year ADMT logs) artifacts drives purchase urgency among target SMBs.* — **Verdict: `unknown` (Confidence: `low`).** While 60% of small businesses worry about state privacy/AI compliance costs, TRAIGA and Colorado SB 26-189 apply to high-risk *consequential decisions* (employment, credit, housing, healthcare). Unless Leanative targets healthcare staffing, HR screening, or credit/underwriting, state AI compliance is a weak primary hook for trade contractors or freight brokers.
+* **Historical Analog:** **First-Wave Enterprise RPA (2018–2023).** Over-promised "lights-out" RPA bots hit ~50% failure rates (EY) and 60% maintenance burdens (Forrester) whenever upstream UIs or invoices varied, forcing a pivot to exception-routed, attended workflows. *Lesson:* Buyers reward predictable exception-handling ratios and clear rollback controls, not slogans.
+* **Unverified Assumption Plan (`asm-003`, `asm-004`):** *Data collection:* In the 15 Stage 05 interviews, A/B test two value props (Operational Error/Margin Protection vs. State AI Compliance) and ask ops leaders whether any customer/insurer has requested AI audit logs in the last 12 months. *MVP Test (Gate-Pending):* Publish a clickable 1-screen approval-queue walkthrough on a test landing page; measure walkthrough-to-inquiry CTR (`>=3%` click-to-book intent) over 3 weeks (`<$300` ad/prototype cost).
+* **Overall Impact & Recommendation:** **Medium Impact — `strengthen`.** Stop relying on the slogan alone; operationalize it into concrete deliverables (exception-rate SLA, 1-click approval queue, spend circuit-breakers, and optional compliance pack strictly for regulated verticals).
 
 ---
 
-### Differentiator 5 (`diff-005`): "Software Factory Dogfooding" (Leanative.com Website as Proof of Capability)
-* **Type:** `proof_and_credibility_signal`
-* **Source:** Stage 01 Thesis & PRD (Section 1.1)
-* **Trend Check (Stage 02 & Stage 03):** **Misaligned with buyer criteria and regulatory substantiation trends.** In 2026, buyers comparing AI automation agencies look for production workflow case studies, verified hours/dollars saved, Clutch/Upwork ratings, and live operational demos ``, ``, ``. Simultaneously, the FTC’s **Operation AI Comply** (with a dedicated AI enforcement unit created Jan 2026) actively scrutinizes B2B AI capability claims for substantiation ``, ``, ``.
-
-#### Assumptions & Challenger Evaluation
-1. **`asm-009` — SMB owners and ops leaders view a fast, clean marketing website (`leanative.com`) as credible proof that Leanative can engineer complex multi-party AI backend workflows.**
-   * **Verdict:** `unsupported` | **Confidence:** `high`
-   * **Evidence:** Building a marketing website is a front-end/CMS exercise, whereas multi-party workflow automation involves API orchestration, unstructured document extraction, error recovery, and external stakeholder routing ``. Furthermore, buyers have no way to verify how `leanative.com` was built, and conflating websites with automation risks positioning Leanative alongside generalist web+automation shops (like Axonari ``) rather than specialized operational engineers. Software engineering literature also highlights the "competence problem" in dogfooding: internal builders have different context and tolerance than real operational buyers ``.
-
-* **Historical Analog:** **Dev Agencies Selling Enterprise Engineering via "We Built Our Own Website" (2010–2025) & FTC "Operation AI Comply" B2B Scrutiny (2024–2026).** Agencies that relied on self-referential craftsmanship lost enterprise/ops deals to shops showing domain case studies, documented benchmarks, and named references ``, ``. Meanwhile, FTC Section 5 enforcement requires substantiated, real-world capability proof rather than self-asserted AI claims ``, ``.
-  * *Source:* Destare Foundation Dogfooding Analysis ``; Clear Practice AI / FTC Section 5 ``.
-* **Overall Impact Rating:** `low`
-* **Recommendation:** **`drop`** — Drop "website built by our software factory" as an external buyer-facing differentiator on `leanative.com`. Keep the software factory workflow strictly as Leanative’s internal delivery speed advantage, and replace website-as-proof with **2–3 interactive workflow architecture walkthroughs** (showing real exception logs, HITK approval screens, and unit-cost math) and **verified pilot/client ROI case studies**.
+### `diff-003` — Fixed-Scope $5,000 Paid "Workflow Waste Audit" + Transparent Offer Ladder
+* **Type:** `business_model` (Source: PRD)
+* **Trend Check (Stage 02/03):** **Strong perceptual wedge, high price-elasticity risk.** A September/October 2026 audit of AI automation agencies confirmed **almost none publish full pricing** (only 1 of 10+ reviewed firms published a full ladder, while others hid behind "call us"). Publishing real numbers immediately separates Leanative from "wrapper" agencies. Simultaneously, agencies are shifting from free proposals to **paid discovery** ($1,500–$5,000). The threat is that free-audit competitors (Knowyours, Goodspeed Studio) and lower-priced $1,500–$3,500 discovery offers undercut a cold $5,000 diagnostic—especially when Leanative has zero published case studies yet.
+* **Assumptions & Verdicts:**
+  * `asm-005`: *Publishing full pricing ($5k audit, $18k–$28k build, $3.5k/mo retainer) filters bad leads while keeping visitor-to-inquiry conversion >= 1.5%.* — **Verdict: `unknown` (Confidence: `low`).** Gravity.fast shows transparency builds buyer trust, yet high upfront anchors without social proof can depress cold conversion below 1.5%.
+  * `asm-006`: *$10M–$50M SMBs will pay $5,000 upfront for a Workflow Waste Audit before seeing working software.* — **Verdict: `unknown` (Confidence: `low`).** Pareto Talent notes tired SMB owners resist paying consultants just for slide plans (*"you'll get a good slide deck and the same week you had before"*). Successful paid-discovery agencies like Bolder Apps and thefrontkit ($2,400) include **risk prototyping or a tested prototype**—not just a paper assessment.
+* **Historical Analog:** **Custom Software Agency "Paid Discovery Sprints" (2018–2026).** Agencies such as Bolder Apps, thefrontkit ($2,400, 2 weeks), and Flying Cat Marketing ($5,000) replaced free 20-hour proposal writing with fixed paid sprints. *Lesson:* Paid discovery converts cold SMBs only when (a) the deliverable includes a tangible artifact/prototype on real data, and (b) 50%–100% credits toward a build signed within 30 days (like Green Flag Digital).
+* **Unverified Assumption Plan (`asm-005`, `asm-006`):** *Data collection:* Test willingness-to-pay during Stage 05 interviews across three price/scope bundles: (A) $2,500 diagnostic + shadow prototype (100% credited), (B) $5,000 audit (50% credited), and (C) $5,000 audit + live mini-automation. *MVP Test (Gate-Pending):* Run a 30-day LinkedIn outbound + landing page split test on 50 target COOs (25 pitched at $2,500 credited vs. 25 at $5,000); success = `>=10%` paid booking rate on warm/targeted outreach (`<$500` tooling/outreach cost).
+* **Overall Impact & Recommendation:** **High Impact — `strengthen`.** Keep transparent pricing as a signature differentiator, but resolve the PRD open decision toward a **$2,500–$3,500 Audit + Shadow Prototype (100% credited to builds signed in 30 days)** until Leanative has 3+ public case studies to justify $5,000.
 
 ---
 
-## 3. Additional & Alternative Differentiators Worth Testing
-
-Based on Stage 02/03 competitor gaps, three alternative differentiators have higher potential to shift conversion outcomes than HITK slogans or dogfooding:
-
-1. **`diff-alt-001` — 100% Audit-Fee Credit + Written Baseline ROI Gate (`pricing_and_risk_reversal`)**
-   * *Competitor Gap:* Most agencies either hide pricing or refuse outcome accountability; only rare niche specialists (e.g., APC’s written 90-day ROI guarantee ``) put skin in the game, while AWcode and OperatorZero credit audit fees into builds ``, ``.
-   * *Why Test:* Directly neutralizes both the $5,000 audit friction and Gartner’s "unclear business value" fear by defining the target payback metric during the audit and crediting 100% of the audit fee if the client proceeds.
-2. **`diff-alt-002` — Written Break-Fix & Upstream Drift Warranty Alongside Full IP Ownership (`post_launch_reliability_assurance`)**
-   * *Competitor Gap:* Managed platforms like **3rd Brain** offer 1-business-day break-fix but keep clients on a monthly platform subscription ``; pure custom shops hand over code (`OperatorZero`, `CloudMotiv`) leaving 49% of SMBs anxious about who fixes a broken API at 2 a.m.
-   * *Why Test:* Offering full client repo/data ownership *plus* an optional fixed-fee monitoring & 1-business-day break-fix SLA captures risk-averse ops directors without vendor lock-in.
-3. **`diff-alt-003` — Zero-Onboarding External-Party Ingestion (Email/SMS/PDF-to-Structured-State) (`workflow_delivery_ux`)**
-   * *Competitor Gap:* Incumbent multi-party platforms (Procore, ServiceTitan) rely on external contractors logging into portals ``.
-   * *Why Test:* Positioning Leanative as the engineering team that lets subcontractors/vendors keep using plain email, SMS, and PDFs—while deterministic+AI pipelines validate, chase missing fields, and sync into the client’s ERP/CRM—creates a defensible technical and UX moat.
+### `diff-004` — "Software Factory" Reused Architecture & Dogfooding Proof
+* **Type:** `cost_structure` (Source: Stage 01 & PRD)
+* **Trend Check (Stage 02/03):** **Internal productivity help, zero external moat.** Stage 02 classifies agentic coding harnesses (Claude Code & Cursor) as a `help` factor, and IDC/Databar confirm huge delivery speedups (2–5x client-to-operator capacity). However, 2026 market commentary is blunt: *"Every founder... is playing with Claude Code or Cursor right now. The tool stopped being an edge months ago"*, and AI coding UX is rapidly commoditizing. Worse, using `leanative.com` (a static/CMS marketing website) as "proof" of an operational workflow factory fails the buyer credibility test: shipping a marketing site does not prove production error recovery across ERP, SMS, and accounting systems.
+* **Assumptions & Verdicts:**
+  * `asm-007`: *Shipping `leanative.com` via the Leanative software factory creates credible buyer proof for multi-party workflow automation.* — **Verdict: `unsupported` (Confidence: `high`).** A marketing website has completely different failure modes from stateful multi-party integrations, PDF/OCR variance, and human approval queues. Ops leaders recognize a brochure site is not a workflow engine.
+  * `asm-008`: *Reusable software factory modules will lift build gross margin from 45% to 60% without being competed away.* — **Verdict: `unknown` (Confidence: `medium`).** Fast builds can preserve margins briefly, but widespread agency adoption of Claude Code is compressing fixed-price expectations across the $5K–$25K SMB tier.
+* **Historical Analog:** **No-Code / Low-Code "App Factories" (2020–2025).** Agencies built margin on reusable Bubble/Webflow templates until tools democratized and solo operators undercut fixed-price builds, collapsing margins unless paired with proprietary vertical connectors. *Lesson:* Keep the factory as an internal cost/speed engine, not a headline marketing promise.
+* **Unverified Assumption Plan (`asm-008`):** *Data collection:* Track actual engineer/AI-harness hours and API token costs across the first 2 internal/beta workflow builds (not `leanative.com`) to verify real gross margin vs. 45%/60% targets.
+* **Overall Impact & Recommendation:** **Low Impact (externally) — `replace`.** Replace "we built our website with our software factory" as a proof pillar with **live operational workflow teardowns and an interactive exception-queue sandbox**. Retain the factory strictly as an internal margin/speed discipline.
 
 ---
 
-## 4. Proposed Validation Experiments & Micro-MVPs (Pending Human Gate Approval)
+### `diff-005` — Full Client IP Ownership + Predictable Cost Boundaries (Zero Lock-In)
+* **Type:** `business_model` (Source: PRD)
+* **Trend Check (Stage 02/03):** **Strong tailwind, undermined by a $3,500/month retainer contradiction.** Buyers in 2026 are visibly rebelling against SaaS lock-in and metered pricing surprises: ServiceTitan imposes 12–36 month non-cancelable seat floors ($245–$500/tech/month estimated) plus $2.75+/call AI fees; Zapier bills per task/AI-tier (multiplying loops 3–5x); Lindy bills per-user credits. Simultaneously, buyers increasingly demand repo ownership ("Ghost Architecture" / GitHub code ownership + zero-data-retention API contracts). *The challenger catch:* Pitching "zero lock-in" next to a **$3,500/month Care Retainer** triggers immediate skepticism—especially since **49% of SMBs lack in-house engineers** to maintain custom TypeScript/Temporal codebases if they walk away!
+* **Assumptions & Verdicts:**
+  * `asm-009`: *$10M–$50M SMBs value full code/data ownership and predictable infra costs enough to prefer custom builds over vertical SaaS or Zapier/Lindy.* — **Verdict: `supported` (Confidence: `medium`).** Documented lock-in frustration with ServiceTitan contracts, Bubble portability, and Zapier step multipliers supports this, *provided* the deployed stack is maintainable (e.g., self-hosted n8n or clean containerized code with documentation).
+  * `asm-010`: *Buyers seeking "zero lock-in" will willingly pay a $3,500/month ongoing retainer for maintenance.* — **Verdict: `unsupported` (Confidence: `medium`).** Market guides explicitly flag multi-thousand-dollar monthly retainers for stable automations as *"the biggest trap in AI agency pricing"*, citing lean maintenance at $400–$1,500/month.
+* **Historical Analog:** **Closed No-Code (Bubble/Base44) vs. Exportable Code Agencies (2024–2026).** Agencies promising "you own your code, zero proprietary trap stacks" (e.g., Peges, Refact, V12 Labs) won trust against closed platforms, *but* non-technical SMBs abandoned raw Git repos when deployment required a DevOps hire. *Lesson:* IP ownership only works for 15–150 person SMBs when paired with dead-simple hosting and an optional, low-friction maintenance SLA.
+* **Unverified Assumption Plan (`asm-009`, `asm-010`):** *Data collection:* Present three post-build options in Stage 05 interviews: (1) **$0/mo Build & Handoff** (full repo + runbook, client self-hosts), (2) **$750/mo Break-Fix & Drift SLA** (covers API/model drift + spend caps), and (3) **$2,500–$3,500/mo Expansion Retainer** (new workflows monthly). *MVP Test (Gate-Pending):* Track buyer preference across 15 interviews; success = `>=70%` select Option 1 or Option 2 over a $3,500 mandatory/default retainer (`$0` cost).
+* **Overall Impact & Recommendation:** **High Impact — `strengthen`.** Resolve the PRD open decisions by publishing a **Build & Handoff** option plus a **$500–$1,000/month Break-Fix & Drift SLA**, positioning $2,500–$3,500/month strictly as an optional *Continuous Expansion* tier.
 
-*Note: Per Stage 04 rules, no MVP has been started. A human approver decides at the Stage 04 gate whether to authorize these pre-build validations during Stage 05.*
+---
 
-| MVP ID | Target Assumption | Scope & Ecosystem | Success Metric | Time & Cost |
+## 4. Alternative & Additional Differentiators Worth Testing
+
+To close the gap created by having zero traditional moats today, Leanative should evaluate five competitor-gap differentiators in Stage 05:
+
+| ID | Candidate Differentiator | Type | Competitor Gap Exploited | Why Test It Now |
 | :--- | :--- | :--- | :--- | :--- |
-| **`mvp-001`** | `asm-004` (External party compliance without portal login) | Concierge/Wizard-of-Oz test of 1 multi-party chasing workflow (e.g., subcontractor COI/lien-waiver or RFI follow-up via email/SMS) across 15 external vendors for 1–2 friendly SMB ops contacts. | ≥80% valid document/approval completion within 48 hours without manual phone chasing or portal onboarding. | 2 weeks; <$500 |
-| **`mvp-002`** | `asm-008` ($5K uncredited audit vs. credited/triage ladder) | LinkedIn/cold outreach + two lightweight landing variants tested across 40 qualified U.S. ops directors ($2M–$25M): Variant A ($5,000 Workflow Waste Audit) vs. Variant B (Free 30-min Triage + $2,500/$5,000 Audit 100% Credited to Build). | Variant B achieves ≥2.5x qualified booking rate and ≥3 paid audit commitments vs. Variant A. | 3 weeks; ~$600 |
-| **`mvp-003`** | `asm-006` (Buyer demand for Break-Fix SLA + TCO certainty) | Structured pricing-preference test embedded in 15 ICP discovery interviews presenting 12-month Zapier/Lindy TCO vs. Leanative fixed build + optional $500/mo break-fix SLA. | ≥10 of 15 ICP interviewees rank predictable cost + written break-fix SLA among their top 2 vendor selection drivers. | 2 weeks; <$200 |
+| **`diff-alt-001`** | **Interactive Approval-Queue Sandbox & TCO Calculator** | `delivery_ux` | Agencies hide pricing and use static copy instead of letting COOs test exception routing. | Replaces weak "website dogfooding" with tangible operational proof on `leanative.com` Day 1. |
+| **`diff-alt-002`** | **Audit + Working Shadow Prototype + 100% 30-Day Credit** | `business_model` | Buyers hate paying $5K for slide decks vs. free audits. | Gives a working micro-proof on sanitized data; mirrors proven $2,400–$5,000 credit models. |
+| **`diff-alt-003`** | **"Zero-Migration Overlay" for Incumbent Stack** | `delivery_ux` | ServiceTitan MAX & Procore AI lock workflows inside high-cost per-tech/ACV walls. | Explicitly targets the cross-system gap *around* QuickBooks/Procore/ServiceTitan/TMS without ERP replacement. |
+| **`diff-alt-004`** | **Hard Spend Circuit-Breakers & Runtime Drift SLA** | `cost_structure` | Gartner's 40% cancellation driver is runaway token/credit costs & silent drift. | Directly neutralizes Zapier/Lindy/ServiceTitan metered billing anxiety with hard API caps + eval alerts. |
+| **`diff-alt-005`** | **Certified Fractional COO / Industry CPA Co-Sell** | `relationships` | Cold SEO/outbound for $20K+ consulting builds suffers huge trust lag with zero brand equity. | Converts `relationships` from "no" to a defensible channel by arming Fractional COOs with a co-branded audit. |
 
 ---
 
-## 5. Verified Facts vs. Remaining Guesses
+## 5. Gate-Ready Guidance for Stage 05 (ICP & Pain-Point Validation)
 
-* **Verified Facts:**
-  * Gartner projects >40% of agentic AI projects will be canceled by end of 2027 due to cost, unclear value, and weak risk controls ``, ``.
-  * Goldman Sachs (Mar 2026) found 76% of small businesses use AI, but only 14% have embedded it in core operations ``.
-  * Direct SMB competitors publish transparent prices and explicit IP/HITL terms: 3rd Brain ($99–$1,499/mo + 1-day break-fix) ``, XRAY.Tech ($2,500 sprint) ``, CloudMotiv (free audit, from $1,500, client owns code) ``, OperatorZero ($2,500 credited audit, from $6,000) ``, AWcode ($5,000 credited audit) ``, SuperDupr ($10K–$50K+ with approval gates) ``, Aumiqx ($12K with approval + audit log) ``, and Scooper (vertical Procore/construction automation in 3–6 weeks) ``.
-  * FTC Section 5 / Operation AI Comply maintains active B2B enforcement requiring substantiation of AI marketing claims ``, ``.
-* **Remaining Guesses (Require Stage 05 Validation):**
-  * Which 1–2 specific U.S. SMB verticals exhibit the highest willingness-to-pay for external multi-party orchestration (`asm-003`).
-  * Exact conversion delta between an uncredited $5,000 audit and a free triage + 100%-credited audit (`asm-008`).
-  * Completion rate of external contractors/vendors when engaged via zero-onboarding email/SMS bots (`asm-004`).
-  * Willingness to pay an optional monthly break-fix SLA on top of a custom fixed-price build (`asm-006`).
+Across the PRD's **15-interview validation cap**, Stage 05 should explicitly resolve the following open decisions rather than treating `leanative.com` copy as settled:
+1. **Vertical Selection:** Split interviews evenly across **Commercial/Specialty Construction** (subcontractor pay-apps, lien waivers, COIs) and **3PL / Freight Brokerage** (carrier rate-cons, PODs, detention billing)—or one third candidate (healthcare staffing)—to measure which vertical yields higher urgency at `$10M–$50M` (`$5M` floor).
+2. **Audit Price & Scope Elasticity:** Test **$2,500–$3,500 (100% credited within 30 days + shadow prototype)** against **$5,000 (50% credited)**.
+3. **Post-Build Commercials:** Validate **$500–$1,000/month Break-Fix & Drift SLA** + **Build & Handoff** against the **$3,500/month** Care Retainer, and confirm whether non-technical ops leaders prefer **self-hosted n8n** vs. **custom TypeScript/Python + Temporal** for client-owned handoffs.
+4. **Channel Economics:** Interview 3–4 Fractional COOs / construction CPAs to test referral fees vs. co-delivery margins.
 
 ---
 
@@ -241,57 +208,83 @@ Based on Stage 02/03 competitor gaps, three alternative differentiators have hig
 {
   "metrics": [
     {
-      "name": "Agentic AI project cancellation forecast by end of 2027",
-      "value": 40,
-      "unit": "percent_minimum",
-      "source": "Gartner (June 2025 / Oct 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOkHD_n_UnWdY2qXWnF0IUT_ZXs6gudwC3XDVsGhfAnrPdBhLXj907Rs9XUDog0OZgvUslxXB3JeIcdzraJlrx66V8z3LIHIfJnePG5KUtEQHxTfb0kbm9NhXIiPHg9QiOx1D3fPftniqaRwcopXVWKK4HwT0cJXpVBf5UHvx223FFD6cGfjuxQVjlbzN0sNyLG-zRY4XCbXBdJ3cATxFyqcy8XXd3g9t5g0WDqVp9aprnIDHzpXJL2XwZcnKccRgU1GKNRPugpMjqV3M=",
-      "confidence": "high"
-    },
-    {
-      "name": "Small businesses using AI vs. fully embedded in core operations",
-      "value": 14,
-      "unit": "percent_fully_embedded_vs_76_percent_using",
-      "source": "Goldman Sachs 10,000 Small Businesses Voices (March 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYlsI59jbAtQyz9XVCmxfFcdSWTl3AgmW9md4HCS4U3S21GBU8YkMh5p02CRqCyBEtnsMhZQEqthK6Fu435Oqh_pU-hXrf0gMr5cbXbvo_k37kgbF33VlG1v4D1shjjS9yppIe1d0i3IdhWqlKm9P3cDg-8fgThazlMm0nz_tdaEgZM6GW3VA3qM2aitiO4AtRXtY9gg25coHuuOnNVCD_xo_B6Omgvrfn8W1HY1VrmuRrwq2bt9CxxSdbB8UBOQ==",
-      "confidence": "high"
-    },
-    {
-      "name": "Median AI automation agency entry price (workflow vs. agent across 48 agencies)",
-      "value": 3558,
-      "unit": "USD_agent_median_vs_1000_USD_workflow_median",
-      "source": "Aumiqx via Syncxperts (Sept/Oct 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWK6PcU_bQdo0VV968japELYx7G9nsXKfIfD9Sns1caynPOdkNAYnzd6lIlGhBkHi7eoxd-XFHQTNP27J3tKSDgPhu41Hq_gn9sYGFkHhxp2zRsuqJ1WiFrgVVn3PYLSV2RNZtnhte9AELsb8Q",
-      "confidence": "high"
-    },
-    {
-      "name": "RPA firms experiencing weekly bot breakage",
-      "value": 45,
+      "name": "U.S. Small Business AI Usage Rate (Chamber Survey)",
+      "value": 66,
       "unit": "percent",
-      "source": "Forrester Consulting via Skills Technology Solutions",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoQrY94w3hwfDuEHmXkq4mveHadz4yZcbDi7jKjyodA-4XzIOudDyeRN_hS4CD69n2MwZWdCjrJqnErj82bTCSROJuX2a2H958gRMtSH5v_4-RDe1Ufwbb_zfS9McKCf7wE5wMgOY40AIx_SbBGOzslJ4ewUUsZJn3jm5dRY6lIxCd-XGLQ6X",
+      "source": "U.S. Chamber of Commerce Empowering Small Business (Oct 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjATT3_ZZttkMf5dHF-aJNL2tI8j9EZm_8T8M7XirkDjRU249q9nsTQ2M81T6ZTmBG4GwOV3pqp1gcIoAzvqQbAEW1fq-UOQinVP2b6H0olXkYh_KAMEaPucLgI4KYlTK9x4lYJQhUAEXtdold0Nx5nXOyABWhywDlRMpP7DlPbw==",
+      "confidence": "high"
+    },
+    {
+      "name": "U.S. Employer Business AI Usage Rate (Strict Business Function)",
+      "value": 25.0,
+      "unit": "percent",
+      "source": "U.S. Census Bureau BTOS (Nov 15, 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbHEociIIhTO5h8ZP9wLnCpEDZMYYwA9rp6HDxscMdeun-J1_wiqxG8rpKBxF59J2Txl5kzW7ZTYDebHXvS7eyUhGJXzH7MeS-qZc42F_7P7F_ciLgbUdl2hN_TRQtMRlwHHd6SuIdO8TVTNUg8rcQKzZ8C0E2M0GgtLjOXrc=",
+      "confidence": "high"
+    },
+    {
+      "name": "SMBs with AI Fully Integrated into Core Operations",
+      "value": 14,
+      "unit": "percent",
+      "source": "Goldman Sachs 10,000 Small Businesses Survey (2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbHEociIIhTO5h8ZP9wLnCpEDZMYYwA9rp6HDxscMdeun-J1_wiqxG8rpKBxF59J2Txl5kzW7ZTYDebHXvS7eyUhGJXzH7MeS-qZc42F_7P7F_ciLgbUdl2hN_TRQtMRlwHHd6SuIdO8TVTNUg8rcQKzZ8C0E2M0GgtLjOXrc=",
       "confidence": "medium"
     },
     {
-      "name": "Competing paid AI audit prices (credited toward builds)",
-      "value": 2500,
-      "unit": "USD_OperatorZero_and_XRAY_vs_5000_AWcode_and_750_Alpenglow",
-      "source": "OperatorZero / AWcode / 3rd Brain Pricing Verification (Dec 2026)",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFe2LFV8dJoE09eBV83BJaVVghqwEFOUImummnwOfq6wrL6bXlS-U6Cro1r-PiEu4Y-BHNRe5NWtkTrOzj6ezt-lQjABt92hpr5ao0NGeQr0bu_oK_EIjXxI-lTADlGSfL-CVjW6P0xJmyH5cRsfwMpdgnDrVlHsoBgulTzJ8avgQPk0uDW",
+      "name": "Forecast Agentic AI Project Cancellation Rate by End of 2027",
+      "value": 40,
+      "unit": "percent_minimum",
+      "source": "Gartner Forecast (June 2025, re-cited Dec 2026)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE31SfIEBMm40SYD6o7lhxyN1z3HqQ7LIMKB8pVW5zjT7Hq9JGdxDAb6oYPG5YX6SPj6ff99LXBbZNXG-5CIFduQx8Y63dINkEbgKoZBQxwhDUuQugExVMLxTahp7azPHWYwHwAQxmM_E6EhEU6am11KYGOo0z0dlsUT60lmD_C1VSbWsiA1wO-HVppzK4wwK-82f16v68tg1TpV9JludGZNXK7q54axsLrAbyULVQTUOz4Z1KuOMW0rggmPVFE93ATHCIz5vj-G88k4g==",
+      "confidence": "medium"
+    },
+    {
+      "name": "Competing SMB AI Agency Paid Discovery Range (Low-End Market Benchmark)",
+      "value": 1500,
+      "unit": "USD_min",
+      "source": "Enterprise DNA / ThinkAIWorks 2026 Agency Cost Guide",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETSEvP2P6pTCB5ByTECeGCwHi6dMCG4EKpMsRS3sZNykn7y-WRb-VRgTtSBcW52HH9S2ecvqHo6uJ7O1RtuwnOu3av2OdaziTHLCUexxz9piF9sCy2rp1laR4Qi8EVKIrpm3VTfvEK_g==",
+      "confidence": "medium"
+    },
+    {
+      "name": "Complex Multi-System AI Agency Build Market Range (Low End)",
+      "value": 15000,
+      "unit": "USD",
+      "source": "Knowyours 2026 AI Automation Agency Pricing Guide",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBO5V2rzVZc5-KFdAY1omEf7Yq5WVv9vZ8LlFKChNPt8d7RT-Rb7t6liIR60dHWHi_MsY4dlQMPg4th0qT_f8Jul9s7JGme8UBPhc_3WLSycH2AXfOoPRxqQ6DfR_iWf7ahM4BdioMFm1k-KYI",
+      "confidence": "medium"
+    },
+    {
+      "name": "ServiceTitan Estimated Monthly Cost per Technician (Quote-Only)",
+      "value": 245,
+      "unit": "USD_per_tech_month_min",
+      "source": "Fieldproxy / Cal ID 2026-2027 ServiceTitan Pricing Analyses",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJaqFkiR9vG8esEnHOuZB8YsgjdNJ2sOChJIDmKFm1JKaYZa6PUwWYaJuYPZHnIjdXjZPx99MlWjM1g6jRNHRrLZS_HSTPCVyIvh_ql1aHXPndWGfwH3UHaFbDaDMaoNYpTReP8E6FUNoLfYnOMVOd",
+      "confidence": "low"
+    },
+    {
+      "name": "Colorado SB 26-189 Compliance Record Retention Requirement",
+      "value": 3,
+      "unit": "years",
+      "source": "Colorado SB 26-189 ADMT Act Summary (Effective Jan 1, 2027)",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvfx6Kg8WyDMMECMlpEHMHCKVMdgM3r1H_OolwkYnGFLOq2j-7PckSVt8ww2-QIz4AzbQ3shF5NcE19hi8FIZPfg1fUfo_hSLxc97hz5d1I-N2ecynDzSCvQvF7nE67_MHAB0MTNYPhvmVPg==",
       "confidence": "high"
     }
   ],
   "decisions": [
-    "Keep multi-party external workflow orchestration and deterministic+AI cost discipline as primary consulting positioning pillars, subject to Stage 05 vertical beachhead validation.",
-    "Strengthen HITK positioning into concrete technical SLAs (threshold hard-stops, immutable audit logs, exception-routing SLAs) rather than relying on a standalone slogan.",
-    "Recommend replacing the cold uncredited $5,000 Workflow Waste Audit gate with a Free 30-Minute Triage + 100%-Credited Paid Audit ($2,500-$5,000) to match late-2026 SMB competitive norms.",
-    "Drop 'leanative.com website built by our software factory' as an external proof-of-capability claim; substitute interactive workflow sandboxes and verified client ROI case studies."
+    "Treat leanative.com strictly as a marketing and qualification channel; drop 'website built by software factory' as a primary buyer proof pillar in favor of interactive operational workflow teardowns and approval-queue sandboxes.",
+    "Preserve transparent pricing on leanative.com, but flag the $5,000 Workflow Waste Audit vs. $2,500-$3,500 + shadow-prototype credited discovery for explicit A/B validation in Stage 05.",
+    "Resolve the client-IP ownership vs. $3,500/month retainer contradiction by testing a priced Build & Handoff option and a $500-$1,000/month Break-Fix & Drift SLA alongside an optional expansion retainer.",
+    "Scope TX TRAIGA and CO SB 26-189 compliance artifacts as a vertical add-on for regulated consequential-decision verticals rather than a universal pitch for trade contractors or freight brokers."
   ],
   "open_questions": [
-    "Which 1-2 U.S. SMB verticals (e.g., specialty construction/trades, 3PL/freight, healthcare staffing) combine high external-party chasing pain with high budget authority for $15K+ custom builds?",
-    "Will SMB ops leaders accept an optional $500-$1,000/month Break-Fix & Drift SLA alongside full client IP ownership?",
-    "What is the real-world completion rate of external subcontractors/vendors interacting via zero-onboarding email/SMS workflows?",
-    "Should Leanative standardize on a $2,500 or $5,000 credited audit price point after testing conversion elasticity in Stage 05?"
+    "Discrepancy check: How should Stage 05 reconcile the 66%-74% Chamber AI usage rate against the 25.0% Census BTOS operational rate when sizing immediate buyer urgency?",
+    "Discrepancy check: Should Stage 05/06 standardize on the PRD $950M SAM ($1.94M digitally active SAM / $0.25M-$1.50M SOM) or the Stage 02 structured $1.64B SAM ($60k-$600k SOM)?",
+    "Which 1-2 multi-party U.S. SMB verticals (commercial specialty trades vs. 3PL/freight vs. healthcare staffing) show highest willingness to pay $2,500-$5,000 upfront for a paid audit?",
+    "What real-world completion and exception rates do external subcontractors/carriers achieve via zero-onboarding SMS/email intake without portal logins?",
+    "Which orchestration architecture (self-hosted n8n vs. custom TypeScript/Python + Temporal/MCP) best preserves client IP ownership without stranding 15-150 person SMBs that lack in-house engineers?",
+    "What referral fee or co-delivery margin activates Fractional COOs, Vistage chairs, and vertical CPAs as reliable distribution partners?"
   ]
 }
 ```
@@ -301,225 +294,278 @@ Based on Stage 02/03 competitor gaps, three alternative differentiators have hig
   "differentiators": [
     {
       "id": "diff-001",
-      "name": "Human-in-the-Know (HITK) approval gates and audit logs",
-      "type": "operational_governance",
-      "source": "Stage 01 & PRD",
-      "impact_rating": "medium",
+      "name": "Multi-party external workflow automation with zero-onboarding SMS/email interaction",
+      "type": "delivery_ux",
+      "source": "Stage 01",
+      "impact_rating": "high",
       "recommendation": "strengthen",
-      "trend_check": "Aligned with Stage 02 reliability demand, but already commoditized across Stage 03 competitors (SuperDupr, Aumiqx, Axonari)"
+      "trend_check": "Growing opportunity in Stage 02/03 as ServiceTitan MAX and Procore AI absorb internal workflows, leaving cross-company external seams underserved"
     },
     {
       "id": "diff-002",
-      "name": "Multi-party and external-stakeholder workflow orchestration",
-      "type": "target_segment_specialization",
-      "source": "Stage 01 & PRD",
-      "impact_rating": "high",
+      "name": "Human-in-the-know governance, approval gates, and auditability",
+      "type": "delivery_ux",
+      "source": "Stage 01",
+      "impact_rating": "medium",
       "recommendation": "strengthen",
-      "trend_check": "Strong whitespace against horizontal SMB agencies, but faces vertical SaaS (Procore, ServiceTitan) and vertical AI shops (Scooper)"
+      "trend_check": "Strong demand from Stage 02 cancellation fears, but rapidly commoditizing in Stage 03 as HITL becomes default industry positioning"
     },
     {
       "id": "diff-003",
-      "name": "Zero-waste deterministic plus AI hybrid architecture and cost boundaries",
-      "type": "technical_architecture",
-      "source": "Stage 01 & PRD",
-      "impact_rating": "medium",
+      "name": "Transparent offer ladder anchored by fixed-scope $5,000 Workflow Waste Audit",
+      "type": "business_model",
+      "source": "PRD",
+      "impact_rating": "high",
       "recommendation": "strengthen",
-      "trend_check": "Growing engineering standard (Temporal, MCP), but lacks an explicit post-launch maintenance/break-fix guarantee"
+      "trend_check": "Stands out against opaque AI agency pricing in Stage 02/03, though $5,000 upfront faces friction from free-audit and $1,500-$3,500 prototype-discovery competitors"
     },
     {
       "id": "diff-004",
-      "name": "Transparent offer ladder with uncredited $5,000 Workflow Waste Audit, fixed builds, and full IP ownership",
-      "type": "pricing_and_commercial_model",
-      "source": "PRD",
-      "impact_rating": "high",
+      "name": "AI-native software factory reuse and leanative.com dogfooding proof",
+      "type": "cost_structure",
+      "source": "Stage 01",
+      "impact_rating": "low",
       "recommendation": "replace",
-      "trend_check": "Price transparency is rare and valuable, but cold uncredited $5K audits lose to free (CloudMotiv) and credited ($750-$5K) competitor diagnostics"
+      "trend_check": "Agentic coding harnesses (Claude Code, Cursor) help margins in Stage 02 but are now industry parity in Stage 03 and do not prove operational workflow reliability"
     },
     {
       "id": "diff-005",
-      "name": "Software factory dogfooding (leanative.com website as capability proof)",
-      "type": "proof_and_credibility_signal",
-      "source": "Stage 01 & PRD",
-      "impact_rating": "low",
-      "recommendation": "drop",
-      "trend_check": "Fails SMB ops buyer proof expectations and risks FTC Section 5 substantiation scrutiny if treated as AI capability proof"
+      "name": "Full client IP ownership and predictable infrastructure cost boundaries",
+      "type": "business_model",
+      "source": "PRD",
+      "impact_rating": "high",
+      "recommendation": "strengthen",
+      "trend_check": "Strong tailwind in Stage 02/03 against Zapier/Lindy credit spikes and ServiceTitan seat lock-in, but undermined by a $3,500/month retainer without a lean SLA alternative"
+    }
+  ],
+  "type_assessments": [
+    {
+      "type": "proprietary_data",
+      "applicable": "no",
+      "reason": "Pre-launch consultancy with an empty website repo and no accumulated dataset of multi-party workflow exceptions or industry benchmarks; client data ownership also limits pooling without anonymization."
+    },
+    {
+      "type": "proprietary_technology",
+      "applicable": "no",
+      "reason": "Built using widely accessible 2026 tooling (Claude Code, Cursor, TypeScript/Python, Temporal, MCP, n8n) with no patented or proprietary runtime infrastructure."
+    },
+    {
+      "type": "brand",
+      "applicable": "no",
+      "reason": "Possesses visual brand kit assets only; zero market awareness, public case studies, or third-party agency reviews as of January 2027."
+    },
+    {
+      "type": "distribution",
+      "applicable": "no",
+      "reason": "leanative.com is not yet launched, and founder outbound or partner channels (Fractional COOs, Vistage, CPAs) remain untested open decisions."
+    },
+    {
+      "type": "supply_chain",
+      "applicable": "no",
+      "reason": "Relies on commodity frontier LLM APIs (Anthropic, OpenAI) and standard public cloud compute with no exclusive vendor allocation or preferential cost structure."
+    },
+    {
+      "type": "relationships",
+      "applicable": "no",
+      "reason": "No formalized, repeatable channel partnerships, VAR alliances, or active client referral flywheels are documented or contracted yet."
     }
   ],
   "assumptions": [
     {
       "id": "asm-001",
       "differentiator_id": "diff-001",
-      "statement": "SMBs prefer human oversight and approval gates over 100% autonomous AI hype.",
+      "statement": "$10M-$50M U.S. SMBs experience their sharpest operational margin drag at external-party handoffs rather than internal workflows.",
       "verdict": "supported",
-      "evidence": "Gartner forecasts >40% agentic project cancellations due to weak risk controls and advises reliability/governance before autonomy.",
-      "confidence": "high",
-      "test_plan": "Verified via Gartner 2025-2026 research; confirm exact approval UX preferences in Stage 05 ICP interviews."
+      "evidence": "Construction/subcontractor invoice, retainage, and backup paperwork bottlenecks are well documented (Building Optimal, AR Workflow Nov-Dec 2026), while internal workflows are increasingly covered by ServiceTitan/Procore.",
+      "confidence": "medium",
+      "test_plan": "Quantify hours/week spent chasing external subcontractors or carriers across 15 Stage 05 discovery interviews."
     },
     {
       "id": "asm-002",
       "differentiator_id": "diff-001",
-      "statement": "Human-in-the-know messaging uniquely differentiates Leanative from competing SMB AI agencies.",
-      "verdict": "unsupported",
-      "evidence": "SuperDupr, Aumiqx, and Axonari already advertise human approval gates, sign-offs, and audit logs as standard build features.",
-      "confidence": "medium",
-      "test_plan": "Audit top 15 SMB AI agency homepages for HITL claims and test concrete threshold-SLA framing in Stage 05 interviews."
+      "statement": "External subcontractors and vendors achieve high completion and data-accuracy rates via zero-onboarding email/SMS workflows.",
+      "verdict": "unknown",
+      "evidence": "Subcontractors often send unstructured text/email invoices without job identifiers (Building Optimal, Nov 2026), and PRD explicitly flags real-world completion rate as an open question.",
+      "confidence": "low",
+      "test_plan": "Audit 200 historical external email/SMS submissions at 2-3 target SMBs, then gate-test a 15-vendor concierge SMS/email intake pilot."
     },
     {
       "id": "asm-003",
       "differentiator_id": "diff-002",
-      "statement": "Multi-party external coordination is an urgent pain point SMBs will pay $15K+ to automate.",
-      "verdict": "unknown",
-      "evidence": "Strong vertical evidence in construction (Scooper, Procore) and logistics (1-5% spend recovery), but unproven horizontally across generic SMBs.",
+      "statement": "SMB ops leaders distrust fully autonomous AI hype and convert higher on explicit human-approval positioning.",
+      "verdict": "supported",
+      "evidence": "Gartner forecasts >40% agentic AI project cancellations by end of 2027 and 2026 SMB trend reports confirm human-in-the-loop has become the dominant buyer expectation.",
       "confidence": "medium",
-      "test_plan": "Interview 15 U.S. ops directors ($2M-$25M) across 3 target verticals to rank external coordination willingness-to-pay."
+      "test_plan": "A/B test 'human-in-the-know' copy vs. concrete '1-click approval queue + exception SLA' proof on landing pages and Stage 05 interviews."
     },
     {
       "id": "asm-004",
       "differentiator_id": "diff-002",
-      "statement": "External contractors and vendors will reliably complete automated multi-party workflows without dropping off.",
+      "statement": "Packaging TX TRAIGA and CO SB 26-189 compliance artifacts creates buying urgency for target SMB operations workflows.",
       "verdict": "unknown",
-      "evidence": "No primary data; Procore notes external subcontractors fail when forced into unintegrated portals.",
+      "evidence": "TX TRAIGA (Jan 2026) and CO SB 26-189 (Jan 2027) focus on consequential decisions (hiring, credit, housing, healthcare), whereas trade dispatch and AP routing are rarely covered high-risk uses.",
       "confidence": "low",
-      "test_plan": "Analyze Procore/ServiceTitan G2 reviews for subcontractor friction, then propose concierge email/SMS MVP (mvp-001)."
+      "test_plan": "Ask 15 Stage 05 interviewees if any insurer, customer, or counsel has required AI audit logs in the past 12 months."
     },
     {
       "id": "asm-005",
       "differentiator_id": "diff-003",
-      "statement": "Deterministic plus AI hybrid builds prevent runaway token and per-step platform costs.",
-      "verdict": "supported",
-      "evidence": "Gartner cites escalating costs as a top cancellation cause; 3rd Brain and indexed context benchmarks confirm bounded deterministic execution reduces variable AI spend.",
-      "confidence": "high",
-      "test_plan": "Document worked 12-month TCO comparisons (Zapier/Lindy vs. custom hybrid) for sales collateral."
+      "statement": "Publishing full pricing ($5k audit, $18k-$28k build, $3.5k/mo retainer) keeps visitor-to-inquiry conversion at or above 1.5%.",
+      "verdict": "unknown",
+      "evidence": "Almost no AI automation agencies publish full pricing (gravity.fast Oct 2026), creating differentiation, but cold traffic with zero case studies may bounce at a $5,000 upfront anchor.",
+      "confidence": "low",
+      "test_plan": "Run a 30-day landing page and targeted outbound conversion test comparing $2,500 vs. $5,000 published audit anchors."
     },
     {
       "id": "asm-006",
       "differentiator_id": "diff-003",
-      "statement": "SMBs without internal engineers will buy custom deterministic+AI builds without a bundled break-fix warranty.",
+      "statement": "$10M-$50M SMBs will pay $5,000 upfront for a diagnostic Workflow Waste Audit before seeing working software.",
       "verdict": "unknown",
-      "evidence": "49% of SMBs lack engineers; RPA history shows 45% weekly bot breakage and 3rd Brain wins on 1-business-day break-fix guarantees.",
+      "evidence": "Market discovery typically runs $1,500-$3,500 or free (Enterprise DNA, Knowyours, Goodspeed), and successful $2,400-$5,000 paid discoveries include a tested prototype rather than just a roadmap.",
       "confidence": "low",
-      "test_plan": "Test build-only vs. build + optional break-fix SLA preference across 15 ICP interviews (mvp-003)."
+      "test_plan": "Test willingness-to-pay in Stage 05 interviews across $2,500 credited shadow-prototype audit vs. $5,000 diagnostic-only audit."
     },
     {
       "id": "asm-007",
       "differentiator_id": "diff-004",
-      "statement": "Published pricing and full client IP ownership increase qualified SMB trust.",
-      "verdict": "supported",
-      "evidence": "Under 20% of 548 listed agent agencies state minimums; buyer guides (3rd Brain, CloudMotiv) highlight transparent pricing and account ownership.",
+      "statement": "Shipping leanative.com via the Leanative software factory serves as credible dogfooding proof for multi-party workflow buyers.",
+      "verdict": "unsupported",
+      "evidence": "A static/CMS marketing site does not demonstrate stateful multi-party coordination, OCR exception handling, or ERP/accounting resilience.",
       "confidence": "high",
-      "test_plan": "Verified via late-2026 market directories; monitor qualified lead ratio post-launch."
+      "test_plan": "Replace website dogfooding claims with interactive workflow teardowns and verify buyer reaction during Stage 05 interviews."
     },
     {
       "id": "asm-008",
       "differentiator_id": "diff-004",
-      "statement": "Cold SMB buyers will pay $5,000 upfront for an uncredited Workflow Waste Audit before getting a build quote.",
-      "verdict": "unsupported",
-      "evidence": "CloudMotiv offers free 30-min audits, OperatorZero/XRAY charge $2,500 (OperatorZero credits it), AWcode credits $5,000 in full, and SuperDupr warns buyers against paid discovery.",
+      "statement": "Reusable software factory modules will increase build gross margins from 45% to 60% despite AI coding tool commoditization.",
+      "verdict": "unknown",
+      "evidence": "IDC and Databar confirm 2-5x agency delivery acceleration via Claude Code, but widespread adoption across competing agencies risks compressing fixed-price fees.",
       "confidence": "medium",
-      "test_plan": "Run landing-page/outbound offer split test comparing uncredited $5K audit vs. free triage + 100%-credited audit (mvp-002)."
+      "test_plan": "Instrument exact engineering hours, Claude Code/API costs, and rework time across the first 2 operational client builds."
     },
     {
       "id": "asm-009",
       "differentiator_id": "diff-005",
-      "statement": "SMB ops leaders treat leanative.com's own build quality as credible proof of backend multi-party AI engineering.",
+      "statement": "Target SMBs prefer custom client-owned builds over SaaS subscriptions to avoid vendor lock-in and per-step/seat cost spikes.",
+      "verdict": "supported",
+      "evidence": "Buyers face 12-36 month ServiceTitan seat floors (~$245-$500/tech/mo estimated), $2.75+/call AI usage fees, and Zapier step multipliers, driving demand for code ownership.",
+      "confidence": "medium",
+      "test_plan": "Verify IT maintenance comfort level across 15 Stage 05 buyers comparing self-hosted n8n vs. custom TypeScript/Temporal repos."
+    },
+    {
+      "id": "asm-010",
+      "differentiator_id": "diff-005",
+      "statement": "Clients who value zero vendor lock-in will pay a $3,500/month ongoing Care Retainer.",
       "verdict": "unsupported",
-      "evidence": "Buyers evaluate automation agencies on production workflow case studies, ROI metrics, and named references; FTC Section 5 requires substantiated operational claims.",
-      "confidence": "high",
-      "test_plan": "No MVP needed; replace dogfooding copy with interactive workflow architecture demos and pilot case studies."
+      "evidence": "2026 agency benchmarks explicitly warn against multi-thousand-dollar monthly retainers for stable workflows, citing $400-$1,500/month maintenance norms.",
+      "confidence": "medium",
+      "test_plan": "Force-rank Build & Handoff ($0/mo), Break-Fix & Drift SLA ($750/mo), and Expansion Retainer ($3,500/mo) in Stage 05 interviews."
     }
   ],
   "analogs": [
     {
       "id": "ana-001",
       "differentiator_id": "diff-001",
-      "case_name": "Generic AI Copilot Positioning & Naive HITL Safeguards (2024-2026)",
-      "outcome": "did not pay off",
-      "lesson": "Generic HITL/safety claims blend into commodity vendor noise; buyers require inspectable state, hard permission boundaries, and verifiable override controls.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEuA3wwJc6oaEGV_4JpyS9g68N_IEET5D3JFoVJE_NP-3cj7GcbomwwCPYrGBxnuHDzaw3jG4Yb_Ol6RQmNu1mji-7uyVYdr1pAgOuA3F3GRniU0TPNTWEJg=="
+      "case_name": "Enterprise Vendor & Subcontractor Portals vs. Email/PDF Intake",
+      "outcome": "mixed — portals saw chronic small-vendor non-compliance",
+      "lesson": "Zero-onboarding SMS/email wins participation over portals, but shifts burden onto unstructured data extraction and validation loops.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9ZMhbd4UlcKW6CBCwKdBrk3QDDGA__SRrZgmyAlMIghwkyQlmS5jz2wmKHTSOFv5webNRWziN-Vsrnw7UWSN9uThnkClBr0AjoBMjhEJeK42W4PnJDofs_XNKFOhDrse7GqACOwLnbRwU1ZIYmfuM71tsnGvd8zZG2qZn"
     },
     {
       "id": "ana-002",
       "differentiator_id": "diff-002",
-      "case_name": "Construction Subcontractor Portals vs. Email/PDF Reality (Procore & Scooper)",
-      "outcome": "mixed",
-      "lesson": "Multi-party workflows fail when external contractors are forced into new portals; success requires unlimited/zero-friction participation at the field boundary.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9zLyul847_DFIu1gxXWEHSC4wYW4H9cq-DbugecMDioa9pi-faTuvd_KHgrOM3nMAdtMA35uRqk6sibDSVvKq-lduEQWu_Olw_oVoVMUkCydHyVYCp--DaCml7m6cxINYrfbFTzpSkxswuiPuA7PYcWda6iasDUQ="
+      "case_name": "First-Wave Scripted RPA Rollouts (2018-2023)",
+      "outcome": "did not pay off as 'lights-out' automation (50% EY failure / 60% maintenance load)",
+      "lesson": "Over-promising full autonomy triggers high breakage and trust collapse; buyers pay for explicit exception routing and deterministic fallbacks.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWqzqYPVKCm3U5IzOCgGfCUgQukb0SltOig2bBy_T82PlHGDCtGloeG6JEdwa36-JtcIH-2RNIbxpnnQ-pvW3p9JLaPpHM1ybv9yrTUqMgiDbt5wXKC_qNrSfdfJwS4fsaGKX5MvbvGdqMtfKsWXgyAMkzWHywE-IP_QIU7C0FEvYHymWNuA=="
     },
     {
       "id": "ana-003",
       "differentiator_id": "diff-003",
-      "case_name": "First-Wave Enterprise & Mid-Market RPA Deployments (2016-2023)",
-      "outcome": "mixed",
-      "lesson": "EY noted 30-50% initial RPA failures and Forrester found 45% suffered weekly breakage; deterministic bots without API stability and maintenance SLAs create heavy upkeep debt.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOoQrY94w3hwfDuEHmXkq4mveHadz4yZcbDi7jKjyodA-4XzIOudDyeRN_hS4CD69n2MwZWdCjrJqnErj82bTCSROJuX2a2H958gRMtSH5v_4-RDe1Ufwbb_zfS9McKCf7wE5wMgOY40AIx_SbBGOzslJ4ewUUsZJn3jm5dRY6lIxCd-XGLQ6X"
+      "case_name": "Digital Product Agency Paid Discovery Sprints (thefrontkit / Bolder Apps)",
+      "outcome": "paid off when paired with risk prototyping and build credits",
+      "lesson": "Paid discovery ($2,400-$5,000) qualifies serious buyers and stops free proposal bloat only when delivering a working prototype rather than slides.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHbsYSsF9nVWngVlcfHJBcvySie6r3D9GE2-mgdzvE0YpkBFpRxuk5cGNH8ShBREITys2FPqUoqSVDE3D7xvsB5saW6rvkua6tsl4yL7uZDGcJOBgAfq9IvBVTOKZEoceiO-Nw8aw=="
     },
     {
       "id": "ana-004",
       "differentiator_id": "diff-004",
-      "case_name": "Agency Paid Discovery Sprints (StartupCraft, OperatorZero, AWcode)",
-      "outcome": "paid off when credited",
-      "lesson": "Paid discovery filters out tire-kickers, but SMB conversion holds up best when preceded by a free fit call and 100% credited into the implementation build.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDH1Mk2ebbJIUeUwF3n1lLiF4eLuNuAMnm2idiFUT4Y2P8QfzoQAxplkqfRF83pTwh_K9FuxwFlSYYz4ldLDa8aYo5Y9leRVUPLUETkl3_-Ny8TqaWlw=="
+      "case_name": "Agency Adoption of Claude Code & No-Code Templates (2024-2026)",
+      "outcome": "initial productivity gains eroded as tooling became universal parity",
+      "lesson": "AI coding harnesses cut delivery hours 2-5x, but tool mastery alone is rapidly commoditized and cannot substitute for domain integration proof.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEk6KU-tpVHagJiBZRfhojHbLQ_TjWtzke1cpnlCHh85z15jigu8Wq-NjwZAaee1zZX1HjP9WcFjFnvSEaJQWgFfgGv9UNqIPV9E7Agtskd-8VdURmVbZuvMs2twsZ46UiOETKAH_JOGWGDZ26VmJPT"
     },
     {
       "id": "ana-005",
       "differentiator_id": "diff-005",
-      "case_name": "Internal Dogfooding Competence Bias & FTC Operation AI Comply (2024-2026)",
-      "outcome": "did not pay off",
-      "lesson": "Internal dogfooding masks external user friction and fails as B2B capability proof; FTC B2B enforcement requires substantiated operational outcomes.",
-      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9uqmGWBquX10c1bVyQo7HdFRseiMl2ar5fNrnamFXBX-tg1hcTzkqba_GEgKr-wjVk5R7uuLOs58gwGMCtYwn2ZpUTe5utnJHOJJcZu8ynicJcfDM59e40bjkmqFm2KnSurVDTFiCsI0uecUJOg2Sk8lRfvX1VMbjqEYyqp_YVAV9yQ=="
+      "case_name": "Closed No-Code (Bubble/Base44) vs. Exportable Client-Owned Codebases",
+      "outcome": "paid off for buyer trust when paired with portable, low-ops deployment",
+      "lesson": "Code ownership defeats vendor lock-in objections, but non-technical SMBs require simple hosting and lean break-fix SLAs instead of $3,500/mo lock-in retainers.",
+      "source_url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGyBa0aULrORzzq8yMs6xYgsvqtHLJh1otEJvebpbVuHQK4zsNbFIPwVqTFAT1c0PViwy8sqi8Osd1-z05sFVgyMdjY_hHVZmYu810R2J9Gdr6iV_KGh3Fh8FhfINzEWnbfhNJ_UDOqmyXtti-piSVZVN9HpFYE2t4jOm-xMDQxuJ8E9Ncu_w=="
     }
   ],
   "mvp_proposals": [
     {
       "id": "mvp-001",
-      "differentiator_id": "diff-002",
-      "assumption_id": "asm-004",
-      "scope": "Concierge Wizard-of-Oz test of 1 multi-party document/approval chasing workflow via plain email/SMS across 15 external vendors for 1-2 SMB ops partners",
-      "success_metric": "At least 80% valid vendor completion within 48 hours without portal logins or manual phone chasing",
+      "differentiator_id": "diff-001",
+      "assumption_id": "asm-002",
+      "scope": "Run a concierge SMS/email COI & invoice-collection workflow with 15 active subcontractors at one cooperating GC or 3PL broker.",
+      "success_metric": "At least 12 of 15 subcontractors (80%) submit compliant docs within 48 hours with under 20% human-exception intervention.",
       "time_estimate": "2 weeks",
       "cost_estimate": "under $500",
-      "ecosystem": "1-2 friendly U.S. trades or 3PL SMBs"
+      "ecosystem": "1 commercial trade contractor or regional 3PL"
     },
     {
       "id": "mvp-002",
-      "differentiator_id": "diff-004",
-      "assumption_id": "asm-008",
-      "scope": "Outbound and landing-page split test across 40 qualified U.S. SMB ops leaders comparing cold $5,000 audit vs. free 30-min triage plus 100%-credited paid audit",
-      "success_metric": "Credited funnel generates >=2.5x qualified booking rate and >=3 paid audit commitments",
-      "time_estimate": "3 weeks",
-      "cost_estimate": "$600",
-      "ecosystem": "LinkedIn and warm SMB ops network"
+      "differentiator_id": "diff-003",
+      "assumption_id": "asm-006",
+      "scope": "Outreach split-test to 50 operations leaders ($10M-$50M trades/3PL): 25 offered a $2,500 100%-credited Audit + Shadow Prototype vs. 25 offered a $5,000 50%-credited Workflow Waste Audit.",
+      "success_metric": "At least 10% (3+ paid audit bookings) in the winning tier within 30 days.",
+      "time_estimate": "4 weeks",
+      "cost_estimate": "under $500",
+      "ecosystem": "LinkedIn + Fractional COO warm intros (US trades/3PL)"
     },
     {
       "id": "mvp-003",
-      "differentiator_id": "diff-003",
-      "assumption_id": "asm-006",
-      "scope": "Structured pricing-preference module in 15 ICP discovery interviews testing 12-month TCO comparison and optional $500/mo break-fix SLA",
-      "success_metric": "At least 10 of 15 ICP interviewees rank TCO certainty and written break-fix SLA in top 2 buying criteria",
-      "time_estimate": "2 weeks",
-      "cost_estimate": "under $200",
-      "ecosystem": "15 U.S. SMB ops directors ($2M-$25M revenue)"
+      "differentiator_id": "diff-002",
+      "assumption_id": "asm-003",
+      "scope": "Deploy a clickable browser sandbox of a subcontractor invoice/exception approval queue with spend caps to test pre-audit conversion.",
+      "success_metric": "At least 3% of qualified visitors interact through approval and click to book an audit.",
+      "time_estimate": "1 week",
+      "cost_estimate": "under $300",
+      "ecosystem": "Staging preview shared with 30 target SMB ops leaders"
     }
   ],
   "alternatives": [
     {
       "id": "diff-alt-001",
-      "name": "100% audit-fee credit plus written baseline ROI gate",
-      "type": "pricing_and_risk_reversal",
+      "name": "Interactive approval-queue sandbox and Zapier/ServiceTitan TCO calculator",
+      "type": "delivery_ux",
       "source": "competitor gap"
     },
     {
       "id": "diff-alt-002",
-      "name": "Written 1-business-day break-fix SLA alongside full client IP ownership",
-      "type": "post_launch_reliability_assurance",
+      "name": "Audit + working shadow prototype with 100% 30-day build credit",
+      "type": "business_model",
       "source": "competitor gap"
     },
     {
       "id": "diff-alt-003",
-      "name": "Zero-onboarding external-party ingestion via email, SMS, and PDF parsing",
-      "type": "workflow_delivery_ux",
+      "name": "Zero-migration cross-system overlay around Procore, ServiceTitan, and QuickBooks",
+      "type": "delivery_ux",
       "source": "competitor gap"
+    },
+    {
+      "id": "diff-alt-004",
+      "name": "Hard token/API spend circuit-breakers with $750/month Break-Fix & Drift SLA",
+      "type": "cost_structure",
+      "source": "competitor gap"
+    },
+    {
+      "id": "diff-alt-005",
+      "name": "Certified Fractional COO and industry CPA co-sell partner channel",
+      "type": "relationships",
+      "source": "PRD partner gap"
     }
   ]
 }
